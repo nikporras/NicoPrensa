@@ -36,6 +36,13 @@ jobs:
             echo "Faltan los secretos TELEGRAM_TOKEN y TELEGRAM_CHAT. No se envía nada."
             exit 0
           fi
+          # Por si al pegar los secretos se coló un espacio o un salto de línea.
+          TELEGRAM_TOKEN=$(printf '%s' "$TELEGRAM_TOKEN" | tr -d '[:space:]')
+          TELEGRAM_CHAT=$(printf '%s' "$TELEGRAM_CHAT" | tr -d '[:space:]')
+          if ! printf '%s' "$TELEGRAM_TOKEN" | grep -Eq '^[0-9]+:[A-Za-z0-9_-]+$'; then
+            echo "TELEGRAM_TOKEN no tiene forma de token de bot (números, dos puntos, letras). Largo: ${#TELEGRAM_TOKEN}"
+            exit 1
+          fi
           if [ -n "$TEXTO" ]; then
             printf '%s' "$TEXTO" > /tmp/mensaje.txt
           else
