@@ -221,7 +221,14 @@
         var a = numero(antes && antes[k]), b = numero(rates && rates[k]);
         if (a === null || b === null || !a) return;
         var p = (b - a) / a * 100;
-        var txt = Math.abs(p) < 0.05 ? "= igual" : (p > 0 ? "▲ " : "▼ ") + Math.abs(p).toFixed(1).replace(".", ",") + "%";
+        // Cuánto subió o bajó en plata (pesos sin centavos, reales con dos decimales) y en porcentaje.
+        var d = Math.abs(b - a);
+        var enReales = /R\$/.test(rates[k]);
+        var plata = enReales
+          ? "R$ " + d.toFixed(2).replace(".", ",")
+          : "$" + Math.round(d).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        var txt = Math.abs(p) < 0.05 ? "= igual"
+          : (p > 0 ? "▲ " : "▼ ") + plata + "\n" + Math.abs(p).toFixed(1).replace(".", ",") + "%";
         var v = el("span", "var", txt);
         v.title = "Frente a la edición anterior";
         cajas[k].appendChild(v);

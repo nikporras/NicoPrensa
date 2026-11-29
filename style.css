@@ -95,7 +95,7 @@ a.cal-day[aria-current]{background:var(--pill);color:var(--on-pill)}
 .rate{background:var(--glass-2);border-radius:18px;padding:12px 10px;min-width:0}
 .rate dt{font:500 .8rem var(--body);color:var(--soft)}
 .rate dd{margin:0;font:600 clamp(1rem,4.6vw,1.25rem) var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
-.rate .var{display:block;font:600 .78rem var(--body);color:var(--soft)}
+.rate .var{display:block;font:600 .78rem var(--body);color:var(--soft);white-space:pre-line;line-height:1.3;margin-top:2px}
 
 /* Clima */
 .weather{background:linear-gradient(160deg,var(--weather-1),var(--weather-2));color:#fff;border:0}
