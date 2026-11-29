@@ -6,7 +6,12 @@
 const URL_GITHUB =
   "https://api.github.com/repos/nikporras/NicoPrensa/actions/workflows/candidatos.yml/dispatches";
 const URL_DATOS = "https://raw.githubusercontent.com/nikporras/NicoPrensa/main/data/";
-const CRON_REVISION = "30 8 * * *";
+
+// Cloudflare solo entiende horas UTC y Londres cambia de hora en verano.
+// Por eso cada cosa tiene dos horarios (uno por estación) y aquí se decide
+// cuál vale hoy mirando la hora real de Londres.
+const HORA_MENSAJERO = 7; // 07:20 de Londres: lanzar el mensajero
+const HORA_REVISION = 8;  // 08:45 de Londres: revisar que la edición salió
 
 async function lanzar(env) {
   if (!env.GH_TOKEN) {
@@ -46,6 +51,13 @@ async function avisar(env, texto) {
   return `${r.status} ${detalle}`.trim();
 }
 
+// Hora (0 a 23) de Londres en un instante dado.
+function horaLondres(instante) {
+  const h = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", hour12: false })
+    .format(new Date(instante));
+  return Number(h) % 24;
+}
+
 // Fecha de hoy en Londres, como 2026-11-29.
 function hoy() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
@@ -69,7 +81,17 @@ async function revisar(env) {
 export default {
   // Lo llama el cron de Cloudflare.
   async scheduled(evento, env, ctx) {
-    if (evento.cron === CRON_REVISION) return revisar(env);
+    const hora = horaLondres(evento.scheduledTime || Date.now());
+    const esRevision = evento.cron.startsWith("45 ");
+    if (esRevision) {
+      if (hora === HORA_REVISION) return revisar(env);
+      console.log(`Revisión: no toca a esta hora (Londres ${hora}h)`);
+      return;
+    }
+    if (hora !== HORA_MENSAJERO) {
+      console.log(`Mensajero: no toca a esta hora (Londres ${hora}h)`);
+      return;
+    }
 
     let res = await lanzar(env);
     console.log(`GitHub respondió ${res.status} ${res.detalle}`);

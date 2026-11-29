@@ -7,12 +7,14 @@ compatibility_date = "2026-11-01"
 workers_dev = true
 preview_urls = false
 
-# Horas en UTC.
-# 05:10  lanza el mensajero. La tarea que arma la edición corre a las 06:44 de Londres
-#        (05:44 UTC en verano), así que sirve todo el año.
-# 08:30  revisa que la edición del día se haya publicado; si no, avisa por Telegram.
+# Cloudflare solo entiende horas UTC y Londres cambia de hora en verano, así que
+# cada cosa tiene dos horarios y el código elige el que vale hoy:
+#   07:20 de Londres (06:20 o 07:20 UTC)  lanza el mensajero, poco antes de la
+#                                         tarea que arma y publica la edición (07:45).
+#   08:45 de Londres (07:45 o 08:45 UTC)  revisa que la edición se publicó;
+#                                         si no, avisa por Telegram.
 [triggers]
-crons = ["10 5 * * *", "30 8 * * *"]
+crons = ["20 6 * * *", "20 7 * * *", "45 7 * * *", "45 8 * * *"]
 
 # Guarda los console.log para verlos en el panel de Cloudflare.
 [observability]
