@@ -5,6 +5,7 @@ name = "disparador"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
+preview_urls = false
 
 # Hora en UTC: 05:10. La tarea que arma la edición corre a las 06:44 de Londres
 # (05:44 UTC en verano), así que sirve todo el año.
