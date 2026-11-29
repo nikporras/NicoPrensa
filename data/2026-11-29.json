@@ -1,0 +1,440 @@
+{
+  "date": "2026-11-29",
+  "title": "Netanyahu propone a Eisenkot como primer ministro en un gobierno rotatorio en Israel",
+  "rates": {
+    "dolar": "$3.498,46",
+    "libra": "$4.576,89",
+    "real": "R$ 7,28"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Balacera por robo a camioneta de la UNP"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Brasil detiene a exsocio de Vorcaro (Banco Master)"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Ataque israelí en Gaza mata a dos de MSF"
+    },
+    {
+      "emoji": "💻",
+      "text": "OpenAI contrademanda a Apple por secretos comerciales"
+    },
+    {
+      "emoji": "🎮",
+      "text": "The Outlast Trials llega a Xbox Game Pass"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Villeneuve: Dune 3 y Doomsday, mismo día"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Brentford humilla al Manchester United en Old Trafford"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Netanyahu propuso a Gadi Eisenkot un gobierno rotatorio en el que este sería el próximo primer ministro de Israel.",
+          "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
+          "verified": true,
+          "medios": 13
+        },
+        {
+          "text": "Palmeiras venció a Estudiantes de La Plata y es campeón de la Copa Libertadores 2026, con el colombiano Jhon Arias como protagonista.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/con-jhon-arias-como-protagonista-palmeiras-es-el-campeon-de-la-copa-libertadores-2026-vencio-en-la-final-a-estudiantes-de-la-plata-3605239",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Kuomintang retuvo las alcaldías de Taipéi y Nuevo Taipéi en las elecciones locales de Taiwán; China dice que la reunificación es inevitable.",
+          "url": "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "El Tribunal del Mar rechazó el pedido de Argentina para frenar Sea Lion, el proyecto petrolero británico en las Malvinas. Argentina dice que no es la última palabra.",
+          "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "España vota hoy en elecciones generales anticipadas, con Pedro Sánchez, Alberto Núñez Feijóo y Santiago Abascal como principales aspirantes.",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Una balacera tras el intento de robo de una camioneta de la UNP en Bogotá dejó dos presuntos delincuentes muertos y dos capturados.",
+          "url": "https://www.elcolombiano.com/colombia/balacera-robo-camioneta-unp-dos-delincuentes-muertos-dos-capturados-bogota-CI44193177",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El presidente Abelardo de la Espriella volvió a tomar partido en elecciones extranjeras: ahora respalda a Santiago Abascal (Vox) en España.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-vuelve-a-tomar-partido-en-elecciones-internacionales-ahora-respalda-a-santiago-abascal-lider-de-vox-en-espana-3605177",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Gustavo Petro denunció que su retrato presidencial fue retirado de la Casa de Nariño.",
+          "url": "https://www.elespectador.com/politica/gustavo-petro-denuncia-el-retiro-de-su-retrato-presidencial-de-la-casa-de-narino/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La Unidad para las Víctimas denunció un presunto desfalco con donaciones de la DIAN destinadas a poblaciones vulnerables.",
+          "url": "https://www.semana.com/politica/articulo/unidad-para-las-victimas-denuncio-presunto-desfalco-en-el-manejo-de-donaciones-de-la-dian-para-poblaciones-vulnerables/202610/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Oriente antioqueño vota hoy una consulta popular histórica para decidir si crea su propia Área Metropolitana.",
+          "url": "https://www.elcolombiano.com/inicio/consulta-area-metropolitana-valle-san-nicolas-guia-votacion-EI44198693",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un guardia del Inpec fue atacado a tiros en el sur de Barranquilla.",
+          "url": "https://www.semana.com/nacion/articulo/dragoneante-del-inpec-fue-atacado-a-disparos-este-sabado-en-el-sur-de-barranquilla/202624/",
+          "medios": 5
+        },
+        {
+          "text": "El Ejército desmanteló una central de comunicaciones del Clan del Golfo con tecnología antidrones en Anorí, Antioquia.",
+          "url": "https://www.semana.com/nacion/articulo/ejercito-desmantela-central-de-comunicaciones-del-clan-del-golfo-con-tecnologia-antidrones-en-anori-antioquia/202609/",
+          "medios": 6
+        },
+        {
+          "text": "El exdirector del DANE Juan Daniel Oviedo negó que se hayan reducido a la mitad las personas que ganan un salario mínimo.",
+          "url": "https://www.eltiempo.com/economia/finanzas-personales/exdirector-del-dane-juan-daniel-oviedo-niega-que-hayan-bajado-a-la-mitad-las-personas-que-ganan-un-salario-minimo-esto-dice-3605235",
+          "medios": 4
+        },
+        {
+          "text": "Tras 12 años de estudios del Tren del Caribe, los gobernadores entregarán sus avances a De la Espriella.",
+          "url": "https://www.eltiempo.com/colombia/barranquilla/tren-del-caribe-tras-12-anos-de-estudios-verano-dice-que-los-gobernadores-tienen-listos-sus-avances-para-entregarlos-a-abelardo-de-la-espriella-3605176",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "La Policía Federal de Brasil detuvo a Augusto Lima, exsocio de Daniel Vorcaro en el Banco Master.",
+          "url": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Valdemar Costa Neto, presidente del PL, se reunirá con Lula y dice que su partido no hará oposición radical si hay indulto para los condenados del 8 de enero.",
+          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Ecuador cerró sus fronteras terrestres con Colombia y Perú por amenazas contra sus elecciones locales.",
+          "url": "https://www.semana.com/mundo/articulo/ecuador-anuncia-el-cierre-de-sus-fronteras-con-colombia-y-peru-por-amenazas-al-desarrollo-de-elecciones-locales/202626/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Lula pidió disculpas por haber llamado \"muerto vivo\" al expresidente Fernando Henrique Cardoso y admitió que fue un error muy feo.",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/28/lula-se-desculpa-por-fala-sobre-fhc-cometi-uma-gafe-muito-ruim.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lula dice que eligió a Trabuco para Hacienda porque necesitaba \"traer a alguien top\".",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Voluntarios ayudan a reconstruir casas y un hospital en Tupanciretã, Rio Grande do Sul, tras un temporal.",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Dos trabajadores de Médicos Sin Fronteras murieron en un ataque israelí contra una clínica en Gaza.",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "Una explosión en una escuela del este de Afganistán dejó 10 muertos y 110 heridos.",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Un sismo de magnitud 5,0 sacudió el área metropolitana de Los Ángeles, seguido de varias réplicas.",
+          "url": "https://www.larepublica.co/globoeconomia/un-fuerte-sismo-de-magnitud-5-0-sacude-hoy-el-area-metropolitana-de-los-angeles-4536216",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Murió en un accidente el piloto que trasladó al papa León XIV durante su visita a Perú.",
+          "url": "https://www.semana.com/mundo/articulo/murio-el-piloto-que-traslado-al-papa-leon-xiv-en-peru-esto-es-lo-que-se-sabe-del-accidente/202623/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Tras su aplazamiento por la tormenta, Nueva York celebró los 100 años del desfile de Acción de Gracias de Macy's.",
+          "url": "https://www.larepublica.co/globoeconomia/nueva-york-celebra-los-100-anos-del-tradicional-desfile-de-accion-de-gracias-de-macy-s-4536132",
+          "verified": true,
+          "medios": 9
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Channel 4 defendió su polémico documental sobre el expresentador de la BBC Huw Edwards.",
+          "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Detienen a un hombre como sospechoso del asesinato de una joven de 16 años en el Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+          "medios": 5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "OpenAI contrademandó a Apple y la acusa de robar secretos comerciales y de presionar a sus proveedores.",
+          "url": "https://es.euronews.com/2026/11/28/openai-y-apple-se-acusan-de-robo-de-secretos-comerciales-tras-una-contrademanda-de-openai",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "SAP, la mayor empresa de software de Europa, sufrió un ciberataque en el que habrían copiado y alterado su código.",
+          "url": "https://www.xataka.com/seguridad/ciberataque-a-sap-mayor-empresa-software-europa-verdadero-peligro-esta-codigo",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Departamento de Trabajo y Pensiones del Reino Unido (DWP) confirmó un ciberataque contra sus sistemas.",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Tesla compró una empresa de más de 100 años para acelerar la fabricación de sus robots humanoides Optimus.",
+          "url": "https://www.infobae.com/tecno/2026/11/28/tesla-compra-una-empresa-de-mas-de-100-anos-para-acelerar-la-fabricacion-de-sus-robots-humanoides-optimus/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Donald Trump inaugurará una planta que fabrica chips para Nvidia, en señal de respaldo a Jensen Huang.",
+          "url": "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Amazon y Meta negocian levantar el bloqueo a Muse, el agente de IA que compra por los usuarios.",
+          "url": "https://www.infobae.com/tecno/2026/11/27/amazon-y-meta-negocian-levantar-el-bloqueo-a-muse-el-agente-de-ia-que-compra-por-los-usuarios/",
+          "medios": 3
+        },
+        {
+          "text": "Irán habría usado Starlink en operaciones militares contra Estados Unidos.",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Las turbulencias en los aviones son cada vez más habituales, y no es tu imaginación.",
+          "url": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "The Outlast Trials encabeza las novedades de Xbox Game Pass para el arranque de diciembre.",
+          "url": "https://generacionxbox.com/xbox-arranca-diciembre-con-39-nuevos-juegos-y-5-novedades-para-game-pass/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Digital Foundry probó GTA 6 en Xbox One a través de la nube de Microsoft y el resultado fue mejor de lo esperado.",
+          "url": "https://www.3djuegos.com/xbox-one/noticias/digital-foundry-pone-a-prueba-gta-6-xbox-one-gracias-a-nube-microsoft-resultado-mejor-esperado",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Con apenas una semana a la venta, GTA 6 ya estaría a las puertas del top 10 de juegos más vendidos de la historia.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-estaria-a-puertas-top-10-videojuegos-vendidos-historia-apenas-semana-mercado",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Los creadores de Los Simpson: Hit & Run confirmaron que su nuevo juego fue cancelado.",
+          "url": "https://www.3djuegos.com/juegos/the-simpsons-hit-run/noticias/oficial-creadores-simpson-hit-run-confirman-peor-destino-para-su-nuevo-juego-duele-pensar-que-podria-haber-sido",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Fortnite reveló el horario de su evento en vivo Out of Time, que regalará skins doradas.",
+          "url": "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Así se hizo la música que Jason y Lucía escuchan mientras recorren Vice City en GTA VI.",
+          "url": "https://www.elcolombiano.com/inicio/musica-de-gta-canciones-y-artistas-HC44204056",
+          "medios": 1
+        },
+        {
+          "text": "Eurogamer repasa las ventas de GTA VI, The Witcher 4 y PlayStation en su programa Nitro.",
+          "url": "https://www.eurogamer.es/nitro-1x14-ventas-de-grand-theft-auto-vi-the-witcher-4-y-playstation-village-in-the-shade",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Denis Villeneuve habló del choque de estrenos de Dune 3 y Vengadores: Doomsday el mismo día: \"Acepté mi destino\".",
+          "url": "https://hipertextual.com/cine-television/denis-villeneuve-dune-3-estreno-mismo-dia-avengers-doomsday/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El tráiler de Vengadores: Doomsday suma 563 millones de reproducciones y es el segundo más visto de la historia.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000234440/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Jim Carrey y Ron Howard estarían dispuestos a hacer la secuela de El Grinch, con una condición.",
+          "url": "https://www.elcolombiano.com/inicio/secuela-grinch-ron-howard-jim-carrey-alistan-regreso-bajo-condicion-JI44195084",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un nuevo drama médico de ocho episodios lidera el top 10 de Netflix y ya tiene segunda temporada confirmada.",
+          "url": "https://www.sensacine.com/noticias/series/noticia-1000233634/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Dragon Ball Super: Beerus triunfa en Netflix pese a las polémicas por su doblaje.",
+          "url": "https://www.levelup.com/noticias/dragon-ball-super-beerus-es-un-exito-en-streaming-y-triunfa-en-netflix-pese-a-las-polemicas-pero-es-menos-popular-que-la-adaptacion-de-un-videojuego/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Ridley Scott usó metraje de una película de Kubrick para darle un final feliz a Blade Runner.",
+          "url": "https://www.espinof.com/directores-y-guionistas/ridley-scott-necesitaba-final-feliz-para-blade-runner-utilizo-metraje-pelicula-stanley-kubrick-era-desastre",
+          "medios": 2
+        },
+        {
+          "text": "Kevin Feige cuenta que Patrick Stewart no paraba de hacer spoilers de Star Trek durante su primer rodaje en Marvel.",
+          "url": "https://comicbook.com/movies/news/kevin-feige-reveals-patrick-stewart-kept-spoiling-star-trek-while-filming-first-mcu-appearance/",
+          "medios": 2,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Manchester United sufrió una humillante goleada ante Brentford y Old Trafford estalló contra el equipo.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-se-cae-a-pedazos-old-trafford-fue-el-teatro-de-las-pesadillas-tras-la-humillante-goleada-contra-brentford-en-premier-league-3605187",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "Santa Fe y Nacional empataron en El Campín en la tercera fecha de los cuadrangulares de la Liga BetPlay.",
+          "url": "https://colombia.as.com/futbol/santa-fe-expone-a-nacional-pero-apenas-empata-en-el-campin-f202611-n/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "América denunció un acto racista contra Dany Rosero en El Campín; el alcalde Galán rechazó la agresión.",
+          "url": "https://www.marca.com/co/2026/11/28/america-denuncia-acto-racista-dany-rosero-campin-juego-millonarios.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Quedó definido el rival de la Selección Colombia en los dieciseisavos del Mundial Sub-17.",
+          "url": "https://www.semana.com/deportes/articulo/mundial-sub-17-definido-el-proximo-rival-de-la-seleccion-colombia-en-dieciseisavos-de-final/202635/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Luis Díaz jugó el segundo tiempo con el Bayern Múnich ante el Hamburgo en la Bundesliga.",
+          "url": "https://www.semana.com/deportes/articulo/asi-le-fue-al-bayern-munich-ante-hamburgo-con-luis-diaz-en-el-segundo-vibra-la-bundesliga/202634/",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Real Madrid se midió al Alavés en LaLiga: las notas de sus jugadores.",
+          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256796/1x1-real-madrid-alaves.html",
+          "medios": 8
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
