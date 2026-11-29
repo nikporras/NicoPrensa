@@ -228,7 +228,7 @@
           ? "R$ " + d.toFixed(2).replace(".", ",")
           : "$" + Math.round(d).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
         var txt = Math.abs(p) < 0.05 ? "= igual"
-          : (p > 0 ? "▲ " : "▼ ") + plata + "\n" + Math.abs(p).toFixed(1).replace(".", ",") + "%";
+          : (p > 0 ? "▲ " : "▼ ") + Math.abs(p).toFixed(1).replace(".", ",") + "%\n" + (p > 0 ? "+" : "-") + plata;
         var v = el("span", "var", txt);
         v.title = "Frente a la edición anterior";
         cajas[k].appendChild(v);
