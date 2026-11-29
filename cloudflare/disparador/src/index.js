@@ -29,16 +29,21 @@ async function lanzar(env) {
 }
 
 async function avisar(env, texto) {
-  if (!env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) {
+  // Se quitan espacios y saltos de línea que se cuelan al pegar los secretos.
+  const token = (env.TELEGRAM_TOKEN || "").replace(/\s/g, "");
+  const chat = (env.TELEGRAM_CHAT || "").replace(/\s/g, "");
+  if (!token || !chat) {
     console.log(`Sin Telegram configurado. Aviso: ${texto}`);
-    return;
+    return "sin configurar";
   }
-  const r = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
+  const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: texto }),
+    body: JSON.stringify({ chat_id: chat, text: texto }),
   });
-  console.log(`Telegram respondió ${r.status}`);
+  const detalle = r.ok ? "" : (await r.text()).slice(0, 200);
+  console.log(`Telegram respondió ${r.status} ${detalle}`);
+  return `${r.status} ${detalle}`.trim();
 }
 
 // Fecha de hoy en Londres, como 2026-11-29.
@@ -87,8 +92,8 @@ export default {
       return new Response("No encontrado", { status: 404 });
     }
     if (datos.get("probar") === "telegram") {
-      await avisar(env, "✅ NicoPrensa: prueba de aviso desde el disparador.");
-      return new Response("OK: aviso enviado (si Telegram está configurado)");
+      const tg = await avisar(env, "✅ NicoPrensa: prueba de aviso desde el disparador.");
+      return new Response(`Telegram respondió: ${tg}`);
     }
     if (datos.get("probar") === "revision") {
       await revisar(env);
