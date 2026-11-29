@@ -1,0 +1,52 @@
+name: Aviso por Telegram
+
+# Envía a Telegram el bloque del día (listo para copiar a WhatsApp) en cuanto se publica.
+# También sirve para mandar un texto cualquiera con el botón "Run workflow".
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/mensajes/*.txt"
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: "Texto a enviar (vacío = el último mensaje guardado)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Enviar a Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          TEXTO: ${{ inputs.texto }}
+        run: |
+          if [ -z "$TELEGRAM_TOKEN" ] || [ -z "$TELEGRAM_CHAT" ]; then
+            echo "Faltan los secretos TELEGRAM_TOKEN y TELEGRAM_CHAT. No se envía nada."
+            exit 0
+          fi
+          if [ -n "$TEXTO" ]; then
+            printf '%s' "$TEXTO" > /tmp/mensaje.txt
+          else
+            ultimo=$(ls data/mensajes/*.txt | sort | tail -1)
+            echo "Enviando $ultimo"
+            cp "$ultimo" /tmp/mensaje.txt
+          fi
+          curl -sS --fail-with-body -o /tmp/respuesta.json -X POST \
+            "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT}" \
+            --data-urlencode "disable_web_page_preview=true" \
+            --data-urlencode "text@/tmp/mensaje.txt" \
+            || { echo "Telegram rechazó el mensaje:"; cat /tmp/respuesta.json; exit 1; }
+          echo "Enviado."

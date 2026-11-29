@@ -1,8 +1,12 @@
 // Disparador del mensajero de NicoPrensa.
-// Lanza el workflow de GitHub "Candidatos del día" sin depender del reloj de GitHub.
+// 1) Lanza el workflow de GitHub "Candidatos del día" sin depender del reloj de GitHub.
+// 2) Más tarde revisa que la edición del día se haya publicado.
+// Si algo sale mal, avisa por Telegram.
 
 const URL_GITHUB =
   "https://api.github.com/repos/nikporras/NicoPrensa/actions/workflows/candidatos.yml/dispatches";
+const URL_DATOS = "https://raw.githubusercontent.com/nikporras/NicoPrensa/main/data/";
+const CRON_REVISION = "30 8 * * *";
 
 async function lanzar(env) {
   if (!env.GH_TOKEN) {
@@ -24,9 +28,44 @@ async function lanzar(env) {
   return { ok: r.status === 204, status: r.status, detalle };
 }
 
+async function avisar(env, texto) {
+  if (!env.TELEGRAM_TOKEN || !env.TELEGRAM_CHAT) {
+    console.log(`Sin Telegram configurado. Aviso: ${texto}`);
+    return;
+  }
+  const r = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT, text: texto }),
+  });
+  console.log(`Telegram respondió ${r.status}`);
+}
+
+// Fecha de hoy en Londres, como 2026-11-29.
+function hoy() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+}
+
+async function existe(archivo) {
+  const r = await fetch(URL_DATOS + archivo, { headers: { "User-Agent": "nicoprensa-disparador" } });
+  return r.status === 200;
+}
+
+async function revisar(env) {
+  const fecha = hoy();
+  const faltas = [];
+  if (!(await existe(`candidatos/resumen-${fecha}.md`))) faltas.push("el mensajero no dejó candidatos");
+  if (!(await existe(`${fecha}.json`))) faltas.push("la edición no se publicó en la página");
+  else if (!(await existe(`mensajes/${fecha}.txt`))) faltas.push("la edición se publicó pero no se guardó el mensaje");
+  console.log(`Revisión ${fecha}: ${faltas.length ? faltas.join("; ") : "todo bien"}`);
+  if (faltas.length) await avisar(env, `⚠️ NicoPrensa ${fecha}: ${faltas.join("; ")}.`);
+}
+
 export default {
   // Lo llama el cron de Cloudflare.
   async scheduled(evento, env, ctx) {
+    if (evento.cron === CRON_REVISION) return revisar(env);
+
     let res = await lanzar(env);
     console.log(`GitHub respondió ${res.status} ${res.detalle}`);
     if (!res.ok && res.status !== 401 && res.status !== 403 && res.status !== 404) {
@@ -35,14 +74,25 @@ export default {
       res = await lanzar(env);
       console.log(`Segundo intento: GitHub respondió ${res.status} ${res.detalle}`);
     }
-    if (!res.ok) throw new Error(`No se pudo lanzar el workflow (${res.status})`);
+    if (!res.ok) {
+      await avisar(env, `⚠️ NicoPrensa: no se pudo lanzar el mensajero. GitHub respondió ${res.status} ${res.detalle}`);
+      throw new Error(`No se pudo lanzar el workflow (${res.status})`);
+    }
   },
 
-  // Solo para pruebas: https://disparador.<tu-subdominio>.workers.dev/?clave=...
+  // Solo para pruebas: /?clave=...  (añade &probar=telegram o &probar=revision para esas pruebas)
   async fetch(peticion, env) {
-    const clave = new URL(peticion.url).searchParams.get("clave");
-    if (!env.CLAVE || clave !== env.CLAVE) {
+    const datos = new URL(peticion.url).searchParams;
+    if (!env.CLAVE || datos.get("clave") !== env.CLAVE) {
       return new Response("No encontrado", { status: 404 });
+    }
+    if (datos.get("probar") === "telegram") {
+      await avisar(env, "✅ NicoPrensa: prueba de aviso desde el disparador.");
+      return new Response("OK: aviso enviado (si Telegram está configurado)");
+    }
+    if (datos.get("probar") === "revision") {
+      await revisar(env);
+      return new Response("OK: revisión hecha, mira los logs");
     }
     const res = await lanzar(env);
     console.log(`Prueba manual: GitHub respondió ${res.status} ${res.detalle}`);

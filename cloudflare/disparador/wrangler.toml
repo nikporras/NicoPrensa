@@ -7,10 +7,12 @@ compatibility_date = "2026-11-01"
 workers_dev = true
 preview_urls = false
 
-# Hora en UTC: 05:10. La tarea que arma la edición corre a las 06:44 de Londres
-# (05:44 UTC en verano), así que sirve todo el año.
+# Horas en UTC.
+# 05:10  lanza el mensajero. La tarea que arma la edición corre a las 06:44 de Londres
+#        (05:44 UTC en verano), así que sirve todo el año.
+# 08:30  revisa que la edición del día se haya publicado; si no, avisa por Telegram.
 [triggers]
-crons = ["10 5 * * *"]
+crons = ["10 5 * * *", "30 8 * * *"]
 
 # Guarda los console.log para verlos en el panel de Cloudflare.
 [observability]
@@ -19,3 +21,5 @@ enabled = true
 # Secretos (se ponen en Cloudflare, NUNCA en este archivo):
 #   GH_TOKEN  token de GitHub con permiso Actions (lectura y escritura) solo para este repo
 #   CLAVE     palabra secreta para la prueba manual con ?clave=
+#   TELEGRAM_TOKEN  token del bot de Telegram
+#   TELEGRAM_CHAT   número del chat donde llegan los avisos

@@ -55,6 +55,17 @@ jobs:
           done
           exit 1
 
+      - name: Avisar por Telegram si algo anduvo mal
+        if: failure() || steps.recoger.outcome == 'failure'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+        run: |
+          [ -z "$TELEGRAM_TOKEN" ] && exit 0
+          curl -sS -o /dev/null -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT}" \
+            --data-urlencode "text=⚠️ NicoPrensa: el mensajero terminó con errores. Revisa ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" || true
+
       - name: Avisar si algo anduvo mal
         if: steps.recoger.outcome == 'failure'
         run: |
