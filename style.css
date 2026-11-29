@@ -65,6 +65,7 @@ a.cal-day[aria-current]{background:var(--pill);color:var(--on-pill)}
 .story-card{flex:0 0 88%;scroll-snap-align:start;min-height:21rem;border-radius:28px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;position:relative;overflow:hidden;color:#fff;isolation:isolate}
 .story-card::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--art)}
 .story-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,12,25,0) 15%,rgba(10,12,25,.8) 100%)}
+.story-card .cat{display:block;font:700 .9rem var(--display);letter-spacing:.01em;margin-bottom:2px}
 .story-card .src{font:600 .82rem var(--body);opacity:.92}
 .story-card h3{margin:0;font:600 1.4rem/1.22 var(--display);letter-spacing:-.01em;text-wrap:pretty;overflow-wrap:anywhere}
 .story-card .more{margin:0;font-size:.95rem;opacity:.88;overflow-wrap:anywhere}

@@ -46,31 +46,36 @@
           "text": "Netanyahu propuso a Gadi Eisenkot un gobierno rotatorio en el que este sería el próximo primer ministro de Israel.",
           "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
           "verified": true,
-          "medios": 13
+          "medios": 13,
+          "seccion": "politica"
         },
         {
           "text": "Palmeiras venció a Estudiantes de La Plata y es campeón de la Copa Libertadores 2026, con el colombiano Jhon Arias como protagonista.",
           "url": "https://www.eltiempo.com/deportes/futbol-internacional/con-jhon-arias-como-protagonista-palmeiras-es-el-campeon-de-la-copa-libertadores-2026-vencio-en-la-final-a-estudiantes-de-la-plata-3605239",
           "verified": true,
-          "medios": 9
+          "medios": 9,
+          "seccion": "futbol"
         },
         {
           "text": "El Kuomintang retuvo las alcaldías de Taipéi y Nuevo Taipéi en las elecciones locales de Taiwán; China dice que la reunificación es inevitable.",
           "url": "https://www.dw.com/es/el-kuomintang-retiene-las-alcaldías-de-taipéi-y-nuevo-taipéi-en-las-elecciones-municipales-de-taiwán/a-80085629?maca=spa-rss-sp-all-1122-rdf",
           "verified": true,
-          "medios": 10
+          "medios": 10,
+          "seccion": "politica"
         },
         {
           "text": "El Tribunal del Mar rechazó el pedido de Argentina para frenar Sea Lion, el proyecto petrolero británico en las Malvinas. Argentina dice que no es la última palabra.",
           "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
           "verified": true,
-          "medios": 7
+          "medios": 7,
+          "seccion": "politica"
         },
         {
           "text": "España vota hoy en elecciones generales anticipadas, con Pedro Sánchez, Alberto Núñez Feijóo y Santiago Abascal como principales aspirantes.",
           "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/guia-dudas-elecciones-generales-29n.aspx",
           "verified": true,
-          "medios": 5
+          "medios": 5,
+          "seccion": "politica"
         }
       ],
       "tambien": []

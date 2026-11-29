@@ -111,7 +111,7 @@
     if (m) return [m[1].replace(/[.:]$/, ""), mayus(m[2])];
     return [texto, ""];
   }
-  function carrusel(sec) {
+  function carrusel(sec, secciones) {
     var g = el("section", "group a-top");
     g.setAttribute("aria-label", sec.title);
     var total = (sec.stories || []).length;
@@ -134,6 +134,9 @@
       var partes = dividir(st.text);
       var src = esHttps(st.url) ? fuente(st.url) : "";
       if (LANG[st.lang]) src += (src ? " · " : "") + LANG[st.lang];
+      // Arriba del medio va la categoría de la noticia (⚽ Fútbol, 🏛️ Política...), si la edición la trae.
+      var cat = (secciones || {})[st.seccion];
+      if (cat) c.appendChild(el("span", "cat", cat.emoji + " " + cat.title));
       if (src) c.appendChild(el("span", "src", src));
       c.appendChild(el("h3", "", partes[0]));
       if (partes[1]) c.appendChild(el("p", "more", partes[1]));
@@ -458,7 +461,9 @@
     var secs = ed.sections || [];
     var top = secs.filter(function (s) { return s.id === "top"; })[0];
     var resto = secs.filter(function (s) { return s !== top; });
-    if (top && top.stories && top.stories.length) app.appendChild(carrusel(top));
+    var porId = {};
+    (ed.sections || []).forEach(function (x) { if (x.id !== "top") porId[x.id] = x; });
+    if (top && top.stories && top.stories.length) app.appendChild(carrusel(top, porId));
     if (ed.resumen && ed.resumen.length) app.appendChild(enPocas(ed.resumen));
     var t = tasas(ed.rates);
     app.appendChild(t);
