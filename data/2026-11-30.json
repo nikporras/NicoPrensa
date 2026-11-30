@@ -1,0 +1,450 @@
+{
+  "date": "2026-11-30",
+  "title": "Muere Mike Love, cofundador de The Beach Boys",
+  "rates": {
+    "dolar": "$3.498,46",
+    "libra": "$4.582,37",
+    "real": "R$ 7,28"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Oriente antioqueño rechaza el Área Metropolitana"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Fachin se aparta de la elección del STF"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Arranca en La Haya el juicio a Duterte"
+    },
+    {
+      "emoji": "💻",
+      "text": "SpaceX niega que Irán usara Starlink"
+    },
+    {
+      "emoji": "🎮",
+      "text": "GTA 6 causa un efecto inesperado en DualSense"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Avenida Brasil 2 revela elenco y fotos"
+    },
+    {
+      "emoji": "⚽",
+      "text": "City y Arsenal empatan 2-2 entre polémica"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Murió a los 85 años Mike Love, cantante y cofundador de The Beach Boys, una de las bandas más influyentes del pop estadounidense.",
+          "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 12,
+          "seccion": "cine"
+        },
+        {
+          "text": "El PP de Alberto Núñez Feijóo ganó las elecciones generales en España y, junto con Vox, suma mayoría absoluta (184 de 350 escaños). Pedro Sánchez pierde el poder tras ocho años.",
+          "url": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "La reunión entre Benjamin Netanyahu y Gadi Eisenkot terminó sin acuerdo para formar un gobierno de unidad en Israel.",
+          "url": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
+          "verified": true,
+          "medios": 12,
+          "seccion": "politica"
+        },
+        {
+          "text": "Kim Jong-un inicia su primera visita de Estado a China, invitado por Xi Jinping, para reforzar la cooperación entre los dos países.",
+          "url": "https://es.euronews.com/2026/11/30/kim-jong-un-viaja-china-visita-estado-para-reforzar-cooperacion",
+          "verified": true,
+          "medios": 11,
+          "seccion": "politica"
+        },
+        {
+          "text": "Estados Unidos dice que atacó un barco iraní que colocaba minas navales en el estrecho de Ormuz, ruta clave del petróleo mundial.",
+          "url": "https://www.dw.com/es/ee-uu-dice-que-atacó-un-barco-iraní-que-colocaba-minas-navales-en-el-estrecho-de-ormuz/a-80093917?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Ganó el NO en la consulta del Área Metropolitana del Valle de San Nicolás: 83.207 votos contra 20.816, con abstención del 72,7%. Álvaro Uribe había votado por el sí.",
+          "url": "https://www.elcolombiano.com/inicio/resultados-consulta-area-metropolitana-valle-san-nicolas-no-JD44217925",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Iván Cepeda pidió a su aliado Carlos Caicedo presentarse ante la justicia colombiana, tras su captura en España por una solicitud de Interpol.",
+          "url": "https://www.semana.com/politica/articulo/debe-presentarse-y-responder-el-llamado-de-la-justicia-en-colombia-ivan-cepeda-busca-desligarse-de-carlos-caicedo/202624/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Con una implosión controlada derribaron en Pereira el edificio Invico, de 15 pisos, muy dañado por el terremoto de agosto.",
+          "url": "https://www.elespectador.com/colombia/mas-regiones/en-video-asi-fue-la-implosion-del-emblematico-edificio-invico-en-pereira/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "XM advierte que 1,4 millones de usuarios de Afinia en el Caribe podrían quedarse sin luz el 7 de diciembre si la empresa no paga sus garantías.",
+          "url": "https://www.larepublica.co/empresas/usuarios-de-afinia-quedarian-sin-luz-el-7-de-diciembre-por-la-crisis-financiera-4536296",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El presidente De la Espriella anunció medidas cautelares sobre 34 bienes del Tren de Aragua en Antioquia y Norte de Santander, avaluados en unos 7.000 millones de pesos.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-plan-contra-las-finanzas-del-tren-de-aragua-34-bienes-bajo-extincion-de-dominio-vamos-por-sus-fortunas-3605342",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Habrá cortes de agua en 23 zonas de Bogotá entre el 30 de noviembre y el 3 de diciembre.",
+          "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-11/cortes-de-agua-en-bogota-del-30-de-noviembre-al-3-de-diciembre-2026",
+          "medios": 3
+        },
+        {
+          "text": "De la Espriella responde a antiguos líderes de las FARC que dicen no tener plata para reparar a las víctimas.",
+          "url": "https://www.semana.com/politica/articulo/ya-salieron-a-decir-los-narcoterroristas-de-las-farc-que-ellos-no-tienen-plata-y-que-son-pobres-abelardo-de-la-espriella/202619/",
+          "medios": 4
+        },
+        {
+          "text": "Una capitana del Gaula lideró la negociación durante la toma del Éxito de Cartagena.",
+          "url": "https://www.elespectador.com/colombia/cartagena/se-conocio-como-capitana-del-gaula-lidero-negociacion-en-la-toma-del-exito-de-cartagena/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Edson Fachin, presidente del STF, dijo que no le corresponde sugerir a Lula nombres para la Corte y que el Senado debe analizar la elección.",
+          "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Bukele lanzó un ultimátum a las pandillas de Haití: exige la entrega de cuatro técnicos desaparecidos y amenaza con ampliar la ofensiva.",
+          "url": "https://www.semana.com/mundo/articulo/lo-que-viene-despues-no-sera-bonito-bukele-lanza-ultimatum-a-las-pandillas-en-haiti-y-plantea-una-sorpresiva-propuesta/202637/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Murió Eunício Oliveira, diputado federal y expresidente del Senado de Brasil.",
+          "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Un cortocircuito en un tren de la línea 11 Coral, en la estación Brás de São Paulo, hizo que pasajeros huyeran caminando por los rieles.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-mostra-fogo-em-trem-na-estacao-bras-passageiros-andam-nos-trilhos/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Valdemar Costa Neto dice que el PL no quiere ministerios en el gobierno de Lula, sino negociar la amnistía.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/valdemar-rebate-presidente-do-pt-diz-que-pl-nao-quer-ministerio-mas-negociar-anistia.shtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Santarém, en Pará, decreta emergencia tras 172 casos de intoxicación por humo.",
+          "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/santarem-pa-decreta-emergencia-apos-172-casos-de-intoxicacao-por-fumaca/",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Argentina promete mantener su reclamo contra la exploración petrolera en las Malvinas.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-no-es-la-%C3%BAltima-palabra-argentina-promete-mantener-su-reclamo-contra-la-exploraci%C3%B3n-petrolera-en-las-malvinas",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Comienza en La Haya el juicio de la Corte Penal Internacional contra el expresidente filipino Rodrigo Duterte por crímenes de lesa humanidad en su guerra contra las drogas.",
+          "url": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Jensen Huang, jefe de Nvidia, comparece ante el Congreso de EE.UU., que lo cuestionará por seguridad nacional y posible contrabando de chips a China.",
+          "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El Gobierno británico advierte que otros ministerios podrían sufrir ciberataques tras el hackeo al DWP.",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Trump celebró la derrota de Pedro Sánchez: dijo que hizo un trabajo muy malo y que merecía perder.",
+          "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Vox, de Santiago Abascal, ganó unos 20 escaños más que en 2023 y será clave para que Feijóo gobierne.",
+          "url": "https://www.semana.com/mundo/articulo/santiago-abascal-el-lider-de-vox-al-que-apoyo-abelardo-de-la-espriella-es-uno-de-los-ganadores-de-las-elecciones-en-espana/202610/",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Kimi Antonelli ganó el Gran Premio de Qatar de Fórmula 1 y George Russell quedó sin consuelo.",
+          "url": "https://elpais.com/deportes/formula-1/2026-11-29/no-hay-consuelo-para-russell-en-un-gp-de-qatar-que-gana-antonelli.html",
+          "medios": 7
+        },
+        {
+          "text": "Las elecciones en España abren un superciclo electoral en Europa.",
+          "url": "https://english.elpais.com/spain/2026-11-29/spain-kicks-off-an-electoral-supercycle-in-europe.html",
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Así es la carrera de Núñez Feijóo, el líder que llegó con la misión de acabar con Sánchez.",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "SpaceX negó que militares iraníes usaran Starlink para atacar a fuerzas de EE.UU., aunque Trump dijo que es posible.",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-forcas-dos-eua/",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Anthropic negó que su IA Claude esté entrenada para sabotear el trabajo de los usuarios, tras quejas en proyectos de aprendizaje.",
+          "url": "https://www.infobae.com/tecno/2026/11/28/claude-no-sabotea-el-trabajo-asegura-un-ejecutivo-de-anthropic-ante-quejas-de-usuarios-de-proyectos-de-aprendizaje/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Samsung creó unas gafas inteligentes ultradelgadas, de 1,5 milímetros, pensadas para leer incluso bajo el sol.",
+          "url": "https://www.infobae.com/tecno/2026/11/29/asi-son-las-gafas-inteligentes-ultradelgadas-de-15-milimetros-para-leer-en-el-sol-creadas-por-samsung/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un cohete surcoreano fue lanzado con éxito desde la base de Alcântara, en Brasil, en una prueba de propulsión y control de vuelo.",
+          "url": "https://www.cnnbrasil.com.br/ciencia/foguete-sul-coreano-e-lancado-com-sucesso-em-alcantara-teste-validou-propulsao-e-controle-de-voo-nova-operacao-ocorre-em-dezembro/",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Microsoft elimina por fin el cliente Telnet de Windows, una herramienta de red con décadas de historia.",
+          "url": "https://hipertextual.com/software/microsoft-por-fin-se-deshace-del-cliente-telnet-de-windows/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Otro ejecutivo de Nvidia, además de Jensen Huang, tiene una relación que hoy investiga el FBI.",
+          "url": "https://www.infobae.com/estados-unidos/2026/11/28/no-fue-solo-jensen-huang-el-otro-ejecutivo-de-nvidia-con-una-relacion-que-hoy-investiga-el-fbi/",
+          "medios": 2
+        },
+        {
+          "text": "Un experimento usa inteligencia artificial para descubrir si existe una fuerza desconocida en el universo.",
+          "url": "https://www.infobae.com/tecno/2026/11/28/el-experimento-que-usa-ia-para-descubrir-si-existe-una-fuerza-extrana-en-el-universo/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Jugadores de GTA 6 en PS5 reportan un efecto inesperado en los mandos DualSense y comparten recomendaciones.",
+          "url": "https://www.levelup.com/noticias/grand-theft-auto-6-tiene-un-efecto-inesperado-en-playstation-5-que-afecta-a-los-dualsense-y-los-jugadores-comparten-recomendaciones/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Todd Howard dice que la mayor parte de Bethesda ya trabaja en The Elder Scrolls VI y que el equipo lo juega a diario.",
+          "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-vi/noticias/mayor-parte-estudio-esta-trabajando-todd-howard-habla-desarrollo-the-elder-scrolls-6",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El futuro de GTA 6 no sería solo GTA Online: podría traer buenas noticias para los fans del modo historia.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/no-todo-seria-gta-online-futuro-gta-6-podria-traer-buenas-noticias-para-fans-modo-historia",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El éxito de GTA 6 está golpeando las ventas de otros videojuegos, aunque tres títulos salen beneficiados.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-esta-haciendo-dano-a-ventas-otros-videojuegos-hay-tres-titulos-que-se-estan-beneficiando-su-exito",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "La avalancha de juegos basura en Steam empieza a tener consecuencias negativas para los desarrolladores.",
+          "url": "https://www.3djuegos.com/pc/noticias/avalancha-juegos-basura-steam-tiene-sus-primeras-consecuencias-no-nada-buenas-para-desarrolladores",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Aparecen falsos ports de GTA VI para PC que esconden malware.",
+          "url": "https://www.infobae.com/tecno/2026/11/28/aparecen-falsos-ports-de-gta-vi-para-pc-con-malware/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Globo mostró las primeras fotos, la historia y el elenco de Avenida Brasil 2, con el regreso de Carminha, Nina y Tufão.",
+          "url": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/11/30/avenida-brasil-2-fotos-historia-e-elenco-tudo-sobre-a-volta-de-carminha-nina-e-tufao.ghtml",
+          "verified": false,
+          "medios": 1,
+          "lang": "pt"
+        },
+        {
+          "text": "La nueva etapa de Dragon Ball Super con Beerus corrige una gran incongruencia de la saga, pero elimina a un personaje clásico.",
+          "url": "https://www.levelup.com/noticias/dragon-ball-super-beerus-corrige-una-de-las-mayores-incongruencias-de-la-franquicia-pero-tambien-elimina-por-completo-un-personaje-clasico-del-anime/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Carrie Coon habla de las escenas de la cena presidencial en la nueva temporada de The Gilded Age.",
+          "url": "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Existe una versión de tres horas de Harry Potter y la piedra filosofal, que da argumentos a Warner Bros. para la nueva adaptación.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/hay-version-harry-potter-piedra-filosofal-tres-horas-que-deja-motivos-a-warner-bros-para-remake",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Bruce Willis aparece en una emotiva foto con su hija, en medio de su enfermedad.",
+          "url": "https://www.semana.com/gente/articulo/en-medio-de-su-enfermedad-bruce-willis-protagoniza-una-emotiva-foto-con-su-hija-asi-luce-el-actor/202601/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El País recomienda diez series para olvidarse de la actualidad política y de las elecciones.",
+          "url": "https://elpais.com/television/series/2026-11-29/diez-series-para-escapar-de-la-actualidad-politica-y-olvidarte-de-las-elecciones.html",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Manchester City y Arsenal empataron 2-2 en la Premier League, y el City publicó un duro comunicado contra el arbitraje.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257121/duro-comunicado-manchester-city-arbitraje-arsenal.html",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Medellín venció a Once Caldas en los cuadrangulares de la Liga BetPlay y es nuevo líder del Grupo A.",
+          "url": "https://colombia.as.com/futbol/dim-se-ilusiona-vence-a-once-caldas-y-es-lider-del-grupo-a-f202611-n/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Jhon Arias, campeón de la Libertadores con Palmeiras, pasó de fichaje cuestionado a pieza indispensable y habló duro de su pasado.",
+          "url": "https://www.marca.com/co/2026/11/29/jhon-arias-habla-duro-pasado-campeon-copa-libertadores.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Raphinha marcó un hat-trick en la goleada del Barcelona al Deportivo en LaLiga.",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261129/1004257040/raphinha-recupera-gol-distanciarse-pichichi-superar-ronaldinho.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Tottenham ganó en la Premier con una gran actuación de James Maddison, autor de un gol olímpico.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257039/tottenham-vence-batuta-maddison.html",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Dimayor denunciará ante la Fiscalía al hincha del acto racista en Millonarios vs. América.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-denunciara-ante-la-fiscalia-al-hincha-protagonista-del-acto-de-racismo-en-el-juego-millonarios-vs-america-3605387",
+          "medios": 5
+        },
+        {
+          "text": "El Liverpool sufrió una dura derrota en la Premier League.",
+          "url": "https://as.com/futbol/internacional/varapalo-para-el-liverpool-f202611-n/",
+          "medios": 6
+        },
+        {
+          "text": "Abel Ferreira se convierte en el segundo técnico más ganador de la historia de la Libertadores.",
+          "url": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/11/29/tetra-do-palmeiras-na-libertadores-vira-novo-emblema-do-talento-de-abel-ferreira.ghtml",
+          "medios": 9,
+          "lang": "pt"
+        },
+        {
+          "text": "El Flamengo, campeón del Brasileirão, empató 2-2 con el Coritiba.",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/campeao-flamengo-empata-com-coritiba-e-ve-pedro-colando-na-artilharia/",
+          "medios": 7,
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
