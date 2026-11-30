@@ -1,15 +1,9 @@
 name: Candidatos del día
 
 on:
-  schedule:
-    # GitHub a veces se salta o retrasa un horario. Por eso hay varios intentos cada madrugada (UTC),
-    # todos antes de la tarea que arma la edición. Cada corrida reemplaza a la anterior.
-    - cron: "17 3 * * *"
-    - cron: "47 3 * * *"
-    - cron: "17 4 * * *"
-    - cron: "47 4 * * *"
-    - cron: "17 5 * * *"
-  workflow_dispatch:        # botón manual "Run workflow"
+  # Lo lanza cada mañana el worker de Cloudflare (cloudflare/disparador), a las 07:20 de Londres.
+  # Los horarios propios de GitHub se quitaron porque llegaban con 8 a 10 horas de retraso.
+  workflow_dispatch:        # también sirve el botón manual "Run workflow"
 
 permissions:
   contents: write
