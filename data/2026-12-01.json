@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-01",
+  "title": "Sarkozy, condenado a cinco años de cárcel por la financiación libia",
+  "rates": {
+    "dolar": "$3.495,77",
+    "libra": "$4.570,39",
+    "real": "R$ 7,27"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "El desempleo en Colombia sube al 8,4%"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula nombra a Alckmin ministro de Seguridad"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Juez frena el fusilamiento del autor de Fort Hood"
+    },
+    {
+      "emoji": "💻",
+      "text": "Anthropic retrasa su próximo modelo de IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "GTA 6 recibe un parche con 117 cambios"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Primer tráiler de Star Wars: Starfighter"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Luis Díaz volvería a ser titular en el Bayern"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "El expresidente francés Nicolas Sarkozy fue declarado culpable de asociación ilícita y condenado a cinco años de cárcel por buscar financiación del régimen libio de Gadafi para su campaña.",
+          "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "El brote de ébola en la República Democrática del Congo ya supera las 6.000 muertes y los 12.000 casos, el peor de su historia. Los ataques al personal de salud frenan la respuesta.",
+          "url": "https://www.elnuevodia.com/noticias/mundo/notas/emergencia-en-el-congo-brote-de-ebola-ya-supera-las-6000-muertes/",
+          "verified": true,
+          "medios": 4,
+          "seccion": "politica"
+        },
+        {
+          "text": "Estonia cerró sus cinco pasos fronterizos con Rusia, sin fecha de reapertura, tras acusar a la inteligencia militar rusa de un intento de sabotaje contra una fábrica de drones.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/01/estonia-cerro-sus-cinco-pasos-fronterizos-con-rusia-en-respuesta-a-un-ataque-de-moscu-contra-una-fabrica-de-drones/",
+          "verified": true,
+          "medios": 10,
+          "seccion": "politica"
+        },
+        {
+          "text": "Pedro Sánchez dimitió como secretario general del PSOE tras la derrota del 29N y no recogerá su acta de diputado. Una gestora dirigirá el partido.",
+          "url": "https://www.infobae.com/espana/2026/11/30/pedro-sanchez-dimite-deja-su-cargo-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29n/",
+          "verified": true,
+          "medios": 4,
+          "seccion": "politica"
+        },
+        {
+          "text": "Un terremoto de magnitud 6,8 sacudió el sur de México y se sintió con fuerza en la capital.",
+          "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "seccion": "latam"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El desempleo en Colombia subió al 8,4% en octubre, según el DANE.",
+          "url": "https://elpais.com/america-colombia/2026-11-30/el-desempleo-en-colombia-sube-al-84-en-octubre.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El presidente De la Espriella se reunió con congresistas en Barranquilla para destrabar la Ley de Rescate, que busca unos 90 billones de pesos al año.",
+          "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-busca-acordar-ley-rescate-con-el-congreso-las-propuestas-que-se-llevaran-a-reunion-en-barranquilla-507427",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Subió a tres el número de militares muertos por el ataque con drones a una base del Ejército en el sur de Bolívar. Hay además 12 heridos.",
+          "url": "https://www.semana.com/nacion/articulo/se-eleva-a-tres-el-numero-de-militares-asesinados-tras-ataque-con-drones-a-base-del-ejercito-en-el-sur-de-bolivar/202617/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La gasolina y el ACPM no subirán en diciembre. El galón de corriente seguirá en $16.331 en Bogotá.",
+          "url": "https://www.portafolio.co/economia/gobierno/gobierno-mantiene-congelados-los-precios-de-la-gasolina-corriente-y-el-acpm-estos-son-los-precios-por-ciudad-507455",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un incendio forestal en Subachoque (Cundinamarca) amenazó una zona de frailejones cerca del páramo de Guerrero. Bomberos y apoyo aéreo atienden la emergencia.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-incendio-forestal-en-zona-boscosa-de-subachoque-cundinamarca-cerca-del-paramo-de-guerrero-cuerpos-de-bomberos-atienden-la-emergencia-3605733",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Universidad Nacional confirmó que la congresista Isabel Zuleta no figura como graduada de la maestría en Historia.",
+          "url": "https://www.elcolombiano.com/colombia/isabel-zuleta-no-se-graduo-historiadora-universidad-nacional-confirmo-EE44265625",
+          "medios": 6
+        },
+        {
+          "text": "Luz María Zapata, exesposa de Germán Vargas Lleras, rompió el silencio y dice que hay chats y audios custodiados.",
+          "url": "https://www.semana.com/politica/articulo/luz-maria-zapata-exesposa-de-german-vargas-lleras-rompe-el-silencio-chats-correos-audios-videos-se-encuentran-custodiados/202616/",
+          "medios": 4
+        },
+        {
+          "text": "El impuesto de renta para quienes ganen desde $3,5 millones salió de la Ley de Rescate.",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/impuesto-de-renta-para-personas-que-ganen-desde-35-millones-fue-una-de-las-medidas-retiradas-de-la-ley-de-rescate-economico/202605/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula anunció a Geraldo Alckmin como nuevo ministro de Seguridad Pública de Brasil.",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "La Primera Sala del Supremo de Brasil mantuvo la suspensión del pasaporte de Flávio Bolsonaro y las demás medidas cautelares en su contra.",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "María Corina Machado presentó su propuesta de plan de gobierno para Venezuela y dijo que la prioridad es recuperar el tiempo perdido.",
+          "url": "https://elpais.com/america/2026-11-30/maria-corina-machado-nuestra-obligacion-es-recuperar-el-tiempo-perdido.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Catorce atletas franceses fueron detenidos en Chile por la presunta profanación del sitio arqueológico del Gigante de Tarapacá.",
+          "url": "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El banco BRB firmó un acuerdo de confidencialidad con la Caixa para evaluar una posible inversión o alianza.",
+          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/brb-assina-acordo-de-confidencialidade-com-caixa-para-avaliar-possivel-investimento-ou-parceria-financeira.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "La Policía Federal de Brasil acusó por segunda vez a Daniel Vorcaro en el caso del Banco Master.",
+          "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-pela-segunda-vez-no-caso-master-veja-proximos-passos/",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Bukele defendió que su misión en Haití es voluntaria y que no habrá consecuencias para quienes la abandonen.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-bukele-defiende-su-misi%C3%B3n-en-hait%C3%AD-es-voluntaria-y-no-habr%C3%A1-consecuencias-para-quienes-la-abandonan",
+          "medios": 5
+        },
+        {
+          "text": "La vacante en el Supremo de Brasil lleva más de 400 días abierta y el Senado sigue esperando la nominación de Lula.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/01/vaga-no-stf-esta-aberta-ha-mais-de-400-dias-e-senado-ainda-aguarda-indicacao-de-lula.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Un juez federal de EE.UU. suspendió el fusilamiento previsto de Nidal Hasan, autor del tiroteo de 2009 en la base de Fort Hood.",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+          "verified": true,
+          "medios": 12,
+          "lang": "en"
+        },
+        {
+          "text": "Gadi Eisenkot dio por rotas las negociaciones para formar gobierno con Netanyahu en Israel.",
+          "url": "https://www.dw.com/es/eisenkot-declara-rotas-negociaciones-para-formar-gobierno-con-netanyahu-en-israel/a-80102698?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "El Parlamento sueco eligió a Ulf Kristersson para un segundo mandato como primer ministro, al frente de un gobierno de centroderecha en minoría.",
+          "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "La investigación penal por el escándalo Horizon del Post Office británico ya identificó a 15 sospechosos clave.",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "China recibió a la oposición taiwanesa tras su revés electoral y repitió su llamado a la \"reunificación\".",
+          "url": "https://www.reuters.com/world/china/china-hosts-taiwan-opposition-after-election-setback-repeats-call-reunification-2026-11-30/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Inglaterra eliminará las pruebas de ortografía y gramática al final de la primaria.",
+          "url": "https://www.bbc.co.uk/news/articles/cw80839p1135o?at_medium=RSS&at_campaign=rss",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Anthropic retrasó el lanzamiento de su próximo modelo de IA para reforzar la seguridad y pidió reglas para un desarrollo más lento.",
+          "url": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Apple lanzó su nueva colección Product RED, con cinco dispositivos, la primera en tres años.",
+          "url": "https://www.semana.com/tecnologia/articulo/apple-anuncia-oficialmente-su-nueva-coleccion-product-red-los-5-dispositivos-que-apoyan-una-causa-solidaria/202631/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El primer ministro británico, Andy Burnham, advirtió que la IA llega a un \"punto de inflexión\" y pidió nuevas salvaguardas globales.",
+          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Canadá advirtió que algunas webs públicas podrían caerse tras detectar un ciberataque apoyado en inteligencia artificial.",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Jeff Bezos cree que la IA provocará una escasez de trabajadores, no un exceso.",
+          "url": "https://www.infobae.com/tecno/2026/11/30/creo-que-va-a-haber-una-escasez-de-trabajadores-como-resultado-jeff-bezos-sobre-el-efecto-de-la-ia/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Apple alega que OpenAI le robó unos 481 secretos comerciales al contratar a sus empleados.",
+          "url": "https://www.larepublica.co/globoeconomia/apple-alega-que-openai-robo-481-secretos-comerciales-en-campana-de-captacion-4537581",
+          "medios": 2
+        },
+        {
+          "text": "Una enorme franja marrón atraviesa el Atlántico y preocupa a los científicos.",
+          "url": "https://www.semana.com/tecnologia/articulo/el-atlantico-esta-siendo-atravesado-por-una-enorme-franja-marron-sus-consecuencias-preocupan-a-los-cientificos/202628/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Rockstar publicó un nuevo parche de GTA 6 para PS5 y Xbox Series con 117 cambios.",
+          "url": "https://www.xataka.com/videojuegos/nuevo-parche-gta-6-aqui-tienes-117-cambios-actualizacion-rockstar-para-ps5-xbox-series",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Tras perder jugadores por GTA 6, Epic presentó Fortnite Infinite, una nueva era para su battle royale.",
+          "url": "https://generacionxbox.com/fortnite-cambia-de-era-la-nueva-temporada-se-llamara-infinite-season-1/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Red Dead Redemption 2 y Cyberpunk 2077 superan los 100.000 jugadores en Steam mientras se espera GTA 6 en PC.",
+          "url": "https://generacionxbox.com/anos-despues-cyberpunk-2077-y-red-dead-redemption-2-arrasan-en-steam-con-mas-de-100-000-jugadores/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "BioWare confesó que engañó a EA, usando a Xbox como anzuelo, para poder desarrollar Dragon Age: Inquisition.",
+          "url": "https://www.3djuegos.com/juegos/dragon-age-inquisition/noticias/simplemente-mentimos-bioware-engano-a-ea-uso-a-xbox-como-anzuelo-para-poder-desarrollar-su-dragon-age-exitoso",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Llegan las primeras críticas de Warhammer 40.000: Dawn of War 4, muy elogiado como juego de estrategia.",
+          "url": "https://www.3djuegos.com/juegos/warhammer-40000-dawn-of-war-iv/analisis/he-dedicado-29-anos-a-probar-mejores-rts-mercado-este-juego-estrategia-tremendo-analisis-warhammer-40-000-dawn-of-war-4",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Attack on Titan 3 tendrá pronto una demo gratuita y el progreso pasará al juego completo.",
+          "url": "https://www.levelup.com/noticias/attack-on-titan-3-tendra-un-demo-gratuito-muy-pronto-y-podras-llevar-tu-progreso-al-juego-completo/",
+          "medios": 2
+        },
+        {
+          "text": "The Game Awards 2026 abre la votación del público entre sus 30 nominados.",
+          "url": "https://www.levelup.com/noticias/the-game-awards-2026-permitira-a-las-personas-que-se-quejaron-de-la-nominacion-de-gta-6-votar-por-su-propio-goty-cuales-son-los-30-nominados/",
+          "medios": 2
+        },
+        {
+          "text": "Una nueva filtración revela cinco detalles del mando Xbox Elite Series 3.",
+          "url": "https://generacionxbox.com/nueva-filtracion-del-xbox-elite-series-3-cinco-nuevos-detalles-mas-del-esperado-mando/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Salió el primer tráiler de Star Wars: Starfighter, con Ryan Gosling, la primera película alejada de los Skywalker.",
+          "url": "https://www.espinof.com/trailers/star-wars-starfighter-demuestra-que-hay-vida-alla-skywalker-trailer-espectacular",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Nuevo tropiezo de Disney: su última película animada apenas recaudó 32 millones de dólares en el fin de semana de Acción de Gracias.",
+          "url": "https://www.espinof.com/animacion/disney-se-estrella-batacazos-elio-wish-su-nueva-pelicula-apenas-consigue-levantar-32-millones-fin-semana-clave-para-taquilla",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Denis Villeneuve explicó que Dune: Parte Tres se aleja tanto del libro que llamarla El mesías de Dune habría sido deshonesto.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/cuando-adaptas-matas-denis-villeneuve-59-anos-admite-que-dune-parte-tres-se-aleja-libro-que-llamarla-mesias-dune-habria-sido-deshonesto",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Olivia Colman respondió a los rumores de que sería M en la película de James Bond con Robert Pattinson.",
+          "url": "https://ew.com/olivia-colman-addresses-james-bond-rumors-m-robert-pattinson-12290851",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Channing Tatum cree que está demasiado mayor para seguir como Gambito después de Vengadores: Doomsday y Secret Wars.",
+          "url": "https://www.vidaextra.com/cine/channing-tatum-cree-que-esta-demasiado-mayor-para-volver-como-gambito-vengadores-doomsday-secret-wars-creo-que-van-a-elegir-a-alguien-joven",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Ridley Scott elogió En busca del fuego como una película inteligente y brillante.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000234632/",
+          "medios": 2
+        },
+        {
+          "text": "Marvel tomó una decisión difícil con los X-Men originales en Vengadores: Doomsday.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/marvel-ha-tomado-decision-muy-dificil-x-men-originales-vengadores-doomsday-apunta-a-ser-mucho-que-reunion-superheroes",
+          "medios": 3
+        },
+        {
+          "text": "Llegó a Netflix la tercera temporada de una serie histórica que suma 4,3 millones de visualizaciones.",
+          "url": "https://www.sensacine.com/noticias/series/noticia-1000234733/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Luis Díaz ya tiene fecha para volver a ser titular en el Bayern tras su lesión: sería ante el Hertha, según dio a entender Kompany.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/luis-diaz-tiene-fecha-para-volver-a-ser-titular-con-el-bayern-munich-vincent-kompany-dio-pistas-y-hablo-de-su-recuperacion-3605495",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La Dimayor sancionó a Millonarios y América con multas y suspensiones por el juego brusco en los cuadrangulares.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/dimayor-confirma-sanciones-que-afectan-a-america-y-millonarios-482807",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Neymar marcó dos goles, superó los 500 en su carrera y lideró el 3 a 2 del Santos sobre el Vitória.",
+          "url": "https://www.lance.com.br/santos/neymar-ultrapassa-a-marca-de-500-gols-na-carreira-em-vitoria-do-santos.html",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Juan Guillermo Cuadrado vuelve a la convocatoria de Millonarios para el duelo clave ante América en el Pascual.",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/millonarios/millonarios-recupera-a-juan-guillermo-cuadrado-para-el-crucial-duelo-ante-america-de-cali/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Cristiano Ronaldo Jr. entrenó por primera vez con el primer equipo del Al Nassr, el club de su padre.",
+          "url": "https://www.dw.com/es/cristiano-ronaldo-jr-entrena-por-primera-vez-en-el-equipo-de-su-padre-al-nassr/a-80101174?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Así va la tabla de reclasificación de la Liga BetPlay 2026 y los cupos a torneos internacionales.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-reclasificacion-liga-betplay-2026-posiciones-y-cupos-a-copas-internacionales-3605532",
+          "medios": 6
+        },
+        {
+          "text": "Wilmar Roldán y Carlos Betancur ya tienen partidos asignados para la fecha 4 de cuadrangulares.",
+          "url": "https://www.semana.com/deportes/articulo/arbitros-para-la-fecha-4-de-cuadrangulares-definidos-los-partidos-de-wilmar-roldan-y-carlos-betancur/202636/",
+          "medios": 3
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
