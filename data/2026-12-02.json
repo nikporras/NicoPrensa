@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-02",
+  "title": "Muere Warren Buffett a los 96 años",
+  "rates": {
+    "dolar": "$3.490,60",
+    "libra": "$4.580,96",
+    "real": "R$ 7,28"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Se aplaza la ponencia de la ley fiscal"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Detienen a la esposa del expresidente Peña"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Rusia alcanza la residencia del embajador británico"
+    },
+    {
+      "emoji": "💻",
+      "text": "OpenAI y Anthropic piden frenar la superinteligencia"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Kirby para Switch 2 llegará como Game Key Card"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Voltron con Henry Cavill ya tiene tráiler"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Colombia vence a Egipto en el Mundial Sub-17"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Murió Warren Buffett, el legendario inversor de Berkshire Hathaway, a los 96 años. Deja un legado de más de un billón de dólares y fue uno de los grandes filántropos del mundo.",
+          "url": "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 15,
+          "seccion": "politica"
+        },
+        {
+          "text": "Murió en Londres el actor británico Michael Caine a los 93 años, ganador de dos Óscar y recordado por Alfie, Hannah y sus hermanas y la trilogía de Batman.",
+          "url": "https://elpais.com/cultura/cine/2026-12-01/muere-el-legendario-actor-michael-caine-a-los-93-anos.html",
+          "verified": true,
+          "medios": 14,
+          "seccion": "cine"
+        },
+        {
+          "text": "Kim Jong-un llegó a Pekín en la primera visita de Estado de un líder norcoreano en 44 años y prometió con Xi Jinping lazos más estrechos.",
+          "url": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
+          "verified": true,
+          "medios": 14,
+          "seccion": "politica"
+        },
+        {
+          "text": "Giro en Israel: Gadi Eisenkot y Naftali Bennett anunciaron un pacto de coalición para formar gobierno y sacar a Netanyahu del poder.",
+          "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+          "verified": true,
+          "medios": 10,
+          "seccion": "politica"
+        },
+        {
+          "text": "Tras 11 horas ante el Congreso de EE.UU., Jensen Huang (Nvidia) negó haber dado información sensible a su amante china; un republicano lo acusó de \"ceguera deliberada\".",
+          "url": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "seccion": "tec"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Las comisiones económicas no lograron acuerdo con el Gobierno De la Espriella sobre los nuevos impuestos y la ponencia de la ley de ajuste fiscal se aplazó para este miércoles.",
+          "url": "https://www.eltiempo.com/politica/congreso/comisiones-economicas-no-lograron-acuerdos-finales-con-gobierno-y-radicacion-de-ponencia-de-ley-de-ajuste-fiscal-se-aplazo-para-este-miercoles-3606088",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Disidencias de las Farc atacaron al Ejército en pleno parque principal de Suárez (Cauca) y asesinaron a un militar.",
+          "url": "https://www.semana.com/nacion/cali/articulo/disidencias-de-las-farc-atacaron-al-ejercito-en-pleno-parque-central-de-suarez-cauca-un-militar-fue-asesinado/202641/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Crece la polémica por la maestría sin título de la senadora Isabel Zuleta: ya hay denuncia penal y queja disciplinaria, y Carlos Carrillo la llamó \"persona horrible\".",
+          "url": "https://www.eltiempo.com/politica/congreso/es-una-persona-horrible-le-dice-carlos-carrillo-a-isabel-zuleta-en-defensa-por-polemica-de-maestria-sin-titulo-asi-le-respondio-la-senadora-3606145",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Fiscalía llevó a juicio al expresentador Jorge Alfredo Vargas por presunto acoso sexual a cuatro mujeres de Noticias Caracol; él se declara inocente.",
+          "url": "https://www.elcolombiano.com/colombia/juicio-jorge-alfredo-vargas-acoso-sexual-contra-cuatro-mujeres-EL44294660",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La app de Bancolombia sufrió una caída nacional este martes y miles de usuarios no pudieron entrar a sus cuentas.",
+          "url": "https://www.elcolombiano.com/inicio/bancolombia-aplicacion-caida-app-fallas-no-permite-ingresar-cuentas-MD44309674",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Deicy Jiménez declaró más de seis horas en la Fiscalía por los sexocontratos.",
+          "url": "https://www.elcolombiano.com/colombia/deicy-jimenez-declaro-en-la-fiscalia-que-dijo-OB44326932",
+          "medios": 5
+        },
+        {
+          "text": "Un temblor de 4,4 con epicentro en Chocó sacudió varias regiones de Colombia.",
+          "url": "https://www.elcolombiano.com/colombia/fuerte-temblor-4-4-epicentro-choco-1-diciembre-CL44296958",
+          "medios": 6
+        },
+        {
+          "text": "La Corte Suprema negó otra tutela y Epa Colombia seguirá en prisión.",
+          "url": "https://www.elcolombiano.com/colombia/epa-colombia-seguira-carcel-vandalizar-transmilenio-OB44237559",
+          "medios": 6
+        },
+        {
+          "text": "Revelan lo que dijo la mujer que estaba con María Virginia Jiménez el día de su asesinato en Medellín.",
+          "url": "https://www.elespectador.com/colombia/medellin/lo-que-dijo-la-mujer-que-estaba-con-maria-virginia-jimenez-el-dia-de-su-asesinato/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Detuvieron en Paraguay a Leticia Ocampos, esposa del expresidente Santiago Peña, investigada por presunta corrupción en el caso del banco Ueno.",
+          "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Delcy Rodríguez anunció indultos en Venezuela, que podrían beneficiar a presos políticos en diciembre.",
+          "url": "https://elpais.com/america/2026-12-01/delcy-rodriguez-anuncia-indultos-en-venezuela.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Brasil: Guilherme Boulos deja el PSOL y se pasa al PT por invitación de Lula, junto a la diputada electa Natália Boulos.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/01/psol-confirma-saida-de-guilherme-boulos-e-da-deputada-eleita-natalia-boulos.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Tras nombrar Lula a Alckmin ministro de Seguridad, el Congreso de Brasil promulgará este jueves la reforma constitucional de Seguridad Pública.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Las elecciones regionales ponen límites al poder de Daniel Noboa en Ecuador.",
+          "url": "https://elpais.com/america/2026-12-01/el-resultado-de-las-elecciones-regionales-pone-limites-al-poder-de-daniel-noboa-en-ecuador.html",
+          "medios": 5
+        },
+        {
+          "text": "Por primera vez en una década regresan a Venezuela más personas de las que emigran, según la OIM.",
+          "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
+          "medios": 5
+        },
+        {
+          "text": "El acuerdo con la UE avanza, pero las tensiones entre Lula y Milei desafían al Mercosur.",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Ministros de Brasil prometen castigar a los culpables de los incendios en la Amazonía.",
+          "url": "https://www.dw.com/es/ministros-de-brasil-prometen-castigar-a-los-culpables-de-provocar-incendios-en-la-amazonía/a-80112795?maca=spa-rss-sp-all-1122-rdf",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Un ataque masivo de misiles y drones rusos sobre Ucrania alcanzó con metralla la residencia del embajador británico en Kiev.",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "La ONU señala a Israel por posibles crímenes de guerra y de lesa humanidad en Líbano.",
+          "url": "https://es.euronews.com/2026/12/01/la-onu-senala-a-israel-por-posibles-crimenes-de-guerra-y-de-lesa-humanidad-en-libano",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Channel 4 retiró finalmente su polémico documental sobre el expresentador de la BBC Huw Edwards.",
+          "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Reino Unido: un nuevo proyecto de ley obligará a los jueces a advertir a los jurados contra los mitos sobre la violación.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Los acreedores de Thames Water presentaron un plan de rescate de última hora para evitar la intervención de la empresa de agua de Londres.",
+          "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Una fuerte tormenta en el sur de California deja un desaparecido y muchos rescatados.",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "OpenAI y Anthropic piden límites para frenar el desarrollo de una IA superinteligente.",
+          "url": "https://es.euronews.com/2026/12/01/openai-y-anthropic-piden-limites-para-frenar-la-ia-superinteligente",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Nvidia tiene listo un servidor de IA para el espacio: viajará en un satélite de SpaceX el próximo año.",
+          "url": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Meta lanza a la venta Muse Charm, un dispositivo de 299 dólares que busca reemplazar al celular.",
+          "url": "https://www.infobae.com/tecno/2026/12/02/meta-se-prepara-para-lanzar-en-tiendas-muse-charm-el-dispositivo-de-usd-299-que-busca-reemplazar-al-celular/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El NHS ofrecerá en Inglaterra una prueba con IA capaz de predecir infartos con una década de antelación.",
+          "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Anthropic asegura haber descifrado un tipo de cifrado avanzado diseñado para resistir a los ordenadores cuánticos.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Nintendo confirma que Kirby and the World Beyond para Switch 2 llegará en físico como Game Key Card, con nuevo tráiler y fecha.",
+          "url": "https://www.eurogamer.es/nintendo-confirma-que-kirby-and-the-world-beyond-para-switch-2-llegara-como-game-key-card-en-fisico",
+          "verified": true,
+          "medios": 15
+        },
+        {
+          "text": "Valve cancela el Next Fest de febrero ante la avalancha de lanzamientos en Steam impulsada por la IA.",
+          "url": "https://www.vidaextra.com/pc/aluvion-lanzamientos-steam-marcado-auge-ia-lleva-a-valve-a-cancelar-next-fest-febrero",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Microsoft negocia la venta de Arkane Lyon para salvar Marvel's Blade, que llegaría a Game Pass en 2028.",
+          "url": "https://generacionxbox.com/xbox-encuentra-comprador-para-arkane-marvels-blade-llegaria-en-2028-a-game-pass/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Xbox anuncia 12 juegos para Game Pass a principios de diciembre y 13 que saldrán pronto del servicio.",
+          "url": "https://www.3djuegos.com/xbox-series-xs/noticias/xbox-anuncia-12-juegos-principios-diciembre-2026-para-miembros-game-pass-otros-13-titulos-que-abandonaran-pronto-plataforma",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La revista TIME elige a GTA VI como mejor juego de 2026.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/revista-time-elige-su-goty-2026-no-hay-sorpresas-ganador-muchos-juegazos-se-han-quedado-fuera-top-10",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Bethesda adelanta la Navidad con regalos para seis de sus juegos en Game Pass.",
+          "url": "https://www.3djuegos.com/pc/noticias/bethesda-adelanta-navidad-para-jugadores-xbox-game-pass-regalos-relacionados-seis-sus-videojuegos",
+          "medios": 6
+        },
+        {
+          "text": "GTA 6 recibirá una nueva actualización la próxima semana en Xbox y PS5.",
+          "url": "https://generacionxbox.com/gta-6-apunta-a-una-nueva-actualizacion-la-proxima-semana-en-xbox-y-ps5-estos-son-los-siguientes-cambios/",
+          "medios": 4
+        },
+        {
+          "text": "Kojima quiso incluir pañales en la edición especial de su nuevo juego de terror para Xbox.",
+          "url": "https://www.3djuegos.com/juegos/nuevo-videojuego-de-hideo-kojima/noticias/hay-ediciones-especiales-figuras-luego-esta-kojima-que-quiere-regalar-panales-su-nuevo-juego-terror-para-xbox",
+          "medios": 3
+        },
+        {
+          "text": "Epic Games Store regalará 18 juegos durante la Navidad.",
+          "url": "https://generacionxbox.com/calendario-de-juegos-gratis-de-navidad-en-la-epic-games-store-18-titulos-confirmados-por-24-horas/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Voltron, la película con Henry Cavill que revive la serie de los 80, ya tiene tráiler y fecha de estreno en Prime Video.",
+          "url": "https://www.elcolombiano.com/inicio/cuando-es-el-estreno-de-voltron-henry-cavill-trailer-MK44281368",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "La justicia italiana confirmó la multa a Netflix por una broma sobre el 'David' de Miguel Ángel.",
+          "url": "https://elpais.com/cultura/2026-12-01/la-justicia-italiana-confirma-la-multa-a-netflix-por-una-broma-sobre-el-pene-del-david-de-miguel-angel.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "One Punch Man ya tiene fecha para el regreso de su anime.",
+          "url": "https://www.3djuegos.com/manga-anime/noticias/one-punch-man-pone-fecha-a-su-regreso-todo-grande-llegara-muy-pronto-tiene-duro-reto-delante",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Netflix estrena La Casa del Anime, un nuevo espacio dedicado a la animación japonesa.",
+          "url": "https://www.infobae.com/tecno/2026/12/01/netflix-estrena-la-casa-del-anime-asi-funcionara-su-nuevo-espacio-dedicado-a-la-animacion-japonesa/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Mario Castañeda, voz latina de Goku, habla del doblaje del Arco de Moro de Dragon Ball Super.",
+          "url": "https://www.levelup.com/noticias/mario-castaneda-habla-del-doblaje-latino-del-arco-de-moro-e-ilusiona-a-los-fans-de-dragon-ball-super-que-esperan-la-version-al-espanol-del-anime/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Angelina Jolie se reunió con dos de sus exmaridos en una velada dedicada a Billy Bob Thornton.",
+          "url": "https://elpais.com/gente/2026-12-01/angelina-jolie-se-reune-con-dos-de-sus-exmaridos-la-velada-dedicada-a-billy-bob-thornton-en-la-boutique-de-la-actriz-que-no-se-perdio-jonny-lee-miller.html",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "La Selección Colombia venció a Egipto y clasificó a los octavos de final del Mundial Sub-17.",
+          "url": "https://colombia.as.com/futbol/colombia-vence-a-egipto-y-clasifica-a-octavos-de-final-del-mundial-sub-17-f202612-n/",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Triunfazo de Millonarios ante el América en el Pascual Guerrero: queda líder del cuadrangular B de la Liga BetPlay.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/triunfazo-de-millonarios-en-el-pascual-guerrero-supero-al-america-y-quedo-como-lider-del-cuadrangular-b-en-la-liga-betplay-3606151",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Luis Díaz volvió a la titular y jugó los 90 minutos en el 6-1 del Bayern al Hertha, que pasa a cuartos de la Copa de Alemania.",
+          "url": "https://www.elespectador.com/deportes/futbol-mundial/bayern-munich-goleo-con-de-luis-diaz-titular-y-clasifico-a-cuartos-de-la-copa-de-alemania/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Premier League: el Coventry venció 2-0 al Ipswich con doblete de Brandon Thomas-Asante y suma su tercera victoria seguida en casa.",
+          "url": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Jorginho, del Flamengo, dio positivo en un control antidopaje de la Conmebol.",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/jorginho-do-flamengo-e-flagrado-no-antidoping-da-conmebol/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Bucaramanga goleó 4-1 al Deportivo Cali en los cuadrangulares de la Liga BetPlay.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/atletico-bucaramanga-arrasa-4-1-a-deportivo-cali-resumen-482997",
+          "medios": 8
+        },
+        {
+          "text": "Millonarios recolectó información útil para identificar al hincha que escupió a Dany Rosero.",
+          "url": "https://www.semana.com/deportes/articulo/millonarios-recolecto-informacion-util-del-escupitajo-a-dany-rosero-del-america-asi-procedera/202630/",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
