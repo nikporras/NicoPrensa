@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-03",
+  "title": "Atentado destruye peaje de Cano Bajo y cierra la Panamericana",
+  "rates": {
+    "dolar": "$3.468,37",
+    "libra": "$4.489,16",
+    "real": "R$ 7,26"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Explota granada en edificio de Caracol Radio, Cali"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula deja para 2027 su elección al STF"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Israel desmantela asentamientos tras críticas del Papa"
+    },
+    {
+      "emoji": "💻",
+      "text": "Spotify Wrapped 2026 revela lo más escuchado"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Anuncian Marvel's Iron Man para PS5, Xbox y PC"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere el actor Chi McBride a los 65 años"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Nacional y Santa Fe empatan en partido caliente"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Un atentado con explosivos destruyó el peaje de Cano Bajo, en Chachagüí (Nariño), y obligó al cierre total de la vía Panamericana entre Pasto y Popayán. No hubo heridos.",
+          "url": "https://www.eltiempo.com/colombia/cali/atentado-con-explosivos-que-destruye-el-peaje-de-cano-bajo-en-chachaguei-narino-obliga-al-cierre-total-de-la-via-panamericana-3606484",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Jensen Huang reconoció por primera vez ante el Congreso de EE.UU. que chips de Nvidia llegaron a China pese a las restricciones, algo que antes había negado.",
+          "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-reconoce-primera-vez-que-chips-nvidia-se-han-colado-china",
+          "verified": true,
+          "medios": 8,
+          "seccion": "tec"
+        },
+        {
+          "text": "Ataques rusos dejaron 25 muertos en Ucrania y dañaron la embajada de Alemania en Kiev.",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 8,
+          "lang": "en",
+          "seccion": "politica"
+        },
+        {
+          "text": "Una corte de apelaciones dio luz verde al fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood; el Ejército fijó la ejecución para el sábado.",
+          "url": "https://elpais.com/us/2026-12-02/una-corte-de-apelaciones-da-luz-verde-a-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "politica"
+        },
+        {
+          "text": "Boca Juniors goleó 3-0 a Platense y se coronó campeón de la Copa Argentina, con gol del colombiano Sebastián Villa.",
+          "url": "https://www.elcolombiano.com/inicio/sebastian-villa-gol-boca-juniors-platense-copa-argentina-NL44388588",
+          "verified": true,
+          "medios": 9,
+          "seccion": "futbol"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Una granada explotó en el edificio de Caracol Radio en Cali, un ataque que generó rechazo nacional.",
+          "url": "https://elpais.com/america-colombia/2026-12-02/una-granada-explota-en-el-edificio-de-caracol-radio-en-cali.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Radicada la ponencia de la Ley de Rescate Fiscal: renta empresarial del 35%, cambios en IVA y un nuevo impuesto del 3% a las remesas, entre otros ajustes.",
+          "url": "https://www.portafolio.co/economia/impuestos/renta-empresarial-iva-y-nuevos-impuestos-los-cambios-que-tendria-la-ley-de-rescate-fiscal-de-de-la-espriella-507612",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Nuevo decreto permite tramitar licencias ambientales en paralelo con la consulta previa, sin eliminarla.",
+          "url": "https://www.elcolombiano.com/inicio/decreto-reglas-licenciamiento-ambiental-consulta-previa-colombia-KG44351902",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Ministerio de Justicia revocó el nombramiento de Inti Asprilla como notario de Soacha por no acreditar el título de abogado.",
+          "url": "https://www.elcolombiano.com/colombia/revocan-nombramiento-inti-asprilla-notaria-por-no-cumplir-requisitos-HE44373523",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Carlos Alonso Lucio fue designado presidente de Asocajas tras la renuncia de Adriana Guillén.",
+          "url": "https://www.larepublica.co/empresas/tras-renuncia-de-guillen-asocajas-designo-a-carlos-alonso-lucio-como-presidente-4539064",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Dapre detalla 194 contratos del gobierno Petro ligados a la instrumentalización de mujeres.",
+          "url": "https://www.elcolombiano.com/colombia/carlos-rios-dapre-detalles-sexocontratos-petro-MG44357209",
+          "medios": 3
+        },
+        {
+          "text": "Un niño de 3 años fue abandonado sin vida en la puerta del Hospital de Meissen, en Bogotá.",
+          "url": "https://www.elcolombiano.com/colombia/video-nino-3-anos-abandonado-sin-vida-hospital-meissen-bogota-tenia-signos-violencia-NF44367596",
+          "medios": 4
+        },
+        {
+          "text": "Así quedaría el impuesto a los licores si pasa la ponencia de la Ley de Rescate.",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/asi-quedaria-el-impuesto-a-los-licores-si-pasa-la-ponencia-mayoritaria-de-la-ley-de-rescate-fiscal/202622/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula avisó a aliados que dejará para 2027 la indicación de la vacante en el Supremo (STF), que ya es la más larga de la historia.",
+          "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula escogió a Rui Costa como ministro de Minas y Energía tras la presión del PT de Bahía.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-escolhe-rui-costa-para-minas-e-energia-apos-pressao-do-pt-da-bahia.shtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula se reunió con Trabuco y Durigan, nuevo y actual ministro de Hacienda, que iniciaron la transición en la cartera.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/02/lula-se-reune-com-trabuco-e-durigan-atual-e-novo-ministro-da-fazenda-iniciaram-transicao-nesta-quarta.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "La exprimera dama de Paraguay, Leticia Ocampos, fue imputada por enriquecimiento ilícito y lavado de activos en el caso Ueno Bank.",
+          "url": "https://www.elcolombiano.com/inicio/imputan-ex-primera-dama-paraguay-leticia-ocampos-enriquecimiento-ilicito-lavado-activos-ueno-bank-DG44355350",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El gobierno de Brasil concluye una PEC de ajuste fiscal que recortaría enmiendas si sube la deuda.",
+          "url": "https://www.cnnbrasil.com.br/politica/governo-deve-concluir-pec-da-segunda-rodada-do-ajuste-fiscal-nesta-quinta/",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "El Senado de Brasil aplazó el proyecto que facilita nombrar políticos en agencias reguladoras.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/02/senado-adia-votacao-de-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Jueces de justicia juvenil en Brasil firman una carta contra bajar la edad penal.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/magistrados-da-justica-juvenil-divulgam-carta-contra-pec-da-reducao-da-maioriade-penal.shtml",
+          "medios": 4,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Israel desmanteló varios puestos de colonos en Cisjordania tras los ataques a iglesias criticados por el papa.",
+          "url": "https://elpais.com/internacional/2026-12-02/israel-desmantela-varios-asentamientos-de-colonos-en-medio-de-criticas-del-papa-por-el-ataque-a-iglesias-en-cisjordania.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Un informe policial pide investigar a Pedro Sánchez por una supuesta trama en el PSOE (caso Leire); él niega su participación.",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/sanchez-niega-su-participacion-en-la-trama-del-caso-leire-y-lamenta-haber-sufrido-una-investigacion-policial-sin-garantia-ni-control.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Noruega destituyó a la presidencia del comité del Nobel de la Paz, una decisión inusual.",
+          "url": "https://www.bbc.com/news/articles/cw987n7qrqnyo",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Reino Unido aplazaría a 2027 la decisión sobre el yacimiento petrolero de Rosebank, en el mar del Norte.",
+          "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Inglaterra probará cámaras de vigilancia en guarderías desde el próximo año, dentro de reformas de protección infantil.",
+          "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cinco factores que pueden marcar el presupuesto de Escocia de este año.",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Alemania rechaza que la OTAN derribe misiles rusos sobre Ucrania.",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+          "medios": 2,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Llegó Spotify Wrapped 2026, con los artistas y canciones más escuchados del año.",
+          "url": "https://www.larepublica.co/caja-fuerte/los-mas-escuchados-segun-spotify-wrapped-2026-4539353",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Google lanzó Gemini 4 Live y Live Translate: respuestas mucho más rápidas y traducción en 70 idiomas.",
+          "url": "https://www.infobae.com/tecno/2026/12/02/google-lanza-gemini-4-live-y-live-translate-responden-en-039-segundos-y-traducen-en-70-idiomas/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El mayor mapa de la Vía Láctea revela decenas de agujeros negros y cientos de exoplanetas cerca de nosotros.",
+          "url": "https://elpais.com/ciencia/2026-12-02/el-mayor-mapa-de-via-lactea-descubre-decenas-de-agujeros-negros-y-cientos-de-exoplanetas-en-nuestro-vecindario-cosmico.html",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Pentágono denuncia que China probó en órbita un arma cinética capaz de atacar satélites.",
+          "url": "https://es.euronews.com/2026/12/02/pentagono-denuncia-china-probado-arma-cinetica-orbita-capaz-atacar-satelites",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Los \"Dots\" de ChatGPT, su agente que trabaja mientras duermes, llegan por fin a Europa para usuarios Plus y Pro.",
+          "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Jensen Huang apareció por sorpresa en el evento Nvidia GTC con varios invitados.",
+          "url": "https://www.infobae.com/tecno/2026/12/02/jensen-huang-aparecio-de-sorpresa-en-nvidia-gtc-el-video-con-sus-invitados/",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Anunciado Marvel's Iron Man para PS5, Xbox Series y PC; el primer tráiler llega muy pronto.",
+          "url": "https://www.levelup.com/noticias/anuncian-marvels-iron-man-para-ps5-xbox-series-xs-y-pc-el-primer-trailer-llegara-muy-pronto/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "State of Decay 3 encontró nueva editora tras salir de Xbox y ya tiene fecha de acceso anticipado en PC.",
+          "url": "https://www.vidaextra.com/accion/state-of-decay-3-encuentra-nueva-editora-su-salida-xbox-pone-fecha-a-su-acceso-anticipado-pc",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Dan Clancy anunció que deja de ser CEO de Twitch.",
+          "url": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Dan Houser, cofundador de Rockstar, reúne a antiguos colaboradores de GTA para su próximo juego de mundo abierto.",
+          "url": "https://www.3djuegos.com/pc/noticias/fue-figuras-clave-gta-muchos-pelearian-publicar-su-juego-mundo-abierto-dan-houser-apuesta-aliado-conocido",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Ya están los análisis de Rayman Legends Retold: grande y espectacular, aunque con alguna duda.",
+          "url": "https://www.3djuegos.com/juegos/rayman-legends-retold/analisis/grande-espectacular-ambicioso-que-entonces-hay-dudas-mejor-analisis-rayman-legends-retold",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Xbox anuncia 12 medidas para mejorar gráficos, rendimiento y logros en su ecosistema.",
+          "url": "https://www.3djuegos.com/pc/noticias/videojuegos-mejores-graficos-mayor-rendimiento-xbox-anuncia-12-medidas-para-transformar-su-ecosistema",
+          "medios": 2
+        },
+        {
+          "text": "Call of Duty Modern Warfare 4 y Warzone estrenan mapas, modos y evento navideño.",
+          "url": "https://www.infobae.com/tecno/2026/12/02/call-of-duty-modern-warfare-4-y-warzone-lanzan-nuevos-mapas-modos-de-juego-y-un-evento-navideno/",
+          "medios": 6
+        },
+        {
+          "text": "Expertos en hardware debaten si GTA 6 sufrió un recorte gráfico con sus parches.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ha-sufrido-downgrade-gta-6-sus-parches-gurus-hardware-ha-dado-culpable",
+          "medios": 2
+        },
+        {
+          "text": "GOG regala un thriller psicológico de 8 horas doblado al español.",
+          "url": "https://www.3djuegos.com/pc/noticias/gratis-para-siempre-consigue-este-thriller-psicologico-8-horas-doblado-al-espanol-que-explora-lado-oscuro-ser-humano",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 65 años Chi McBride, actor de Hawaii Five-0, Boston Public y Pushing Daisies.",
+          "url": "https://www.semana.com/gente/articulo/luto-en-hollywood-fallecio-inesperadamente-en-los-angeles-estrella-de-hawaii-five-0-y-boston-public/202601/",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Murió a los 83 años Maceo Parker, ícono del funk y saxofonista de James Brown.",
+          "url": "https://elpais.com/cultura/2026-12-02/muere-a-los-83-anos-maceo-parker-icono-del-funk-y-saxofonista-de-james-brown.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Avengers: Doomsday: quiénes vuelven y quiénes no en la nueva película de Marvel.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235135/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La serie de Harry Potter de HBO Max confirma fechas y horarios de todos sus episodios.",
+          "url": "https://hipertextual.com/cine-television/la-serie-de-harry-potter-confirma-fechas-y-horarios-de-todos-sus-episodios/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un condado de California votó quitar el nombre de John Wayne a su aeropuerto, y Trump reaccionó.",
+          "url": "https://www.bbc.com/mundo/articles/cm62pdvwp1x8o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La hija de Clint Eastwood cuenta que su padre, de 96 años, disfruta estar en casa.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235099/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Nacional y Santa Fe empataron en un partido de cuadrangulares con pelea, expulsión y Rodallega de arquero; Santa Fe denunció gas pimienta en su camerino.",
+          "url": "https://colombia.as.com/futbol/nacional-y-santa-fe-empatan-en-un-partido-con-pelea-expulsion-y-rodallega-de-arquero-f202612-n/",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "La Selección Colombia Sub-17 ya conoce su rival, día y hora en los octavos del Mundial.",
+          "url": "https://www.semana.com/deportes/articulo/mundial-sub-17-definido-el-proximo-rival-de-colombia-en-octavos-de-final-con-hora-y-dia/202619/",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "El Barcelona venció al Atlético de Madrid y amplía su liderato en LaLiga.",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258504/1x1-fc-barcelona-atletico-madrid.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El Newcastle le ganó 2-1 al Manchester United de Pochettino, que sigue en caída.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261202/1004258455/cronica-newcastle-manchester-united.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Santos de Neymar consumó el dramático descenso del Botafogo de Tite en Brasil.",
+          "url": "https://www.mundodeportivo.com/futbol/america/20261203/1004258596/santos-neymar-consuma-dramatico-descenso-botafogo-tite-brasil.html",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Dimayor oficializó la programación de las fechas 5 y 6 de los cuadrangulares.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/liga-ii-2026-dimayor-oficializo-la-programacion-de-las-fechas-5-y-6-de-los-cuadrangulares-3606409",
+          "medios": 8
+        },
+        {
+          "text": "Ya hay un primer eliminado de los cuadrangulares de la Liga BetPlay a falta de dos fechas.",
+          "url": "https://www.semana.com/deportes/articulo/primer-eliminado-de-cuadrangulares-cuentas-no-le-dan-faltando-dos-fechas-en-liga-betplay/202634/",
+          "medios": 8
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
