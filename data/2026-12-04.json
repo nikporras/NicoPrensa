@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-04",
+  "title": "Edmundo González regresa a Venezuela tras su exilio",
+  "rates": {
+    "dolar": "$3.517,43",
+    "libra": "$4.520,83",
+    "real": "R$ 7,32"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Gobierno responde a Cepeda por juicio de indignidad"
+    },
+    {
+      "emoji": "🌎",
+      "text": "STF aplaza a 2027 investigación por caso Master"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Alemania convoca al embajador ruso tras ataque"
+    },
+    {
+      "emoji": "💻",
+      "text": "Milei difunde video con IA golpeando periodistas"
+    },
+    {
+      "emoji": "🎮",
+      "text": "ARC Raiders llega por sorpresa a Game Pass"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Netflix pone fecha al remake de One Piece"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Lucas González explica por qué sacó a James"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Edmundo González Urrutia, rival de Maduro en 2024, vuelve a Venezuela tras dos años de exilio en España, en plena transición política.",
+          "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+          "verified": true,
+          "medios": 13,
+          "seccion": "latam"
+        },
+        {
+          "text": "Jensen Huang enfrentó a un Senado de EE.UU. molesto por el desvío de chips de Nvidia a China: reconoció el contrabando y prometió endurecer los controles.",
+          "url": "https://www.larepublica.co/globoeconomia/huang-de-nvidia-se-enfrenta-a-un-senado-enfadado-por-el-desvio-de-chips-4539806",
+          "verified": true,
+          "medios": 11,
+          "seccion": "tec"
+        },
+        {
+          "text": "Las comisiones económicas del Congreso ya aprobaron 119 artículos de la Ley de Rescate Fiscal, que sigue en debate.",
+          "url": "https://www.elcolombiano.com/inicio/reforma-tributaria-colombia-avance-congreso-NA44443907",
+          "verified": true,
+          "medios": 4,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Golpe para el Barcelona: Lamine Yamal está lesionado y no volverá a jugar hasta enero.",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258800/lamine-yamal-lesionado-no-volvera-jugar-enero.html",
+          "verified": true,
+          "medios": 12,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Nepal declaró oficialmente muertas a miles de personas desaparecidas desde las inundaciones de agosto, una de sus peores catástrofes.",
+          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "verified": true,
+          "medios": 4,
+          "lang": "en",
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Gobierno respondió con dureza a Iván Cepeda, que pidió un juicio político de indignidad contra el presidente Abelardo de la Espriella.",
+          "url": "https://www.semana.com/politica/articulo/la-dura-respuesta-del-gobierno-a-ivan-cepeda-por-pedir-juicio-politico-de-indignidad-contra-abelardo-de-la-espriella/202629/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Capturaron al padrastro del niño de 3 años que llegó sin vida al Hospital de Meissen, en el sur de Bogotá.",
+          "url": "https://www.semana.com/nacion/bogota/articulo/capturan-al-padrastro-del-nino-de-3-anos-que-llego-muerto-al-hospital-de-meissen-en-bogota-fiscalia-entrego-detalles/202646/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Atentado contra una patrulla de la Policía en San Vicente del Caguán (Caquetá) deja varios heridos, uno de ellos grave.",
+          "url": "https://www.elcolombiano.com/colombia/atentado-contra-patrulla-de-la-policia-deja-al-menos-cuatro-heridos-en-san-vicente-del-caguan-GG44427067",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Unesco declaró la pesca artesanal del río Magdalena Patrimonio Cultural Inmaterial de la Humanidad.",
+          "url": "https://www.elcolombiano.com/colombia/unesco-pesca-artesanal-rio-magdalena-patrimonio-cultural-inmaterial-de-la-humanidad-OK44396181",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Javeriana confirmó que la congresista Laura Cristina Ahumada (Pacto Histórico) no obtuvo el título de socióloga, aunque se presentaba así.",
+          "url": "https://www.elcolombiano.com/colombia/universidad-javeriana-confirma-senadora-petrista-no-es-sociologa-GB44454442",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Tigo explicó la caída de internet fijo y móvil que afectó a usuarios en Colombia.",
+          "url": "https://www.eltiempo.com/tecnosfera/dispositivos/usuarios-reportan-caida-en-los-servicios-de-tigo-y-movistar-hay-problemas-con-internet-movil-y-hogar-hoy-3606574",
+          "medios": 5
+        },
+        {
+          "text": "Radicaron en el Congreso un proyecto para prohibir las alboradas con pólvora.",
+          "url": "https://www.elcolombiano.com/colombia/radican-proyecto-ley-congreso-prohibir-alboradas-colombia-proteger-animales-PB44454092",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: el STF dejaría para 2027 la decisión de investigar a ministros del tribunal por sus vínculos con el Banco Master.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el nuevo Ministerio de Seguridad Pública de Lula tendrá bajo su mando a la Policía Federal y a la Policía de Carreteras.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula llegó a Montevideo para la cumbre del Mercosur, marcada por la tensión con Milei y el estancamiento comercial.",
+          "url": "https://www.cnnbrasil.com.br/internacional/lula-chega-a-montevideu-para-cupula-do-mercosul-em-meio-a-tensao-no-bloco/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El Salvador juzga en un macrojuicio a más de 500 presuntos pandilleros del Barrio 18.",
+          "url": "https://es.euronews.com/video/2026/12/02/el-salvador-juzga-a-mas-de-500-presuntos-miembros-de-la-pandilla-barrio-18",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lula da luz verde para que un diputado que apoyó a Flávio Bolsonaro sea ministro de Integración.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-da-sinal-verde-e-deputado-que-apoiou-flavio-bolsonaro-deve-virar-ministro-da-integracao.shtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula dice que indicará a muchas mujeres al preguntarle por una ministra en el STF.",
+          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/03/lula-indicacao-stf-mulher.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Alemania convocó al embajador ruso por el ataque que dañó su embajada en Kiev y anunció más misiles de defensa aérea para Ucrania.",
+          "url": "https://elpais.com/internacional/2026-12-03/alemania-convoca-al-embajador-ruso-tras-el-ataque-que-dano-su-sede-diplomatica-en-kiev.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Reino Unido: Burnham eliminará la prohibición que impide a primeros ministros católicos o judíos asesorar al rey sobre nombramientos de la Iglesia de Inglaterra.",
+          "url": "https://www.theguardian.com/politics/2026/dec/03/andy-burnham-end-ban-catholic-jewish-prime-ministers-advising-monarch-church-of-england-appointments",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Una nueva variante de covid, la PJ.2.1, ya circula en 47 estados de EE.UU.; la OMS considera bajo su riesgo global.",
+          "url": "https://www.semana.com/mundo/articulo/el-covid-19-vuelve-a-las-andadas-nueva-variante-ya-se-propago-en-47-estados-de-ee-uu/202622/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Russell Brand apelará su condena por violación y agresión sexual.",
+          "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Ford llama a revisión a más de 704.000 Bronco Sport y Escape en EE.UU. por una falla que podría dejar entrar monóxido de carbono a la cabina.",
+          "url": "https://www.semana.com/vehiculos/articulo/mas-de-704000-carros-ford-tienen-una-falla-que-podria-poner-en-riesgo-a-sus-ocupantes-estos-son-los-modelos/202638/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Milei difundió un video hecho con IA en el que aparece como superhéroe golpeando a periodistas.",
+          "url": "https://elpais.com/argentina/2026-12-04/milei-difunde-un-video-realizado-con-ia-donde-aparece-como-un-superheroe-que-golpea-periodistas.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La NSA recomienda pasar ya a la criptografía poscuántica, y grandes tecnológicas piden acelerar el cambio.",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Un juez de Brasil autorizó a Discord a retomar las transmisiones en vivo para mayores de 18 años.",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Apple enfrentaría escasez de pantallas de repuesto para reparar el iPhone Duo.",
+          "url": "https://www.infobae.com/tecno/2026/12/03/apple-enfrentaria-escasez-de-pantallas-de-repuesto-para-reparar-el-iphone-duo/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Google habilitó gratis en 190 países la función de Gemini que ejecuta tareas por su cuenta.",
+          "url": "https://www.infobae.com/tecno/2026/12/03/google-habilito-gratis-en-190-paises-la-funcion-de-gemini-que-ejecuta-tareas-por-su-cuenta/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "ARC Raiders, uno de los shooters destacados de 2025, llegó por sorpresa a Xbox Game Pass.",
+          "url": "https://www.3djuegos.com/juegos/arc-raiders/noticias/sorpresa-uno-shooters-destacados-2025-llega-a-xbox-game-pass-previo-aviso-eres-miembro-puedes-jugar-a-arc-raiders",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Los fallos de GTA 6 en PS5 persisten y Sony estaría ofreciendo reembolsos a los jugadores afectados.",
+          "url": "https://www.levelup.com/noticias/los-errores-y-problemas-tecnicos-de-gta-6-persisten-en-playstation-5-y-son-tan-graves-que-se-reporta-que-sony-ofrece-reembolsos-a-jugadores-afectados/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Nintendo respondió a la polémica por el formato Game Key Card de Kirby and the World Beyond, pero no convenció a los fans.",
+          "url": "https://www.3djuegos.com/juegos/kirby-and-the-world-beyond/noticias/nintendo-reacciona-a-ultima-polemica-kirby-and-the-world-beyond-formato-game-key-card-nadie-esta-contento-su-respuesta",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "The Witcher 4 da señales de vida antes de The Game Awards 2026.",
+          "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-da-senales-vida-antes-the-game-awards-2026-pista-que-podria-ser-clave-para-entender-nuevo-rpg",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Llueven críticas a Activision por un nuevo mapa de Call of Duty.",
+          "url": "https://www.vidaextra.com/fps/nuevo-mapa-call-of-duty-parece-sacado-borrachera-amigos-entiendo-que-le-lluevan-criticas-a-activision",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Fortnite cierra su capítulo con un evento final el 5 de diciembre.",
+          "url": "https://www.vice.com/en/article/fortnite-final-treasure-hours-start-time-december-5/",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Activision ya trabajaría en un nuevo Halo con ayuda de un equipo de Call of Duty.",
+          "url": "https://hipertextual.com/videojuegos/activision-ya-trabaja-nuevo-halo-con-ayuda-equipo-call-of-duty/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Netflix puso fecha de estreno al remake del anime de One Piece, con un primer adelanto.",
+          "url": "https://www.vidaextra.com/series/netflix-pone-fecha-estreno-al-remake-one-piece-adelanto-espectacular-primeras-aventuras-luffy-se-veran-mejor-que-nunca",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Pedro Pascal confesó que no sabe cómo termina Vengadores: Doomsday.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235420/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Luis Miguel volvió con Mi gran amor, su primera canción nueva en casi diez años.",
+          "url": "https://elpais.com/mexico/gente/2026-12-04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-10-anos.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El actor británico David Jason negó las acusaciones en su contra y dijo que no es un depredador sexual.",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Robert Pattinson estrena en Netflix un thriller de atracos, un mes después de Dune: Parte tres.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235385/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El rey Carlos e Idris Elba aparecerán juntos en una película benéfica.",
+          "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Elle Fanning se comprometió con Gus Wenner, heredero de Rolling Stone.",
+          "url": "https://elpais.com/us/entretenimiento/2026-12-03/elle-fanning-se-compromete-con-gus-wenner-la-nina-prodigio-de-la-actuacion-se-casa-con-el-heredero-de-rolling-stone.html",
+          "medios": 2
+        },
+        {
+          "text": "Karla Sofía Gascón protagonizó una entrevista muy incómoda en La Revuelta.",
+          "url": "https://elpais.com/television/2026-12-03/karla-sofia-gascon-protagoniza-la-entrevista-mas-incomoda-de-la-revuelta-siento-que-estoy-traicionando-a-el-hormiguero.html",
+          "medios": 2
+        },
+        {
+          "text": "Los cines españoles se preparan para el Dunesday, el choque de estrenos de diciembre.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235365/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Lucas González explicó por qué sustituyó a James Rodríguez, que salió molesto en el partido ante Santa Fe.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/lucas-gonzalez-explico-por-que-sustituyo-a-james-rodriguez-483297",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "Luis Díaz recibió el premio al mejor fichaje del Bayern Múnich de la temporada pasada.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/luis-diaz-no-se-cambia-por-nadie-en-alemania-recibio-el-premio-transfer-update-como-el-mejor-fichaje-del-bayern-munich-la-temporada-pasada-3606678",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La crisis del Manchester United se agrava: está en zona de descenso de la Premier League.",
+          "url": "https://www.semana.com/deportes/articulo/tabla-de-la-premier-league-con-manchester-united-en-el-descenso-puesto-nunca-antes-visto-y-la-crisis-aumenta/202643/",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Samuel Lino, del Flamengo, fue elegido el mejor jugador del Brasileirão 2026.",
+          "url": "https://www.cnnbrasil.com.br/esportes/brasileirao/samuel-lino-do-flamengo-e-eleito-o-craque-do-brasileirao-2026/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Italia, Argentina, Brasil y España ya están en cuartos del Mundial Sub-17; Colombia aún debe jugar octavos ante Japón.",
+          "url": "https://www.semana.com/deportes/articulo/lista-de-clasificados-a-cuartos-de-final-del-mundial-sub-17-dos-europeos-y-dos-sudamericanos/202640/",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Alfredo Morelos le respondió a Hugo Rodallega tras la polémica del Nacional vs Santa Fe.",
+          "url": "https://colombia.as.com/futbol/alfredo-morelos-le-responde-a-hugo-rodallega-siempre-es-una-lloradera-f202612-n/",
+          "medios": 7
+        },
+        {
+          "text": "Vetan de El Campín al hincha de Millonarios que lanzó insultos racistas a Dany Rosero.",
+          "url": "https://www.marca.com/co/2026/12/03/vetan-campin-hincha-millonarios-insultos-racistas-dany-rosero.html",
+          "medios": 6
+        },
+        {
+          "text": "La Dimayor cambió la programación de las fechas 5 y 6 de los cuadrangulares.",
+          "url": "https://www.espn.com.co/futbol/colombia/nota/_/id/17598933/dimayor-modifico-la-programacion-fechas-5-y-6-de-cuadrangulares-liga-betplay",
+          "medios": 8
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
