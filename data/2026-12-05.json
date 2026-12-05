@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-05",
+  "title": "John Bolton, condenado a seis meses de prisión",
+  "rates": {
+    "dolar": "$3.523,12",
+    "libra": "$4.523,56",
+    "real": "R$ 7,41"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Corte Suprema investiga al senador Alejandro Bermeo"
+    },
+    {
+      "emoji": "🌎",
+      "text": "El STF definirá la nueva pena de Bolsonaro"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Rescatan a piloto de EE.UU. cerca de Ormuz"
+    },
+    {
+      "emoji": "💻",
+      "text": "China habría hackeado agencias de EE.UU. con IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Take-Two prácticamente confirma GTA 6 en PC"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Doomsday y Dune 3 dominan los estrenos de diciembre"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Bayern vence al Paderborn con Luis Díaz suplente"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "John Bolton, exasesor de seguridad nacional de Trump, fue condenado a seis meses de prisión por retener ilegalmente documentos clasificados.",
+          "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
+          "verified": true,
+          "medios": 14,
+          "seccion": "politica"
+        },
+        {
+          "text": "La Selección Colombia Sub-17 cayó ante Japón en los octavos de final del Mundial y quedó eliminada pese a su reacción al final.",
+          "url": "https://colombia.as.com/futbol/colombia-lucha-en-el-final-pero-queda-fuera-del-mundial-sub-17-ante-japon-f202612-n/",
+          "verified": true,
+          "medios": 10,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Trump nombró a Michael Waltz, hasta ahora embajador ante la ONU, como nuevo secretario de prensa de la Casa Blanca.",
+          "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "Una avioneta sobrevoló La Habana y lanzó panfletos contra el gobierno cubano; Cuba denunció una violación de su espacio aéreo.",
+          "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 8,
+          "seccion": "latam"
+        },
+        {
+          "text": "Francia convoca al representante ruso por una transcripción falsa de una llamada entre Macron y Andy Burnham. Londres también la calificó de montaje.",
+          "url": "https://es.euronews.com/2026/12/04/francia-convoca-al-enviado-ruso-por-un-montaje-sobre-una-conversacion-de-macron-y-burnham",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "La Corte Suprema abrió investigación formal contra el senador Alejandro Bermeo (Salvación Nacional) por presuntos delitos sexuales denunciados por una mujer de 25 años. Él niega los hechos.",
+          "url": "https://www.elcolombiano.com/colombia/corte-suprema-investigacion-alejandro-bermeo-delitos-sexuales-MC44469498",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El presidente De la Espriella declaró insubsistente a Leonardo Andrade, subgerente de ENTerritorio, señalado de pedir una comisión para pagar una factura, y pidió actuar a la Fiscalía.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-declara-insubsistente-a-leonardo-andrade-subgerente-de-enterritorio-por-presunta-solicitud-de-una-comision-3607037",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Capturan a integrantes del frente disidente Jaime Martínez ligados a siete atentados en Cali y al ataque al peaje Estambul de Palmira. Preparaban seis acciones más, según las autoridades.",
+          "url": "https://www.elcolombiano.com/colombia/capturan-integrantes-disidencias-atentados-cali-peaje-estambul-CC44467764",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Fiscalía y la Procuraduría apelaron la absolución de Luis Fernando Andrade, expresidente de la ANI, en el caso Odebrecht (Ruta del Sol II).",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-y-procuraduria-apelaron-fallo-que-declara-inocente-a-luis-fernando-andrade-por-el-caso-odebrecht-3606942",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Un juez de Bogotá declaró improcedente la tutela del expresidente Petro contra María Claudia Tarazona, viuda de Miguel Uribe Turbay.",
+          "url": "https://www.semana.com/nacion/articulo/expresidente-petro-perdio-la-tutela-que-interpuso-contra-maria-claudia-tarazona/202614/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Así funcionaría el salario solidario que propone De la Espriella para trabajadores informales.",
+          "url": "https://www.infobae.com/colombia/2026/12/04/asi-funcionaria-el-salario-solidario-propuesto-por-el-presidente-abelardo-de-la-espriella-para-trabajadores-informales/",
+          "medios": 4
+        },
+        {
+          "text": "Los tres conciertos de Karol G moverían cerca de 173.000 millones de pesos en la economía de Bogotá.",
+          "url": "https://www.larepublica.co/ocio/los-tres-conciertos-de-karol-g-moverian-172-976-millones-en-la-economia-de-bogota-4541093",
+          "medios": 6
+        },
+        {
+          "text": "Un tiroteo cerca del centro comercial Diverplaza, en el occidente de Bogotá, deja una persona herida.",
+          "url": "https://www.semana.com/nacion/bogota/articulo/tiroteo-en-un-banco-frente-al-centro-comercial-diverplaza-de-bogota-hay-hipotesis-preliminar/202638/",
+          "medios": 3
+        },
+        {
+          "text": "Plato, la tierra del Hombre Caimán, celebra 400 años.",
+          "url": "https://www.semana.com/nacion/barranquilla/articulo/plato-la-tierra-del-hombre-caiman-celebra-400-anos-asi-seran-las-fiestas/202656/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: tras el juicio de la Ley de Dosimetría, el STF definirá la nueva pena de Bolsonaro; el voto de Moraes marca límites a la reducción de condenas.",
+          "url": "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-voto-de-moraes-sinaliza-limites-a-reducao-de-penas/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El Tribunal Superior Electoral de Brasil aprobó las cuentas de campaña de Lula y Alckmin, paso previo a su diplomación.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacia.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "La periodista Miriam Leitão deja TV Globo tras 31 años; el sindicato de periodistas rechazó su despido.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/saio-com-pesar-diz-miriam-leitao-ao-deixar-a-globo-apos-mais-de-30-anos.shtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula dijo que le alegraron las derrotas de la extrema derecha en Brasil, de Trump en EE.UU. y de Netanyahu en Israel.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lula advierte a Milei que los acuerdos comerciales por separado son una línea roja para el Mercosur.",
+          "url": "https://es.euronews.com/2026/12/04/lula-milei-tensiones-mercosur-acuerdos-comerciales",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "EE.UU. rescató al piloto de un caza F-16 que se estrelló cerca del estrecho de Ormuz.",
+          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Foro Económico Mundial ofreció por unanimidad su presidencia a Christine Lagarde, que dejaría el BCE en la segunda mitad de marzo.",
+          "url": "https://www.larepublica.co/globoeconomia/foro-economico-mundial-voto-a-favor-de-ofrecer-presidencia-a-christine-lagarde-4540973",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Reino Unido: un hombre de 28 años niega ante el tribunal haber asesinado a la exministra Ann Widdecombe.",
+          "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Trump concedió un indulto póstumo a la leyenda del jazz Billie Holiday.",
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "Un tribunal de Hong Kong declaró culpables al exmarido y a los exsuegros de la influencer Abby Choi por su asesinato.",
+          "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Corte Suprema de EE.UU. no frenó la ejecución de Nidal Hasan, autor de la masacre de Fort Hood.",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "medios": 7,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "China habría hackeado varias agencias de seguridad de EE.UU. con ayuda de la inteligencia artificial, según The New York Times.",
+          "url": "https://www.lanacion.com.ar/el-mundo/china-habria-hackeado-a-varias-agencias-de-seguridad-de-estados-unidos-con-ayuda-de-la-inteligencia-nid05122026/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a anuncios fraudulentos.",
+          "url": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Las grandes tecnológicas acordaron 10 reglas para el desarrollo de la IA tras reunirse con el rey Carlos III.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Bill Gates propuso al Congreso de EE.UU. siete medidas para regular la inteligencia artificial.",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/bill-gates-propone-siete-medidas-al-congreso-de-estados-unidos-para-regular-la-inteligencia-artificial-busca-aprovechar-beneficios-y-reducir-riesgos-3607110",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Se filtran los precios en Europa de la familia Samsung Galaxy S27.",
+          "url": "https://hipertextual.com/mobile/samsung-galaxy-s27-precios-europa/",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Samsung corrige un fallo crítico en sus módems que permitía ataques silenciosos a los Galaxy.",
+          "url": "https://www.infobae.com/tecno/2026/12/04/alerta-para-usuarios-galaxy-samsung-corrige-fallo-critico-en-sus-modems-que-permitia-ataques-silenciosos/",
+          "medios": 2
+        },
+        {
+          "text": "Amazon anuncia los nuevos juegos de Luna para miembros Prime en diciembre.",
+          "url": "https://www.eurogamer.es/anunciados-los-nuevos-juegos-de-luna-en-amazon-prime-para-diciembre",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Las denuncias de Take-Two contra versiones no oficiales confirman en la práctica que GTA 6 llegará a PC.",
+          "url": "https://generacionxbox.com/take-two-confirma-el-lanzamiento-de-gta-6-en-pc/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "PlayerUnknown Productions, el estudio del creador de PUBG, se declaró en bancarrota.",
+          "url": "https://www.eurogamer.es/playerunknown-productions-se-declara-en-bancarrota",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Anunciado Alien Trilogy Definitive Edition, remasterización del clásico de terror de 1996.",
+          "url": "https://www.eurogamer.es/anunciado-alien-trilogy-definitive-edition",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Las Adepta Sororitas llegan a Warhammer 40K Darktide; primeras impresiones del acceso anticipado.",
+          "url": "https://www.vidaextra.com/fps/adeptas-sororitas-warhammer-40k-van-a-destruir-darktide-he-jugado-ellas-durante-varias-horas-acceso-anticipado",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Xbox Game Pass cierra la semana con otro estreno de día uno, esta vez cooperativo.",
+          "url": "https://generacionxbox.com/esto-no-para-xbox-game-pass-cierra-la-semana-con-otro-estreno-dia-1-y-es-cooperativo/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un juego de misterio y objetos ocultos está gratis por tiempo limitado en la Epic Games Store.",
+          "url": "https://www.levelup.com/noticias/este-juego-de-misterio-y-objetos-ocultos-esta-gratis-en-la-epic-games-store-por-tiempo-limitado/",
+          "medios": 3
+        },
+        {
+          "text": "GTA 6 bate otro récord de ventas.",
+          "url": "https://www.levelup.com/en/news/gta-6-breaks-another-sales-record-proving-the-boycott-against-playstation-and-sony-was-doomed-to-fail/",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "EA empieza a renunciar a sus ideas polémicas para el nuevo juego de Iron Man.",
+          "url": "https://www.3djuegos.com/juegos/new-iron-man-video-game/noticias/ea-quiere-que-su-iron-man-este-a-altura-spider-man-ha-empezado-renunciar-a-sus-ideas-polemicas",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday contra Dune: Parte 3, el duelo que encabeza los estrenos de cine de diciembre.",
+          "url": "https://elpais.com/cultura/cine/2026-12-04/vengadores-doomsday-contra-dune-parte-3-y-otros-esperados-estrenos-de-cine-en-diciembre.html",
+          "verified": true,
+          "medios": 16
+        },
+        {
+          "text": "Zendaya brilló con un vestido de espejos y el look de Timothée Chalamet dividió opiniones en el estreno de Dune 3.",
+          "url": "https://www.elcolombiano.com/inicio/zendaya-brillo-con-espejos-y-timothee-chalamet-burlas-estreno-de-dune-3-GC44463173",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El elenco de El Señor de los Anillos celebró los 25 años de la película y fue ovacionado en la CCXP de São Paulo.",
+          "url": "https://www.cnnbrasil.com.br/pop/ccxp-2026-25-anos-de-primeiro-o-senhor-dos-aneis-e-destaque-do-2o-dia/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Christopher Lloyd llegó en un DeLorean a su panel en la CCXP, que arrancó con el día de Marvel.",
+          "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-comeca-com-marvel-day-christopher-lloyd-e-cancelamentos-confira/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Llega a Netflix En diciembre llegaban las brisas, nueva serie colombiana con Francisca Estévez y Flora Martínez.",
+          "url": "https://www.semana.com/cultura/articulo/con-francisca-estevez-y-flora-martinez-en-diciembre-llegaban-las-brisas-la-nueva-serie-colombiana-que-llega-hoy-a-netflix/202621/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El equipo técnico de Project Hail Mary cuenta cómo dio vida al espacio profundo y a Rocky.",
+          "url": "https://www.indiewire.com/features/interviews/project-hail-mary-vfx-creature-puppeteering-team-rocky-1235229770/",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Strictly Come Dancing presenta su semana de musicales.",
+          "url": "https://www.bbc.co.uk/mediacentre/2026/strictly-musicals-week-first-look-song-and-dance-list",
+          "medios": 3,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Bayern Múnich venció al Paderborn con Luis Díaz como suplente.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/bayern-munich-vencio-a-paderborn-con-luis-diaz-como-suplente-483549",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Envigado le ganó a Real Cartagena, con gol de Dairon Valencia, en la ida de la final del ascenso.",
+          "url": "https://www.elcolombiano.com/inicio/envigado-vence-real-cartagena-gol-dairon-valencia-ascenso-EN44497883",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Cristiano Ronaldo se acerca a los 1.000 goles tras la victoria del Al Nassr.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/cristiano-ronaldo-se-acerca-a-los-1-000-goles-tras-el-triunfazo-con-al-nassr-483543",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Daniel Muñoz confesó que sueña con jugar junto a James Rodríguez en Atlético Nacional.",
+          "url": "https://www.marca.com/co/2026/12/04/daniel-munoz-quiere-jugar-james-rodriguez-atletico-nacional.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Millonarios pierde a Rodrigo Contreras: la Dimayor oficializó una nueva sanción y multa.",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/rodrigo-contreras-baja-en-millonarios-nueva-sancion-y-multa-de-dimayor-276089",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Xabi Alonso e Iraola, de las inferiores del Antiguoko a un Chelsea contra Liverpool en la Premier.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261204/1004259083/xabi-alonso-iraola-antiguoko-chelsea-liverpool.html",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
