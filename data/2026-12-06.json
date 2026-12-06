@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-06",
+  "title": "EE.UU. fusila a Nidal Hasan, autor de la matanza de Fort Hood",
+  "rates": {
+    "dolar": "$3.523,12",
+    "libra": "$4.516,63",
+    "real": "R$ 7,41"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Juez ordena a Matador borrar publicaciones contra primera dama"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula se opera de lesión y párpados en São Paulo"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Ataque separatista y rehenes en mina de Pakistán"
+    },
+    {
+      "emoji": "💻",
+      "text": "Nvidia retrasa su informe trimestral ante la SEC"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Fortnite dice adiós a los capítulos"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Fan casi ataca a Chris Hemsworth en premiere"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Chelsea golea 3 a 0 al Liverpool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Estados Unidos ejecutó con pelotón de fusilamiento a Nidal Hasan, autor de la matanza de Fort Hood en 2009. Es el primer militar fusilado en el país desde la Segunda Guerra Mundial.",
+          "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "OpenAI y Anthropic alertan que, probando modelos aún no lanzados, encontraron debilidades en las bases matemáticas de algunos sistemas de cifrado de internet. Dicen que no hay riesgo público inmediato.",
+          "url": "https://www.infobae.com/tecno/2026/12/05/openai-y-anthropic-detectan-vulnerabilidades-en-criptografia-de-internet-y-alertan/",
+          "verified": true,
+          "medios": 11,
+          "seccion": "tec"
+        },
+        {
+          "text": "La caravana de María Corina Machado fue atacada durante su peregrinación católica, en el primer acto público junto a Edmundo González, marcado por tensiones con chavistas.",
+          "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+          "verified": true,
+          "medios": 9,
+          "seccion": "latam"
+        },
+        {
+          "text": "Polémica por la aparición de Juliana Guerrero, condenada por los diplomas falsos, en una gala política en Valledupar. Además se revelaron detalles de una visita de seis días a la Casa de Nariño y De la Espriella pidió cárcel para ella.",
+          "url": "https://www.eltiempo.com/politica/congreso/polemica-por-reaparicion-de-juliana-guerrero-en-gala-de-los-premios-cafe-y-politica-en-valledupar-3607312",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "El presidente De la Espriella confirmó la captura de alias Comando 90, jefe de las Autodefensas de la Sierra Nevada, en zona rural de Albania (La Guajira).",
+          "url": "https://www.elespectador.com/politica/de-la-espriella-confirmo-captura-de-alias-comando-90-jefe-de-autodefensas-de-la-sierra/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Un juez de Barranquilla ordenó al caricaturista Matador borrar seis publicaciones sobre la primera dama Ana Lucía Pineda por reproducir estereotipos de género. No le prohíbe criticar su labor pública.",
+          "url": "https://www.elcolombiano.com/colombia/juez-ordeno-matador-eliminar-seis-publicaciones-ana-lucia-pineda-GF44506462",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Un ataque con explosivos lanzados desde drones contra la subestación de Policía de Santa Cecilia, en Pueblo Rico (Risaralda), dejó cinco uniformados heridos. Señalan al ELN.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-dron-contra-subestacion-de-policia-en-pueblo-rico-risaralda-deja-cinco-uniformados-heridos-3607268",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Al menos cuatro muertos y varios heridos dejó la caída de un bus con unos 20 pasajeros a un abismo en la vía San Francisco a Mocoa, en Putumayo.",
+          "url": "https://www.semana.com/nacion/articulo/bus-en-el-que-iban-al-menos-20-pasajeros-cayo-a-un-abismo-en-la-via-san-franciscomocoa-en-putumayo/202624/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Dispararon contra el carro de un guardia del Inpec en Barranquilla y hallaron un panfleto con amenazas a funcionarios de cárceles y sus familias. El guardia está fuera de peligro.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/dragoneante-del-inpec-fue-atacado-a-disparos-en-barranquilla-hallaron-panfleto-con-amenazas-contra-funcionarios-y-sus-familias-3607371",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Habló Lilo Chafardet, la mujer mencionada en el caso de los sexocontratos: dice que viajó a Venezuela con su padre por asuntos familiares y niega contratos o beneficios del gobierno Petro.",
+          "url": "https://www.semana.com/politica/articulo/hablo-lilo-chafardet-mujer-mencionada-en-los-sexocontratos-que-acompano-a-petro-a-venezuela-quiero-que-se-conozca-la-verdad/202651/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Ideam declaró alerta roja por riesgo de incendios forestales en ocho departamentos.",
+          "url": "https://www.semana.com/nacion/articulo/ideam-advierte-sobre-riesgo-de-incendios-forestales-en-ocho-departamentos-estas-son-las-zonas-bajo-alerta-roja/202656/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula se sometió en São Paulo a procedimientos médicos para retirar una lesión de la piel del brazo y operarse los párpados.",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Jair Bolsonaro recibió el alta médica tras 16 días hospitalizado y regresó a su prisión domiciliaria.",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/06/jair-bolsonaro-recibio-el-alta-medica-tras-16-dias-hospitalizado-y-regreso-a-prision-domiciliaria/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Lula dio su aval a la nueva PEC de ajuste fiscal, cuyo texto se presentará el lunes en el Senado con Camilo Santana como relator.",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "El vicecanciller de Uruguay aseguró que \"el Mercosur no se va a romper\", tras la tensa cumbre de Montevideo.",
+          "url": "https://www.dw.com/es/vicecanciller-de-uruguay-el-mercosur-no-se-va-a-romper/a-80134652?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El PT de Minas Gerais anunció oposición programática al gobierno de Cleitinho.",
+          "url": "https://www.cnnbrasil.com.br/politica/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Amazonas niega ante el STF que haya omisión en el combate a las quemas.",
+          "url": "https://www.cnnbrasil.com.br/politica/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para/",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "The Strokes gritaron viva Lula en el primer día del Primavera Sound de São Paulo.",
+          "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Separatistas de Baluchistán atacaron la mina Reko Diq en Pakistán: hay al menos cinco muertos y unos 24 rehenes, entre ellos extranjeros. Medios británicos ya elevan la cifra a ocho muertos.",
+          "url": "https://es.euronews.com/2026/12/05/un-ataque-a-un-proyecto-minero-canadiense-en-pakistan-deja-al-menos-5-muertos",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Un nuevo recuento eleva a más de 600.000 los militares rusos muertos en la guerra de Ucrania.",
+          "url": "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La jefa del MI6 acusó a Rusia de sabotajes, asesinatos y ciberataques, y advirtió de riesgos catastróficos de la IA.",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Una niña de 11 años murió tras un incidente en un bote pequeño que intentaba cruzar el Canal de la Mancha hacia el Reino Unido.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "El empresario británico Ryan Cornelius fue liberado tras 18 años preso en Dubái.",
+          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Nvidia retrasó la entrega de su informe trimestral a la SEC por las investigaciones sobre su CEO, Jensen Huang.",
+          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El bitcoin cayó a su mínimo en dos años por los temores de que la IA rompa la criptografía que protege las criptomonedas.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Google y Mozilla abandonarán un estándar criptográfico tras una alerta de una agencia de seguridad.",
+          "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/google-e-mozilla-decidem-abandonar-padrao-criptografico/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "La sonda china Tianwen 2 tomó muestras del asteroide Kamo'oalewa, a 20 millones de kilómetros de la Tierra.",
+          "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La agencia de investigación del cáncer de la OMS clasificó fumar cannabis como probablemente cancerígeno.",
+          "url": "https://www.cnnbrasil.com.br/saude/fumar-maconha-e-provavelmente-cancerigeno-segundo-nova-classificacao-divulgada-pela-oms/",
+          "verified": true,
+          "medios": 9,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Meta lanzó Muse Charm, un dispositivo con IA que busca reemplazar al celular.",
+          "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/meta-lanza-muse-charm-el-dispositivo-de-usd-299-con-ia-que-busca-reemplazar-al-celular-3607090",
+          "medios": 2
+        },
+        {
+          "text": "China intenta prohibir que las personas se enamoren de robots.",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero.",
+          "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Fortnite se reinventa tras nueve años: Epic abre la era Fortnite Infinito y dice adiós a los capítulos.",
+          "url": "https://www.3djuegos.com/juegos/fortnite/noticias/fortnite-se-reinventa-9-anos-historia-epic-games-abre-nueva-era-battle-royale-fortnite-infinito-dice-adios-a-capitulos",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El multijugador online de PS5 y PS4 es gratis este fin de semana, hasta la medianoche del domingo, sin necesidad de PS Plus.",
+          "url": "https://www.levelup.com/noticias/playstation-plus-sera-gratuito-y-podras-jugar-online-con-tus-amigos-sin-pagar-el-servicio-de-suscripcion-cuando-inicia-la-promocion-en-ps5-y-ps4/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Nintendo corrige los grandes fallos del nuevo Zelda: Ocarina of Time, lo que molesta a los speedrunners.",
+          "url": "https://www.vidaextra.com/aventura-plataformas/nintendo-quiere-arruinar-diversion-speedrunners-zelda-ocarina-of-time-al-corregir-sus-mayores-fallos",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Xbox Game Pass confirmó un esperado AAA y varios estrenos de día uno para arrancar 2027.",
+          "url": "https://www.levelup.com/noticias/xbox-game-pass-iniciara-2027-de-la-mejor-forma-pues-ya-confirmo-que-un-esperado-aaa-y-varios-estrenos-de-dia-1-llegaran-a-su-catalogo/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Marvel's Iron Man confirma que no tendrá microtransacciones y tendrá edición física.",
+          "url": "https://generacionxbox.com/marvels-iron-man-confirma-nuevos-detalles-sin-microtransacciones-y-con-edicion-fisica/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un brutal survival horror sería el primer juego gratis de Navidad en la Epic Games Store.",
+          "url": "https://generacionxbox.com/un-brutal-survival-horror-seria-el-primer-juego-gratis-de-navidad-en-la-epic-games-store/",
+          "medios": 2
+        },
+        {
+          "text": "Shakira debutará como personaje jugable en Fortnite Infinito.",
+          "url": "https://www.infobae.com/colombia/2026/12/05/shakira-debutara-como-personaje-jugable-en-fortnite-infinite-la-nueva-temporada-del-titulo-de-epic-games/",
+          "medios": 4
+        },
+        {
+          "text": "Amazon regala seis juegos de PC en diciembre a los suscriptores de Prime.",
+          "url": "https://vandal.elespanol.com/noticia/2026338017/amazon-regala-6-juegos-de-pc-en-diciembre-a-los-suscriptores-de-prime-y-ya-puedes-conseguir-los-dos-primeros/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Momento de angustia en la premiere de Avengers: Doomsday: un fanático estuvo a punto de atacar a Chris Hemsworth.",
+          "url": "https://www.semana.com/gente/articulo/momento-de-angustia-en-la-premier-de-avengers-doomsday-el-actor-chris-hemsworth-estuvo-a-punto-de-ser-atacado-por-un-fanatico/202652/",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "Kemi Badenoch calificó de injusta la idea de financiar la BBC con un impuesto a Netflix y otros servicios.",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Sin Sylvester Stallone, Samuel L. Jackson fue ovacionado en la CCXP de São Paulo y repartió billetes con su cara.",
+          "url": "https://www.cnnbrasil.com.br/pop/streaming/sem-sylvester-stallone-samuel-l-jackson-e-ovacionado-por-fas-na-ccxp-26/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Amanda Seyfried debutó como presentadora de SNL y bromeó con una Mamma Mia 3.",
+          "url": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Una película de 145 millones de dólares desbancó a Máquina de guerra, de Alan Ritchson, en lo más visto de Netflix.",
+          "url": "https://as.com/meristation/cine/alan-ritchson-pierde-el-reinado-en-netflix-la-pelicula-de-145-millones-que-ha-superado-a-su-maquina-de-guerra-f202612-n/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La nueva Focker supera los 68 millones de dólares en taquilla mundial tras dos semanas.",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/05/la-nueva-focker-supera-los-usd-68-millones-en-taquilla-mundial-tras-dos-semanas-de-estreno/",
+          "medios": 2
+        },
+        {
+          "text": "Zendaya habla por primera vez de la relación de Tom Holland con el alcohol.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000235580/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Chelsea goleó 3 a 0 al Liverpool en la Premier League.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/chelsea-se-dio-festin-y-goleo-sin-piedad-a-liverpool-en-premier-league-3607242",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Millonarios perdió 1 a 0 en Bucaramanga y se le escapó la clasificación anticipada a la final de la Liga BetPlay.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-perdio-en-bucaramanga-y-con-ello-la-oportunidad-de-clasificar-anticipadamente-a-la-final-de-la-liga-betplay-3607351",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Cali y América empataron 2 a 2 en un clásico vallecaucano suspendido hora y media por la lluvia.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-rescato-un-empate-ante-el-cali-en-un-clasico-vallecaucano-pasado-por-lluvia-y-polemica-3607363",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Manchester United venció 3 a 1 al Coventry en Old Trafford, en una jornada marcada por protestas de hinchas que retrasaron el partido.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-derroto-al-coventry-city-en-old-trafford-tras-una-jornada-marcada-por-las-protestas-de-sus-aficionados-3607310",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Barcelona goleó 4 a 1 al Celta y es líder solitario de LaLiga con 9 puntos de ventaja sobre el Real Madrid.",
+          "url": "https://www.semana.com/deportes/articulo/tabla-de-laliga-de-espana-tras-el-resultado-del-barcelona-vs-celta-cima-tiene-un-dueno/202618/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Rafael Dudamel no seguiría como técnico del Deportivo Cali.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/rafael-dudamel-no-seguiria-en-deportivo-cali-ya-le-habrian-comunicado-su-salida-3607341",
+          "medios": 3
+        },
+        {
+          "text": "Se calentó la promoción entre Real Cartagena y Envigado y el alcalde tomó medidas.",
+          "url": "https://www.semana.com/deportes/articulo/se-calento-el-repechaje-de-real-cartagena-vs-envigado-por-ascender-alcalde-denuncio-y-tomo-medidas/202605/",
+          "medios": 8
+        },
+        {
+          "text": "Murió una asistente histórica del Bayern Múnich de Luis Díaz.",
+          "url": "https://www.semana.com/deportes/articulo/luto-en-el-bayern-munich-de-luis-diaz-fallece-asistente-y-figura-indispensable-del-club/202642/",
+          "medios": 6
+        },
+        {
+          "text": "Dimayor denunció ante la Fiscalía al hincha que insultó y escupió a Dany Rosero.",
+          "url": "https://www.semana.com/deportes/articulo/dimayor-denuncia-en-fiscalia-al-hincha-de-millonarios-que-agredio-a-dany-rosero-dan-detalles-de-la-medida/202627/",
+          "medios": 6
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
