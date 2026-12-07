@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-07",
+  "title": "Eisenkot anuncia que está listo para formar gobierno en Israel y reemplazar a Netanyahu",
+  "rates": {
+    "dolar": "$3.523,12",
+    "libra": "$4.522,86",
+    "real": "R$ 7,41"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Atentado con explosivos en San José del Guaviare"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Milei vuelve a criticar a Lula tras el Mercosur"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Zelensky se reúne con Burnham en Londres"
+    },
+    {
+      "emoji": "💻",
+      "text": "Reino Unido rechaza nueva ley para regular la IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Juegos físicos en Switch 2 cuestan el doble"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Marlyne Barrett, actriz de Chicago Med"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Medellín elimina a Nacional en el clásico paisa"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Gadi Eisenkot anuncia que tiene apoyos para formar gobierno en Israel y reemplazar a Netanyahu; la votación en el Parlamento se espera esta semana.",
+          "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 13,
+          "seccion": "politica"
+        },
+        {
+          "text": "Jhon Arias marcó en la final y Palmeiras venció 2 a 1 a Grêmio para ganar su quinta Copa do Brasil.",
+          "url": "https://www.semana.com/deportes/articulo/gol-de-jhon-arias-da-titulo-de-copa-de-brasil-a-palmeiras-sentencio-final-vs-gremio/202613/",
+          "verified": true,
+          "medios": 14,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Israel mató en un bombardeo en Ciudad de Gaza a Nafez Sabih, jefe del brazo armado de Hamás, que confirmó su muerte.",
+          "url": "https://es.euronews.com/2026/12/06/israel-confirma-la-muerte-del-jefe-militar-de-hamas-en-gaza",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "EE.UU. reconoce que el F-16 caído el viernes cerca del estrecho de Ormuz fue derribado por error por otro avión estadounidense; el piloto fue rescatado.",
+          "url": "https://www.dw.com/es/eeuu-derriba-por-error-uno-de-sus-propios-cazas-f-16-cerca-de-ormuz/a-80154222",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Marine Le Pen se reunió con Giorgia Meloni en Roma y propuso que Francia, Italia y España se unan para reformar la UE.",
+          "url": "https://es.euronews.com/2026/12/07/marine-le-pen-insta-a-francia-italia-y-espana-a-reformar-la-ue",
+          "verified": true,
+          "medios": 12,
+          "seccion": "politica"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Explotó un artefacto en San José del Guaviare contra una empresa que instalaba cámaras de seguridad; no hubo heridos y ofrecen hasta $50 millones de recompensa.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivos-en-san-jose-del-guaviare-ofrecen-recompensa-de-hasta-50-millones-por-informacion-que-permita-identificar-a-los-responsables-3607517",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Dos soldados murieron en un ataque atribuido al ELN en zona rural de Hato Corozal, Casanare.",
+          "url": "https://www.semana.com/nacion/articulo/asesinan-a-dos-soldados-del-ejercito-en-ataque-atribuido-al-eln-en-casanare/202653/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Motociclistas convocan un paro nacional porque la ley de rescate fiscal elimina el descuento del SOAT.",
+          "url": "https://www.infobae.com/colombia/2026/12/06/motociclistas-convocaron-a-paro-nacional-por-la-eliminacion-del-descuento-en-el-soat-incluido-en-la-ley-de-rescate-fiscal-nos-ven-como-una-amenaza/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El presidente De La Espriella respaldó a la directora del ICBF, que revisa contratos millonarios en La Guajira, Risaralda y Valle, y pidió «destapar la cloaca de corrupción».",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-pidio-destapar-la-cloaca-de-corrupcion-que-dejo-el-gobierno-petrista-en-icbf-tras-revelacion-de-semana/202650/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Álvaro Uribe advierte que el Centro Democrático votaría en contra de desmontar el subsidio al ACPM en la reforma tributaria.",
+          "url": "https://www.eltiempo.com/politica/congreso/ojo-con-las-bodegas-alvaro-uribe-advierte-que-el-centro-democratico-votaria-en-contra-del-desmonte-del-subsidio-al-acpm-en-la-tributaria-3607420",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Universidad Nacional cerró temporalmente su Facultad de Derecho en Bogotá por amenazas.",
+          "url": "https://www.semana.com/nacion/bogota/articulo/cierran-temporalmente-el-edificio-de-la-facultad-de-derecho-de-la-universidad-nacional-sede-bogota-por-amenazas/202636/",
+          "medios": 5
+        },
+        {
+          "text": "La Fiscalía archivó la investigación contra Ana Lucía Pineda por el manejo de donaciones tras el terremoto.",
+          "url": "https://www.elcolombiano.com/colombia/ana-lucia-pineda-no-sera-investigada-por-manejo-de-donaciones-tras-el-terremoto-fiscalia-archivo-el-caso-GH44525223",
+          "medios": 7
+        },
+        {
+          "text": "Más de 30 congresistas piden a De La Espriella derogar los reajustes catastrales antes del 31 de diciembre.",
+          "url": "https://www.semana.com/politica/articulo/mas-de-30-congresistas-hicieron-solicitud-al-presidente-abelardo-de-la-espriella-derogar-antes-del-31-de-diciembre/202611/",
+          "medios": 6
+        },
+        {
+          "text": "El Ejército anuncia un nuevo golpe al ELN en Guainía.",
+          "url": "https://www.semana.com/nacion/articulo/de-la-espriella-anuncia-nuevo-golpe-al-eln-en-guania-y-advierte-que-la-ofensiva-continua-en-las-regiones/202612/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Milei volvió a criticar a Lula tras la cumbre del Mercosur y dijo que perjudica al bloque.",
+          "url": "https://www.dw.com/es/milei-critica-a-lula-tras-diferencias-en-la-cumbre-del-mercosur/a-80154024?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El Supremo de Brasil ya tiene mayoría para validar la ley de dosimetría, que podría reducir la condena de Bolsonaro.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "El director de la CIA, John Ratcliffe, asegura que los autores de la operación contra Maduro están ahora en Cuba.",
+          "url": "https://www.dw.com/es/la-cia-dice-que-autores-de-operación-contra-maduro-están-ahora-en-cuba/a-80154249?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un reportaje de Fantástico revela que criminales usan el fuego como arma para ocupar tierras en la Amazonía brasileña.",
+          "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/fogo-vira-arma-de-criminosos-para-ocupar-terras-na-amazonia.ghtml",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El piloto que lanzó panfletos sobre Cuba está desaparecido tras estrellarse en Florida.",
+          "url": "https://elpais.com/us/2026-12-07/el-piloto-que-volo-sobre-cuba-esta-desaparecido-tras-estrellarse-en-florida.html",
+          "medios": 3
+        },
+        {
+          "text": "Vigilantes de la Fuvest hallan gafas inteligentes y un celular escondidos en un baño.",
+          "url": "https://www.cnnbrasil.com.br/educacao/fiscais-da-fuvest-acham-oculos-inteligente-e-celular-escondido-em-banheiro/",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula dice que está libre de cáncer de piel tras retirarse cinco manchas.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Una apuesta de Ceará gana casi 130 millones de reales en la Mega-Sena.",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Zelensky se reúne en Downing Street con el primer ministro Andy Burnham para ampliar el apoyo militar británico a Ucrania.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/07/zelensky-se-reune-con-andy-burnham-en-londres-para-fortalecer-la-cooperacion-bilateral-y-ampliar-el-apoyo-militar-britanico-a-ucrania/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Los hutíes atacaron con drones la torre Al Faisaliah en Riad y una central eléctrica en una isla saudí; no hubo heridos.",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "verified": true,
+          "medios": 9,
+          "lang": "en"
+        },
+        {
+          "text": "Chuck Schumer, líder de los demócratas en el Senado de EE.UU., anuncia que se retirará en 2028.",
+          "url": "https://www.infobae.com/america/the-new-york-times/2026/12/06/chuck-schumer-se-retirara-en-2028-poniendo-fin-a-una-carrera-de-casi-medio-siglo/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "En España, Feijóo presiona a Abascal para cerrar antes del 23 de diciembre un acuerdo de gobierno con Vox.",
+          "url": "https://www.larepublica.co/globoeconomia/nunez-feijoo-quiere-cerrar-el-acuerdo-programatico-con-abascal-para-el-23-de-diciembre-4541884",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El jefe de la CIA dice que la guerra en Ucrania está en un punto muerto estratégico, pero que Putin seguirá peleando todo el invierno.",
+          "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un surfista de 22 años murió por un presunto ataque de tiburón en Australia.",
+          "url": "https://www.lanacion.com.ar/el-mundo/murio-un-surfista-de-22-anos-por-el-ataque-de-un-tiburon-en-australia-encontraron-sus-restos-y-su-nid06122026/",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "El Gobierno británico rechaza crear una nueva ley para regular la inteligencia artificial, pese a las peticiones para hacerlo.",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Google dice que los suscriptores de su plan de IA más caro se duplicaron desde el lanzamiento de Gemini 4.",
+          "url": "https://www.infobae.com/tecno/2026/12/05/google-asegura-que-los-suscriptores-de-su-plan-mas-caro-de-ia-se-duplicaron-desde-el-lanzamiento-de-gemini-4/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La NSA de EE.UU. evalúa restringir las investigaciones con IA sobre criptografía tras las alertas recientes.",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nsa-avalia-restringir-pesquisas-de-ia-sobre-criptografia-nos-eua/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Elon Musk respondió a Bill Gates por sus críticas a los recortes en programas de salud: «no es una buena persona».",
+          "url": "https://www.infobae.com/tecno/2026/12/06/elon-musk-respondio-a-bill-gates-tras-sus-denuncias-sobre-los-recortes-a-programas-de-salud-no-es-una-buena-persona/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Se conoce la hoja de ruta de Android 18 y las novedades que traería la próxima actualización.",
+          "url": "https://www.infobae.com/tecno/2026/12/06/android-18-ya-tendria-hoja-de-ruta-esto-es-lo-que-incluiria-la-proxima-actualizacion/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los primeros compradores de carros Tesla en Colombia perdieron valor por un nuevo bono.",
+          "url": "https://www.infobae.com/colombia/2026/12/06/este-es-el-ahorro-que-perdieron-las-primeras-personas-compraron-carros-tesla-en-colombia-esto-es-lo-que-valen-ahora-gracias-a-un-bono/",
+          "medios": 5
+        },
+        {
+          "text": "El padre de Elon Musk fue hospitalizado en Roma por un miniictus.",
+          "url": "https://www.infobae.com/tecno/2026/12/05/padre-de-elon-musk-fue-a-uci-por-un-miniictus-y-sigue-en-observacion/",
+          "medios": 3
+        },
+        {
+          "text": "Salen a la luz estafas y demandas del esposo de Alice Huang, la supuesta espía ligada a Jensen Huang.",
+          "url": "https://www.infobae.com/tecno/2026/12/06/estafas-y-demandas-quien-es-el-esposo-de-alice-huang-la-supuesta-espia-relacionada-con-jensen-huang/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Publicar un juego físico en Switch 2 puede costar más del doble que en PS5 y Xbox, lo que explica el auge de las Game Key Cards.",
+          "url": "https://www.3djuegos.com/nintendo-switch/noticias/publicar-juego-fisico-nintendo-switch-2-puede-costar-doble-que-ps5-xbox-cifras-ayudan-a-entender-auge-game-key-cards",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Ed Boon confirma que el próximo Mortal Kombat continuará la historia actual y no será otro reinicio.",
+          "url": "https://www.levelup.com/noticias/ed-boon-confirma-que-el-proximo-mortal-kombat-continuara-la-historia-actual-y-no-sera-un-reboot/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Más de 9.000 juegos nuevos de Steam no superaron los 10 jugadores simultáneos en noviembre.",
+          "url": "https://www.vidaextra.com/pc/9-000-juegos-nuevos-steam-siquiera-superaron-10-jugadores-simultaneos-noviembre",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un conocido filtrador apunta a una fecha de lanzamiento para Resident Evil Veronica.",
+          "url": "https://www.levelup.com/noticias/un-conocido-leaker-revela-cuando-seria-la-fecha-de-lanzamiento-de-resident-evil-veronica/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Según LevelUp, Sony y Nintendo estarían muy contentos con la película de The Legend of Zelda, que describen como épica.",
+          "url": "https://www.levelup.com/noticias/epica-y-posiblemente-la-mejor-adaptacion-de-un-videojuego-de-la-historia-sony-y-nintendo-estarian-contentos-con-la-pelicula-de-the-legend-of-zelda/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Habrá un nuevo juego de Cyberpunk en 2027, pero es de mesa y no Cyberpunk 2.",
+          "url": "https://collider.com/cyberpunk-2077-tabletop-board-game-release-window-2027/",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Muchos jugadores esperaron 13 años por GTA 6 y ahora no tienen tiempo para jugarlo.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/muchos-jugadores-han-esperado-13-anos-para-jugar-a-gta-6-ahora-tienen-problema-que-dinero-no-siempre-puede-resolver",
+          "medios": 1
+        },
+        {
+          "text": "La OCDE muestra dónde juegan más videojuegos los adolescentes y su relación con las notas.",
+          "url": "https://es.euronews.com/2026/12/06/ocde-donde-juegan-mas-a-videojuegos-los-adolescentes-y-su-relacion-con-los-resultados-esco",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 48 años Marlyne Barrett, actriz de Chicago Med y The Wire, tras una breve enfermedad.",
+          "url": "https://www.semana.com/gente/articulo/luto-en-hollywood-murio-a-los-48-anos-actriz-de-chicago-med-dos-anos-atras-habia-logrado-superar-el-cancer/202648/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La CCXP de São Paulo cerró con Avenida Brasil 2, un tráiler de Harry Potter y anuncios para 2027.",
+          "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-encerra-com-avenida-brasil-2-harry-potter-e-anuncios-para-2027/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El elenco de la serie de Harry Potter adelanta nuevas tramas y rincones de Hogwarts que no salían en las películas.",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Uno de los directores de Avengers: Doomsday elige los dos proyectos de Marvel esenciales para entender la película.",
+          "url": "https://www.vidaextra.com/cine/uno-directores-doomsday-elige-dos-proyectos-marvel-que-esenciales-para-entender-nueva-pelicula-vengadores",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Fallout y Further Mis-Adventures of Cliff Booth ganan los premios California On Location.",
+          "url": "https://variety.com/2026/film/locations/california-on-location-awards-fallout-cliff-booth-1236967317/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Murió a los 85 años el veterano actor surcoreano Lee Ho-jae.",
+          "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "La novela de Marvel Moreno que cuestionó a las élites ahora es una serie de Netflix.",
+          "url": "https://www.elcolombiano.com/entretenimiento/television/marvel-moreno-en-diciembre-llegaban-las-brisas-serie-historia-EG44535760",
+          "medios": 2
+        },
+        {
+          "text": "El jefe de EastEnders adelanta cuatro grandes historias para 2027.",
+          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-2027-storylines-ben-wadey-newsupdate/",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Medellín venció 2 a 0 a Nacional en el clásico paisa y lo dejó eliminado; el verde cierra el semestre sin títulos.",
+          "url": "https://www.semana.com/deportes/articulo/atletico-nacional-firma-su-gran-decepcion-vs-medellin-un-2026-ii-sin-titulos-para-lucas-y-james/202600/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Santa Fe ganó 1 a 0 a Once Caldas en Manizales y definirá con Medellín, en la última fecha, el cupo a la final de la Liga BetPlay.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/tabla-de-posiciones-de-la-liga-betplay-medellin-y-santa-fe-se-jugaran-el-paso-a-la-final-nacional-eliminado-cuentas-para-la-ultima-fecha-3607499",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Tottenham y Arsenal empataron 1 a 1 en el derbi del norte de Londres; el Arsenal sigue líder, 4 puntos por encima del City.",
+          "url": "https://www.semana.com/deportes/articulo/arsenal-cedio-en-la-tabla-de-la-premier-league-manchester-city-celebro-resultado-vs-tottenham/202608/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Cucho Hernández y Nelson Deossa marcaron golazos en la locura del Betis, que ganó 6 a 5 al Atlético de Madrid.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/nelson-deossa-y-cucho-hernandez-brillaron-con-golazos-en-la-espectacular-victoria-de-betis-6-5-frente-a-atletico-de-madrid-3607463",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Real Madrid empató con el Athletic en un partido polémico y se aleja del Barcelona, líder de LaLiga.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/real-madrid-empato-con-el-athletic-club-en-un-partido-polemico-y-se-alejo-de-la-estela-del-barcelona-lider-de-laliga-de-espana-3607429",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Millonarios, Bucaramanga y América pelean el cupo a la final en el Grupo B.",
+          "url": "https://www.marca.com/co/2026/12/06/cuentas-grupo-b-liga-betplay-millonarios-manda-bucaramanga-america-pelean-cupo.html",
+          "medios": 9
+        },
+        {
+          "text": "Dudamel rechaza que el Cali se deje ganar de Millonarios para eliminar al América.",
+          "url": "https://www.semana.com/deportes/articulo/dejarse-ganar-para-eliminar-al-america-de-cali-contundente-respuesta-de-rafael-dudamel/202617/",
+          "medios": 5
+        },
+        {
+          "text": "Néstor Lorenzo valoró el momento de Sebastián Villa en Boca y explicó por qué no fue al Mundial.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/nestor-lorenzo-valoro-el-presente-de-sebastian-villa-en-boca-juniors-y-explico-su-exclusion-del-mundial-3607385",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
