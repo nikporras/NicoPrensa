@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-08",
+  "title": "Eisenkot anuncia gobierno en minoría en Israel",
+  "rates": {
+    "dolar": "$3.490,52",
+    "libra": "$4.550,76",
+    "real": "R$ 7,39"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Tribunal revoca orden de devolver piezas del Museo"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Juicio a soldado que apostó por captura de Maduro"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Diputados británicos respaldan ley de Burnham sobre la UE"
+    },
+    {
+      "emoji": "💻",
+      "text": "SpaceX y Tesla cancelan su fusión"
+    },
+    {
+      "emoji": "🎮",
+      "text": "CEO de Epic defiende la IA en Fortnite"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Banksy rinde homenaje a Michael Caine en Londres"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Frustran plan para secuestrar a Mbappé"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Gadi Eisenkot anunció un gobierno en minoría para reemplazar a Netanyahu en Israel y ahora busca sumar apoyos antes del voto de investidura.",
+          "url": "https://es.euronews.com/2026/12/07/gadi-eisenkot-busca-ampliar-coalicion-anunciar-gobierno-minoria-israel",
+          "verified": true,
+          "medios": 14,
+          "seccion": "politica"
+        },
+        {
+          "text": "Trump amenaza con retirar tropas de Europa y recortar la ayuda a Ucrania si los demócratas fuerzan un cierre del Gobierno de EE.UU.",
+          "url": "https://es.euronews.com/2026/12/07/trump-amenaza-retirar-tropas-recortar-ayuda-ucrania-democratas-fuerzan-cierre-gobierno",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "La NASA presentó las primeras imágenes del telescopio Roman, con un campo de visión más de 100 veces mayor que el del Hubble.",
+          "url": "https://es.euronews.com/2026/12/08/nasa-presenta-las-primeras-imagenes-del-telescopio-roman-que-muestran-la-inmensidad-del-un",
+          "verified": true,
+          "medios": 16,
+          "seccion": "tec"
+        },
+        {
+          "text": "La película española 'La bola negra' hace historia con 7 nominaciones a los Globos de Oro.",
+          "url": "https://www.fotogramas.es/globos-de-oro/a74629454/globos-de-oro-2027-nominaciones/",
+          "verified": true,
+          "medios": 12,
+          "seccion": "cine"
+        },
+        {
+          "text": "La inflación en Colombia subió a 6,62 % en noviembre, la más alta del año, y marca el piso para el salario mínimo de 2027.",
+          "url": "https://www.eltiempo.com/economia/inflacion-en-colombia-llego-a-6-62-por-ciento-en-noviembre-la-mas-alta-del-ano-y-marca-el-piso-del-salario-minimo-de-3607743",
+          "verified": true,
+          "medios": 7,
+          "seccion": "colombia"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Tribunal Superior de Bogotá revocó el fallo que obligaba al Gobierno De la Espriella a devolver 64 piezas retiradas del Museo Nacional.",
+          "url": "https://www.elcolombiano.com/colombia/revocan-fallo-gobierno-devolver-piezas-retiradas-museo-nacional-AN44586987",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Policía abatió en Antioquia a alias Chejo, cabecilla del Frente 36 de las disidencias, en un operativo entre Amalfi y Anorí.",
+          "url": "https://www.semana.com/nacion/medellin/articulo/operativo-en-antioquia-termino-con-la-muerte-de-alias-chejo-cabecilla-de-las-farc-asi-lo-anuncio-el-gobernador/202628/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Human Rights Watch denuncia que Emiratos Árabes entrenó a mercenarios colombianos para una fuerza acusada de atrocidades en Sudán.",
+          "url": "https://www.dw.com/es/hrw-acusa-a-eau-de-entrenar-a-colombianos-para-la-guerra-en-sudán/a-80162331?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Nueve directivos de Fedegán piden la renuncia de José Félix Lafaurie tras su ruptura con el Gobierno.",
+          "url": "https://www.elcolombiano.com/inicio/nueve-directivos-de-fedegan-piden-renuncia-jose-felix-lafaurie-IB44544286",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Miguel Quintero, hermano del exalcalde de Medellín, irá a juicio por presunta corrupción en contratos del Área Metropolitana.",
+          "url": "https://www.eltiempo.com/justicia/delitos/miguel-quintero-va-a-juicio-por-escandalo-de-corrupcion-en-el-amva-la-fiscalia-radico-la-acusacion-en-su-contra-3607757",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El expresidente Petro fue denunciado ante la Fiscalía por promover un supuesto golpe de Estado.",
+          "url": "https://www.elcolombiano.com/colombia/gustavo-petro-fue-denunciado-en-fiscalia-por-promever-posible-golpe-de-estado-CD44563375",
+          "medios": 4
+        },
+        {
+          "text": "El ELN reveló una nueva prueba de supervivencia de la subteniente María Camila Pantoja.",
+          "url": "https://www.semana.com/nacion/articulo/eln-revela-nueva-prueba-de-supervivencia-de-maria-camila-pantoja-subteniente-del-ejercito/202626/",
+          "medios": 6
+        },
+        {
+          "text": "Usuarios de Tigo denuncian alzas de hasta 50 % en sus planes y piden intervención de la SIC.",
+          "url": "https://www.semana.com/economia/empresas/articulo/usuarios-de-tigo-denuncian-alzas-de-hasta-el-50-en-sus-planes-y-piden-intervencion-de-la-sic/202644/",
+          "medios": 5
+        },
+        {
+          "text": "De la Espriella denunció supuesta corrupción en Artesanías de Colombia durante el gobierno Petro.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/tampoco-se-salvo-presidente-abelardo-de-la-espriella-senalo-supuesta-corrupcion-en-artesanias-de-colombia-durante-el-gobierno-de-gustavo-petro-3607706",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Comienza en EE.UU. el juicio a un soldado que ganó US$ 400.000 apostando por la captura de Maduro, el primero de este tipo.",
+          "url": "https://cnnespanol.cnn.com/2026/12/07/eeuu/juicio-soldado-apuesta-captura-maduro-trax",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Brasil: quién es el 'Pablo Escobar de Goiás', fundador de una facción criminal al que intentaron rescatar en Bolivia.",
+          "url": "https://g1.globo.com/go/goias/noticia/2026/12/08/fundador-de-faccao-e-de-alta-periculosidade-saiba-quem-e-o-pablo-escobar-de-goias-alvo-de-tentativa-de-resgate-na-bolivia.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "El juez Gilmar Mendes dijo que Lula no tiene por qué nombrar a una mujer en la vacante del Supremo de Brasil en 2027.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-acho-que-tenha-de-ser-feito-diz-gilmar-sobre-lula-escolher-mulher-para-o-stf-em-2027.shtml",
+          "verified": true,
+          "medios": 8,
+          "lang": "pt"
+        },
+        {
+          "text": "Valdemar Costa Neto defendió a Nikolas Ferreira en medio del choque con los hijos de Bolsonaro por el liderazgo de la derecha.",
+          "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-disputa-direita.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Paulo Dantas renunció a la gobernación de Alagoas para ocupar un puesto en el tribunal de cuentas.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.shtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "El Gobierno de Brasil anuncia una nueva etapa del paquete fiscal para equilibrar las cuentas públicas.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Los diputados británicos respaldaron la ley de Burnham para reacercar al Reino Unido a la UE, y reviven las divisiones del Brexit.",
+          "url": "https://www.bbc.com/news/articles/cm5y1l8zz77zo",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "La prohibición de redes sociales para menores de 16 años en Reino Unido podría aplicarse a unos 150 servicios en línea.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Ocean Infinity retoma en el océano Índico la búsqueda del vuelo MH370 de Malaysia Airlines, desaparecido en 2014.",
+          "url": "https://es.euronews.com/2026/12/06/ocean-infinity-retoma-oceano-indico-busqueda-vuelo-mh370-malaysia-airlines",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Trump aprobó visas humanitarias para familiares de los tres colombianos que murieron en el derrumbe de un edificio en Brooklyn.",
+          "url": "https://www.infobae.com/colombia/2026/12/07/donald-trump-aprobo-visas-humanitarias-a-familiares-de-colombianos-victimas-de-derrumbe-de-edificio-de-brooklyn-asi-lo-confirmo-el-alcalde-de-nueva-york-zohran-mamdani/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Indignación en Nueva York por la muerte de un chef chino golpeado por adolescentes en el metro; uno de ellos fue acusado de asesinato.",
+          "url": "https://www.bbc.com/mundo/articles/cq4gnv9zrrzyo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Una presa belga condenada por asesinato escapó de la cárcel cambiándose de ropa con su hija.",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Selena Gomez cuenta cómo se enamoró de Londres al rodar Only Murders in the Building.",
+          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo",
+          "medios": 6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "SpaceX y Tesla, las empresas de Elon Musk, cancelaron sus negociaciones de fusión al no ponerse de acuerdo en las condiciones.",
+          "url": "https://www.larepublica.co/globoeconomia/tesla-y-spacex-ponen-fin-a-las-negociaciones-de-fusion-tras-llegar-a-un-punto-muerto-4542221",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Demandan a la junta directiva de Nvidia por haber restituido a Jensen Huang como consejero delegado.",
+          "url": "https://elpais.com/us/2026-12-07/el-abogado-de-nvidia-al-congreso-de-estados-unidos-no-se-en-que-estaba-pensando-jensen.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El sistema de pagos del Departamento de Estado de EE.UU. habría sido hackeado y sigue fuera de servicio.",
+          "url": "https://www.semana.com/tecnologia/articulo/sistema-de-pagos-del-departamento-de-estado-de-ee-uu-habria-sido-hackeado-permanece-fuera-de-servicio/202611/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "China decidió restringir las exportaciones de algunos de sus robots más avanzados.",
+          "url": "https://www.genbeta.com/innovacion-y-tecnologia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El CEO de Anthropic dijo que EE.UU. solo debería frenar el desarrollo de la IA si China también lo hace.",
+          "url": "https://www.larepublica.co/globoeconomia/ceo-de-anthropic-dice-que-eeuu-solo-deberia-suspender-desarrollo-de-ia-si-china-lo-hace-4542172",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Elon Musk pidió alquilar chips de otros para Grok mientras SpaceX alquila los suyos a Anthropic y Google.",
+          "url": "https://www.infobae.com/tecno/2026/12/06/elon-musk-pidio-alquilar-chips-de-otros-para-grok-mientras-spacex-alquila-los-suyos-a-anthropic-y-google/",
+          "medios": 3
+        },
+        {
+          "text": "Un periodista dejó que un agente de IA organizara su vida y se volvió extrañamente protector.",
+          "url": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "El CEO de Epic Games respondió a las críticas por el uso de IA en las nuevas skins de Fortnite y avivó la polémica.",
+          "url": "https://www.3djuegos.com/juegos/fortnite/noticias/al-ceo-epic-games-le-da-igual-que-te-quejes-animos-estan-caldeados-fortnite-ia-no-se-le-ocurre-otra-cosa-que-avivar-fuego",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Nintendo tendría problemas para fabricar cartuchos con juegos completos para Switch 2, lo que pone en duda el formato físico tradicional.",
+          "url": "https://www.levelup.com/en/news/is-traditional-physical-media-doomed-on-switch-2-nintendo-reportedly-struggling-to-manufacture-full-game-cartridges/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "GTA 6 entra a la Biblioteca Nacional de Francia: Rockstar entregará documentos internos sobre cómo se creó el juego.",
+          "url": "https://www.infobae.com/tecno/2026/12/07/gta-6-entra-a-la-biblioteca-nacional-de-francia-rockstar-entregara-los-documentos-internos-que-revelan-como-se-creo/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Según filtraciones, Ada Wong protagonizaría el primer DLC de Resident Evil Requiem y su presentación sería inminente.",
+          "url": "https://generacionxbox.com/ada-wong-protagonizaria-el-dlc-de-resident-evil-requiem-y-su-presentacion-seria-inminente/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Xbox Game Pass arranca la semana con tres nuevos juegos de terror y simulación.",
+          "url": "https://generacionxbox.com/xbox-game-pass-arranca-la-semana-con-3-nuevos-juegos-de-terror-y-simulacion/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El director de Crusader Kings 3 confirmó las sospechas sobre su nuevo DLC.",
+          "url": "https://www.3djuegos.com/juegos/crusader-kings-iii/noticias/algo-olia-mal-nuevo-dlc-crusader-kings-3-su-propio-director-ha-confirmado-peores-sospechas",
+          "medios": 1
+        },
+        {
+          "text": "Capcom tendría una sorpresa en The Game Awards además del nuevo avance de Resident Evil Veronica.",
+          "url": "https://www.levelup.com/noticias/the-game-awards-2026-capcom-tendria-una-sorpresa-ademas-del-nuevo-avance-de-resident-evil-veronica/",
+          "medios": 2
+        },
+        {
+          "text": "Frédérick Raynal, creador de Alone in the Dark, gana el Premio 3DJuegos Legado.",
+          "url": "https://www.3djuegos.com/retro-gaming/noticias/frederik-raynal-creador-alone-in-the-dark-ganador-premio-3djuegos-legado-cuanto-mayor-presupuesto-juego-menor-margen-para-creatividad",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Banksy apareció en Londres con una obra en homenaje al fallecido actor Michael Caine.",
+          "url": "https://www.larepublica.co/ocio/banksy-regresa-a-las-calles-de-londres-con-un-homenaje-al-actor-michael-caine-4542544",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "The New York Times comprará Letterboxd, la red social de cine, por US$ 330 millones.",
+          "url": "https://www.larepublica.co/globoeconomia/el-new-york-times-comprara-el-sitio-web-de-peliculas-letterboxd-por-us-330-millones-4542386",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El documental 'NAZA', sobre la guerra en Gaza y que enfureció a Netanyahu, ya se puede ver gratis en la web de The Guardian.",
+          "url": "https://www.france24.com/es/medio-oriente/20261207-naza-el-documental-sobre-gaza-que-enfureci%C3%B3-a-netanyahu-ya-se-puede-ver-gratis-en-todo-el-mundo",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "David Corenswet habló por primera vez de su futuro como Superman tras la salida de James Gunn de DC Studios.",
+          "url": "https://www.espinof.com/actores-y-actrices/david-corenswet-aclara-su-futuro-como-superman-dc-universe-salida-james-gunn-aceptare-mision-humildad-responsabilidad",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Denis Villeneuve se dijo profundamente decepcionado por el choque en taquilla entre Dune 3 y Vengadores: Doomsday.",
+          "url": "https://www.fotogramas.es/noticias-cine/a74603951/director-denis-villeneuve-duelo-de-dune-parte-3-contra-avengers-doomsday/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Sylvester Stallone afirma que hoy no se podría hacer una película tan buena como El Padrino.",
+          "url": "https://www.vidaextra.com/cine/sylvester-stallone-80-anos-hoy-no-podrias-hacer-padrino-buena-como-fue-jovenes-tienen-cultura-totalmente-distinta-ahora-como-universo-marvel",
+          "medios": 4
+        },
+        {
+          "text": "Elijah Wood da pistas de la nueva película de El señor de los anillos centrada en Gollum.",
+          "url": "https://www.espinof.com/actores-y-actrices/elijah-wood-da-pistas-historia-nueva-pelicula-senor-anillos-inmersion-profunda-psique-gollum",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "La policía francesa frustró un plan para secuestrar a Kylian Mbappé y a otras personalidades.",
+          "url": "https://www.winsports.co/mas-contenido/noticias/policia-francesa-frustro-un-plan-para-secuestrar-a-kylian-mbappe-484187",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Dimayor levantó la sanción a Rodrigo Contreras, que podrá jugar con Millonarios ante Deportivo Cali en el cierre de los cuadrangulares.",
+          "url": "https://colombia.as.com/futbol/rodrigo-contreras-habilitado-para-jugar-ante-deportivo-cali-f202612-n/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Lucas González asumió la responsabilidad por la eliminación de Atlético Nacional y anunció cambios en el equipo.",
+          "url": "https://www.semana.com/deportes/articulo/lucas-gonzalez-esta-decidido-la-frase-que-declaro-sobre-su-futuro-en-atletico-nacional/202609/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Premier League dio luz verde al consorcio de Jeff Bezos para comprar cerca del 40 % del Liverpool.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/el-consorcio-de-jeff-bezos-recibe-luz-verde-para-comprar-cerca-del-40-por-ciento-del-liverpool-3607680",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Mundial Sub-17: dos gigantes cayeron por penales y ya están definidos los semifinalistas.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/mundial-sub-17-2026-gigantes-caen-y-estos-son-semifinalistas-484109",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Botafogo anunció una decisión importante tras perder la categoría.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/tras-perder-la-categoria-botafogo-anuncia-una-importante-decision-484147",
+          "medios": 6
+        },
+        {
+          "text": "Deportivo Cali se juega una final ante Millonarios por el dinero de la Copa Sudamericana.",
+          "url": "https://www.semana.com/deportes/articulo/la-millonada-que-ganaria-deportivo-cali-si-clasifica-a-copa-sudamericana-se-juega-una-final-con-millonarios/202638/",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
