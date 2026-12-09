@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-09",
+  "title": "Muere Frank Miller, creador de Sin City y 300",
+  "rates": {
+    "dolar": "$3.490,52",
+    "libra": "$4.545,56",
+    "real": "R$ 7,43"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Muere Gloria Polanco, exsecuestrada por las Farc"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Brasil avanza en bajar la edad penal a 16"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Ocasio-Cortez irá por el Senado en 2028"
+    },
+    {
+      "emoji": "💻",
+      "text": "The New York Times demanda a la IA de SpaceX"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Rayman Legends Retold esconde mensajes contra la IA"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Rowling: la serie de HBO se acerca a su idea"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Barcelona vence 2-1 al Manchester City"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Murió a los 69 años Frank Miller, leyenda del cómic y autor de \"Batman: el regreso del caballero oscuro\", \"Sin City\" y \"300\".",
+          "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+          "verified": true,
+          "medios": 17,
+          "seccion": "cine"
+        },
+        {
+          "text": "Un nuevo ataque de los hutíes dañó la Kingdom Tower, rascacielos emblemático de Riad, y dejó 13 heridos en Arabia Saudita.",
+          "url": "https://es.euronews.com/2026/12/09/un-ataque-de-los-huties-contra-la-kingdom-tower-en-riad-deja-13-heridos",
+          "verified": true,
+          "medios": 13,
+          "seccion": "politica"
+        },
+        {
+          "text": "La ultraderecha de AfD llega por primera vez al gobierno de un estado alemán, Sajonia Anhalt, algo inédito desde 1945 que genera preocupación en Alemania.",
+          "url": "https://www.dw.com/es/alemania-preocupación-tras-la-histórica-victoria-de-la-afd/a-80173030?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Netanyahu convocó a sus seguidores a protestar este miércoles frente al Parlamento israelí para intentar frenar la investidura del gobierno de Gadi Eisenkot.",
+          "url": "https://www.lanacion.com.ar/el-mundo/netanyahu-convoca-a-una-protesta-frente-al-parlamento-para-detener-la-formacion-del-gobierno-de-nid08122026/",
+          "verified": true,
+          "medios": 12,
+          "seccion": "politica"
+        },
+        {
+          "text": "EE.UU. acusó a un ejecutivo vinculado a Megaspeed de desviar a China chips de Nvidia por valor de miles de millones de dólares.",
+          "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 9,
+          "seccion": "tec"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Murió Gloria Polanco de Lozada, excongresista del Huila que sobrevivió casi siete años secuestrada por las Farc y luego defendió a las víctimas.",
+          "url": "https://eltiempo.com/politica/partidos-politicos/murio-gloria-polanco-de-lozada-excongresista-del-huila-que-sobrevivio-a-casi-siete-anos-de-secuestro-en-manos-de-las-farc-3607844",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Un juez ordenó al MinTIC retirar en 24 horas la solicitud a X para suspender la cuenta del expresidente Gustavo Petro, por vulnerar la libertad de expresión.",
+          "url": "https://www.semana.com/nacion/articulo/juez-ordena-al-mintic-retirar-solicitud-para-suspender-la-cuenta-x-del-expresidente-gustavo-petro/202641/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Atacaron a tiros el carro del periodista Organis Cuadrado cerca de Montería; sobrevivió y ya tenía protección por amenazas. La FLIP y la Defensoría condenaron el ataque.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/a-tiros-atacaron-el-vehiculo-donde-se-movilizaba-el-periodista-organis-cuadrado-en-cordoba-ya-contaba-con-medidas-de-seguridad-por-amenazas-previas-3607905",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Los quemados por pólvora en la Noche de Velitas bajaron a cifras históricas: el país suma unos 120 casos en diciembre, 19 de ellos en Velitas.",
+          "url": "https://www.portafolio.co/economia/regiones/colombia-suma-120-quemados-por-polvora-en-diciembre-19-casos-se-reportaron-en-la-noche-de-velitas-507920",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Gobierno propone subir la UPC de salud un 12,1 % en 2027, el dinero que reciben las EPS por cada afiliado.",
+          "url": "https://www.infobae.com/colombia/2026/12/09/upc-de-salud-aumentaria-121-en-2027-segun-una-iniciativa-del-gobierno-este-seria-el-monto-que-recibirian-las-eps-por-cada-afiliado/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La mayor de los hermanos Mucutuy contó la verdad sobre Wilson, el perro de la búsqueda en la selva.",
+          "url": "https://www.semana.com/nacion/articulo/termino-el-misterio-de-wilson-el-perro-que-participo-en-busqueda-de-los-hermanos-mucutuy-en-la-selva-hablo-la-mayor-de-los-ninos/202659/",
+          "medios": 5
+        },
+        {
+          "text": "María Fernanda Cabal denuncia injerencia del Gobierno en Fedegán tras el pedido de renuncia a Lafaurie.",
+          "url": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-denuncia-injerencia-del-gobierno-en-fedegan-en-medio-de-la-peticion-de-nueve-directivos-para-que-jose-felix-lafaurie-renuncie-3607741",
+          "medios": 5
+        },
+        {
+          "text": "El Congreso entra en su última semana de sesiones con más de 800 proyectos represados.",
+          "url": "https://www.elespectador.com/politica/congreso-entra-en-ultima-semana-de-sesiones-con-mas-de-800-proyectos-represados-agenda-de-gobierno-de-la-espriella-sera-la-prioridad/",
+          "medios": 1
+        },
+        {
+          "text": "La Policía rescató a un niño de 6 años que pedía ayuda solo dentro de una casa en Bogotá.",
+          "url": "https://www.elcolombiano.com/colombia/video-rescatan-nino-seis-anos-pedia-ayuda-interior-vivienda-norte-bogota-DG44604135",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: una comisión especial de la Cámara aprobó la propuesta de reforma constitucional que baja la mayoría de edad penal a 16 años.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/comissao-especial-aprova-pec-que-reduz-maioridade-penal-para-16-anos.shtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el Congreso y el gobierno de Lula pactaron reducir el recorte de enmiendas parlamentarias de R$ 17.000 millones a R$ 11.000 millones dentro del ajuste fiscal.",
+          "url": "https://www.cnnbrasil.com.br/politica/congresso-tenta-reduzir-corte-de-emendas-parlamentares-em-ajuste-fiscal/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El Comité de Derechos Humanos de la ONU falló a favor de Rafael Correa y pidió a Ecuador restituir sus derechos políticos.",
+          "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Ecuador cayó en el índice de libertades cívicas de Civicus y ahora es catalogado como país \"represivo\".",
+          "url": "https://www.larepublica.co/globoeconomia/ecuador-cae-en-el-indice-de-libertades-civicas-y-es-catalogado-como-pais-represivo-por-civicus-4542948",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El PT aspira al Ministerio de Medio Ambiente en el cuarto gobierno de Lula.",
+          "url": "https://www.cnnbrasil.com.br/politica/pt-mira-ministerio-do-meio-ambiente-no-lula-4-pcdob-articula-espaco/",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Costa Rica detectó por primera vez la variante PJ.2.1 del covid, sin aumento del riesgo.",
+          "url": "https://www.infobae.com/costa-rica/2026/12/08/costa-rica-detecta-por-primera-vez-la-variante-pj21-del-covid-19-autoridades-descartan-un-aumento-del-riesgo-para-la-poblacion/",
+          "medios": 6
+        },
+        {
+          "text": "La Cámara y el Senado de Brasil deben votar este miércoles el paquete de ajuste fiscal.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml",
+          "medios": 1,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Alexandria Ocasio-Cortez anunció que buscará el escaño de Chuck Schumer en el Senado en 2028 y descartó aspirar a la presidencia.",
+          "url": "https://english.elpais.com/usa/2026-12-08/alexandria-ocasio-cortez-announces-senate-run-in-2028-ruling-out-a-presidential-bid.html",
+          "verified": true,
+          "medios": 9,
+          "lang": "en"
+        },
+        {
+          "text": "Tropas británicas cavan trincheras en Estonia para disuadir una posible agresión rusa en el flanco este de la OTAN.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/08/uk-troops-dig-trenches-in-estonia-to-deter-russian-aggression",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Reino Unido: hasta 44.000 estudiantes están en universidades en riesgo de cierre por problemas financieros, advierte el organismo de control del gasto.",
+          "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Los diputados británicos aprobaron una primera partida de 3.000 millones de libras para empezar la renovación del Parlamento de Westminster.",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "La Corte Suprema de EE.UU. escucha hoy los argumentos sobre si el gobierno puede deportar migrantes a terceros países sin darles opción real de objetar.",
+          "url": "https://www.unotv.com/us/inmigracion-us/corte-suprema-revisa-las-deportaciones-a-terceros-paises-que-se-decide-el-9-de-diciembre-y-a-quienes-afecta/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "The New York Times demandó a la filial de inteligencia artificial de SpaceX por entrenar a Grok con sus artículos sin permiso.",
+          "url": "https://elpais.com/us/2026-12-08/the-new-york-times-demanda-a-la-filial-de-ia-de-spacex-por-vulnerar-los-derechos-de-autor.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Anthropic bloqueó funciones de Claude para evitar que se use en ataques contra sistemas de cifrado.",
+          "url": "https://www.infobae.com/tecno/2026/12/08/anthropic-bloquea-funciones-de-claude-para-prevenir-ataques-contra-sistemas-de-cifrado/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Microsoft advierte que el mundo va \"con tiempo prestado\" en seguridad de la IA y busca limitar las capacidades más peligrosas.",
+          "url": "https://www.larepublica.co/globoeconomia/microsoft-busca-limitar-las-capacidades-de-inteligencia-artificial-mas-peligrosa-4542839",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Murió a los 84 años Charles O'Rear, el fotógrafo detrás de \"Bliss\", el famoso fondo de pantalla de Windows XP.",
+          "url": "https://www.infobae.com/tecno/2026/12/08/murio-el-creador-del-fondo-de-pantalla-mas-famoso-de-windows-xp-bliss/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Una reconocida veterinaria murió al estrellarse en un Tesla eléctrico en una calle empinada de El Poblado, en Medellín.",
+          "url": "https://www.semana.com/nacion/medellin/articulo/reconocida-veterinaria-murio-al-chocar-en-un-tesla-electrico-en-una-empinada-calle-de-el-poblado-en-el-sur-de-medellin/202652/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Los desarrolladores de Rayman Legends Retold escondieron en el juego mensajes contra la IA y de protesta contra Ubisoft.",
+          "url": "https://www.eurogamer.es/los-desarrolladores-de-rayman-legends-retold-esconden-mensajes-anti-ia-y-de-protesta-a-ubisoft-en-el-juego",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Rockstar lanzó un nuevo parche de GTA 6 que mejora los gráficos y ajusta el sistema de guardado en PS5 y Xbox Series.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-mejora-graficos-gta-6-su-nueva-actualizacion-tambien-ajusta-sistema-guardado-todo-que-tienes-que-saber",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "GTA 6 ya se puede jugar sin consola en televisores Samsung gracias a la nube de Xbox.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-acaba-eliminar-otra-barrera-para-jugar-a-gta-6-no-necesitas-consola",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Con la PS5 agotada, Sony empezó a vender consolas usadas y reacondicionadas por hasta 550 dólares.",
+          "url": "https://www.levelup.com/noticias/playstation-5-esta-agotado-asi-que-sony-empieza-a-vender-consolas-usadas-y-reparadas-por-hasta-550-usd/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Se filtró la existencia de Back 4 Blood 2 y una beta cerrada, justo antes de The Game Awards.",
+          "url": "https://www.vidaextra.com/accion/se-filtra-existencia-back-4-blood-2-beta-cerrada-inminente-celebracion-the-game-awards-2026",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "The Game Awards 2026 revela los 5 finalistas del Players' Voice y abre la votación.",
+          "url": "https://www.levelup.com/noticias/the-game-awards-2026-estos-son-los-5-finalistas-de-players-voice-ya-puedes-votar-por-tu-favorito/",
+          "medios": 3
+        },
+        {
+          "text": "Cyberpunk 2077 recibe una nueva actualización gratuita para PS5, Xbox Series y Switch 2.",
+          "url": "https://www.3djuegos.com/juegos/cyberpunk-2077/noticias/cyberpunk-2077-ahora-mejor-que-ayer-rpg-ciencia-ficcion-recibe-nueva-actualizacion-que-alegrara-a-jugadores-ps5-xbox-series-switch-2",
+          "medios": 2
+        },
+        {
+          "text": "Una app gratis inspirada en Jason y Lucía de GTA 6 permite mandar misiones a tu pareja.",
+          "url": "https://www.vidaextra.com/accion/puedes-mandarle-misiones-secundarias-vida-real-a-tu-novio-a-app-gratis-que-se-inspira-jason-lucia-gta-6",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "J.K. Rowling dice que la serie de Harry Potter de HBO se acerca más a su idea original que las películas.",
+          "url": "https://www.vidaextra.com/series/j-k-rowling-escritora-serie-harry-potter-hbo-se-acerca-a-mi-idea-original-que-peliculas",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El anime de Ghost of Tsushima se retrasa y estrenó un nuevo avance de su historia.",
+          "url": "https://www.levelup.com/noticias/el-anime-de-ghost-of-tsushima-se-retrasa-y-muestra-un-nuevo-avance-de-su-historia/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Netflix mostró el tráiler de \"The Twin\", miniserie de suspenso con Jamie Dornan y Mackenzie Davis.",
+          "url": "https://www.empireonline.com/tv/news/the-twin-trailer-jamie-dornan-and-mackenzie-davis-hide-a-killer-secret-in-netflix-thriller/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Harrison Ford, a sus 84 años, descarta jubilarse: \"Cuando me muera, estaré retirado\".",
+          "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La tercera temporada de \"NCIS: Origins\" terminará con el regreso de Cote de Pablo como Ziva David.",
+          "url": "https://variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Jamie Lee Curtis cuenta cómo decidió casarse con su esposo al ver su foto; llevan 42 años juntos.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000233875/",
+          "medios": 2
+        },
+        {
+          "text": "Una película de Jacob Elordi supera en streaming al resurgir navideño de Mi pobre angelito.",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/home-alone-streaming-resurgence-t-233628892.html",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Barcelona venció 2-1 al Manchester City en la Champions y demostró que ya tiene ritmo europeo.",
+          "url": "https://elpais.com/deportes/futbol/2026-12-08/el-barcelona-supera-al-manchester-city-y-demuestra-que-ya-tiene-ritmo-de-champions.html",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Bucaramanga le ganó al América en el Pascual y es el primer finalista de la Liga BetPlay; Millonarios empató 2-2 con Cali y se quedó sin final.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/bucaramanga-da-el-golpe-en-cali-vencio-al-america-en-el-pascual-y-es-el-primer-finalista-de-la-liga-betplay-ii-3607961",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Papelón del Bayern de Luis Díaz: perdió 3-5 en casa con el Slavia Praga y se complica en la Champions.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/papelon-del-bayern-munich-en-la-champions-slavia-praga-lo-goleo-de-visitante-con-un-luis-diaz-que-no-respondio-3607915",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Real Cartagena volvió a la primera división tras 14 años en la B, al superar a Envigado en el repechaje.",
+          "url": "https://www.infobae.com/colombia/deportes/2026/12/09/real-cartagena-termino-una-pesadilla-de-14-anos-en-la-b-logro-el-ascenso-a-la-liga-betplay-ante-envigado/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Aston Villa y PSG empataron 1-1 en Birmingham por la sexta fecha de la Champions.",
+          "url": "https://www.marca.com/futbol/champions-league/2026/12/08/aston-villa-1-1-psg-resumen-champions-leagu-video.html",
+          "verified": true,
+          "medios": 11
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Manchester United empató 1-1 con el RB Leipzig en la Champions.",
+          "url": "https://www.marca.com/futbol/champions-league/2026/12/08/manchester-united-1-1-rb-leipzig-resumen-j6-video.html",
+          "medios": 10
+        },
+        {
+          "text": "Toluca ve favorito a Palmeiras en la Copa Intercontinental, que se juega este miércoles.",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/09-12-2026/palmeiras-toluca.ghtml",
+          "medios": 8,
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
