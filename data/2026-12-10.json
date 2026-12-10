@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-10",
+  "title": "Atentado con dron contra el presidente en Pasto",
+  "rates": {
+    "dolar": "$3.486,37",
+    "libra": "$4.557,38",
+    "real": "R$ 7,40"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Gobierno mantiene subsidio al diésel y descuento del SOAT"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Policía de Brasil ve indicios de delitos en el STF"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Rubio llama \"desagradecido\" a Zelensky"
+    },
+    {
+      "emoji": "💻",
+      "text": "Jensen Huang cobrará un dólar al año"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Rockstar confirma GTA 6 para PC"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Messi juega quidditch para Harry Potter"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Palmeiras de Jhon Arias, a un paso del PSG"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Un dron con explosivos dirigido contra el helicóptero del presidente Abelardo de la Espriella cayó cerca del helipuerto de Pasto y mató a una mujer. Las primeras pistas apuntan al Bloque Occidental Jacobo Arenas.",
+          "url": "https://www.portafolio.co/economia/gobierno/presidente-denuncia-atentado-con-dron-en-pasto-una-persona-murio-tras-la-explosion-508010",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Gadi Eisenkot enfrenta hoy la votación de confianza en el Parlamento de Israel para poner fin a la era Netanyahu, tras sumar el apoyo clave de un partido ultraortodoxo.",
+          "url": "https://es.euronews.com/2026/12/09/partido-ultraortodoxo-israeli-respalda-eisenkot-otorgando-votos-clave-nuevo-gobierno",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "La Reserva Federal de EE.UU. volvió a subir las tasas de interés, al rango de 4 % a 4,25 %, y prevé más alzas en 2027 pese a la oposición de Trump.",
+          "url": "https://es.euronews.com/2026/12/09/la-reserva-federal-de-eeuu-sube-tipos-de-interes-y-preve-mas-alzas-en-2027-pese-a-trump",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "El Real Madrid goleó 2-4 al Arsenal en Londres con doblete de Mbappé y es líder de la Champions con pleno de 18 puntos.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/real-madrid-vence-2-4-al-arsenal-en-londres-con-doblete-de-mbappe-y-mantiene-el-puntaje-perfecto-3608230",
+          "verified": true,
+          "medios": 16,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Santa Fe venció 2-0 al Medellín en El Campín, con goles de Fagúndez y Rodallega, y jugará la final de la Liga BetPlay contra Bucaramanga.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/un-santa-fe-lleno-de-coraje-es-de-nuevo-finalista-de-la-liga-betplay-vencio-al-medellin-y-ahora-va-por-bucaramanga-3608290",
+          "verified": true,
+          "medios": 12,
+          "seccion": "futbol"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Gobierno reversó el desmonte del subsidio al diésel y del descuento del SOAT en la reforma tributaria, lo que abre un hueco adicional de hasta 19 billones de pesos.",
+          "url": "https://www.eltiempo.com/economia/sectores/se-desinfla-la-reforma-tributaria-mantener-subsidio-al-diesel-y-descuento-en-soat-abre-hueco-adicional-de-hasta-19-billones-3608259",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Entre 10 y 12 integrantes del Clan del Golfo habrían muerto en un bombardeo entre Ituango y Valdivia (Antioquia), entre ellos alias Macho Viejo, según el gobernador.",
+          "url": "https://www.elcolombiano.com/inicio/bombardeo-clan-del-golfo-ituango-valdivia-alias-macho-viejo-GH44613005",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Fiscalía imputará a cinco integrantes de la campaña de Iván Cepeda, entre ellos su gerente, por presunta financiación irregular en la consulta del Pacto Histórico.",
+          "url": "https://www.eltiempo.com/justicia/delitos/fiscalia-imputara-a-cinco-integrantes-de-la-campana-de-ivan-cepeda-por-presunta-financiacion-irregular-en-la-consulta-del-pacto-historico-3608127",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Un ataque con drones cargados de explosivos en El Tarra (Norte de Santander) dejó al menos tres muertos, entre ellos un menor, y varios heridos.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-cargados-de-explosivos-en-el-tarra-norte-de-santander-habria-dejado-tres-muertos-y-varios-heridos-3608269",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La exfiscal Angélica Monsalve fue capturada en Bogotá por una circular roja de Interpol pedida por Venezuela. Ella rechaza los señalamientos.",
+          "url": "https://www.elcolombiano.com/colombia/angelica-monsalve-por-que-fue-capturada-en-bogota-tenia-circular-roja-EE44627892",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Germán Bahamón fue elegido presidente del Consejo Gremial Nacional para 2027.",
+          "url": "https://www.elcolombiano.com/inicio/german-bahamon-elegido-presidente-consejo-gremial-nacional-quien-es-MD44656219",
+          "medios": 7
+        },
+        {
+          "text": "La ministra de Trabajo puso condiciones al aumento del salario mínimo de 2027.",
+          "url": "https://www.elcolombiano.com/colombia/salario-minimo-2027-ministerio-trabjao-inflacion-empleo-formal-PC44648788",
+          "medios": 5
+        },
+        {
+          "text": "El Metro de Bogotá respondió a la Contraloría y defendió un avance de 85,51 % en la Línea 1.",
+          "url": "https://www.portafolio.co/economia/metro-de-bogota-responde-a-la-contraloria-y-defiende-avance-de-85-51-en-la-linea-508015",
+          "medios": 5
+        },
+        {
+          "text": "El presidente De La Espriella reveló videos de alias Muñetón reunido con los capturados antes del secuestro en el Éxito de Cartagena.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-revela-videos-de-reunion-de-alias-muneton-y-otros-sujetos-dias-antes-del-secuestro-en-el-exito-de-cartagena-3608291",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: la Policía Federal envió al STF informes sobre la relación de los ministros Toffoli, Moraes y Nunes Marques con el dueño del Banco Master y ve indicios de delitos.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/09/pf-envia-ao-stf-relatorios-sobre-a-relacao-de-toffoli-moraes-e-nunes-com-vorcaro-e-ve-indicios-de-crimes.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el Banco Central mantuvo la tasa Selic en 13,75 % en su última reunión de 2026.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el Senado aprobó el proyecto que regula y cobra impuestos a las plataformas de streaming.",
+          "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-regulamenta-e-tributa-plataformas-de-streaming/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Según RSF, América Latina fue en 2026 la región más peligrosa del mundo para los periodistas, con México a la cabeza.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-35-muertes-474-detenciones-y-latam-como-la-regi%C3%B3n-m%C3%A1s-peligrosa-para-periodistas-en-2026-seg%C3%BAn-rsf",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Cámara Legislativa del Distrito Federal de Brasil aprobó federalizar o privatizar el banco BRB.",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-do-distrito-federal-aprova-federalizacao-do-brb/",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El relator de la PEC del ajuste fiscal en Brasil propone volver a permitir donaciones privadas a campañas.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "El secretario de Estado de EE.UU., Marco Rubio, llamó \"desagradecido\" a Zelensky por cuestionar el apoyo de Trump a Ucrania.",
+          "url": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Cámara de Representantes de EE.UU. aprobó un plan para evitar el cierre del Gobierno, pero el Senado aún no logra avanzarlo antes del plazo del 11 de diciembre.",
+          "url": "https://elpais.com/us/2026-12-09/la-camara-de-representantes-aprueba-un-plan-de-presupuesto-para-evitar-un-cierre-del-gobierno-de-ee-uu.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Tribunal Supremo de España confirmó la absolución del brasileño Dani Alves en el caso de violación por falta de pruebas.",
+          "url": "https://www.elcolombiano.com/inicio/dani-alves-absuelto-violacion-tribunal-supremo-espana-falta-pruebas-JE44622469",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Met Office británica dice que 2027 será casi con certeza el año más cálido jamás registrado, impulsado por El Niño.",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Autoridades locales del Reino Unido advierten que sumar el cobro de la BBC al council tax podría disparar los impagos.",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El icónico vestido de la venganza de Diana de Gales se subastó por un precio récord.",
+          "url": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Nvidia confirmó que Jensen Huang cobrará un salario de 1 dólar, sin incentivos, hasta 2028. Hoy comparece de nuevo ante el Congreso de EE.UU. por los vínculos de Nvidia con China.",
+          "url": "https://www.larepublica.co/globoeconomia/nvidia-redujo-el-salario-de-jensen-huang-a-us-1-sin-incentivos-hasta-2028-4543580",
+          "verified": true,
+          "medios": 15
+        },
+        {
+          "text": "Spotify recortará un 5 % de su plantilla, unos 400 empleos, y avisa de posibles más despidos en 2027.",
+          "url": "https://elpais.com/economia/2026-12-09/spotify-acelera-su-reorganizacion-y-recorta-un-5-de-su-plantilla-unos-400-empleos.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Reino Unido abrió una investigación a Meta por posible abuso de dominio con su IA dentro de WhatsApp.",
+          "url": "https://es.euronews.com/2026/12/09/reino-unido-investiga-a-meta-por-posible-abuso-de-dominio-de-ia-en-whatsapp",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Google lanzó Nano Banana 3, una IA que separa una imagen en capas y exporta fondos transparentes.",
+          "url": "https://www.infobae.com/tecno/2026/12/09/google-lanzo-nano-banana-3-una-ia-que-separa-una-imagen-en-capas-y-exporta-fondos-transparentes/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Google reveló lo más buscado por los colombianos en 2026, con los sismos y las elecciones entre los temas principales.",
+          "url": "https://www.elcolombiano.com/inicio/google-temas-mas-buscados-colombianos-2026-sismos-elecciones-KF44635186",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un estudio asocia la comida basura con un envejecimiento más rápido.",
+          "url": "https://elpais.com/salud-y-bienestar/2026-12-09/la-comida-basura-podria-acelerar-el-envejecimiento.html",
+          "medios": 3
+        },
+        {
+          "text": "Bitcoin se recupera de la ola de ventas y vuelve a cotizar por encima de 50.000 dólares.",
+          "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Rockstar confirmó que GTA 6 llegará también a PC.",
+          "url": "https://generacionxbox.com/rockstar-confirma-el-lanzamiento-de-gta-6-en-pc/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Sony fijó un plazo final para que las editoras encarguen discos de PS5, señal de que el formato físico tiene fecha de vencimiento.",
+          "url": "https://hipertextual.com/videojuegos/juegos-de-ps5-sony-plazo-final-editoras-discos-formato-fisico/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Twin Peaks, la serie de culto de David Lynch, tendrá videojuego con el aval de sus creadores.",
+          "url": "https://www.levelup.com/noticias/twin-peaks-serie-de-culto-de-david-lynch-tendra-videojuego-y-prometen-que-sera-fiel-al-show-de-television/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "PlayStation anunció los 9 juegos de PS4 y PS5 que llegan en diciembre a PS Plus Extra y Premium.",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-9-juegos-ps4-ps5-diciembre-2026-para-miembros-ps-plus-extra-premium",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Shakira llegó a Fortnite como personaje jugable.",
+          "url": "https://www.elcolombiano.com/inicio/shakira-fornite-skin-descargas-videojuego-BF44636733",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Ya está disponible el PlayStation Wrap-Up 2026 con el resumen anual de lo jugado en PS5 y PS4.",
+          "url": "https://www.vidaextra.com/ps5/disponible-playstation-wrap-up-2026-aqui-tienes-tu-resumen-anual-que-has-jugado-ps5-ps4",
+          "medios": 3
+        },
+        {
+          "text": "Aparece un port no oficial de GTA 6 para PC que funciona en consolas portátiles, pese a los reclamos de Rockstar.",
+          "url": "https://www.levelup.com/noticias/gta-6-ya-tiene-un-port-no-oficial-para-pc-que-funciona-en-consolas-portatiles-a-pesar-de-las-reclamaciones-de-rockstar-games/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Leo Messi juega quidditch en un video promocional de la serie de Harry Potter de HBO Max.",
+          "url": "https://elpais.com/television/series/2026-12-09/leo-messi-se-pasa-al-quidditch-para-promocionar-la-serie-de-harry-potter-en-hbo-max.html",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Sonic 4 estrenó su primer tráiler, con Amy Rose y Metal Sonic; llega a cines en marzo de 2027.",
+          "url": "https://www.excelsior.com.mx/espectaculos/sonic-4-estrena-trailer-amy-rose-y-metal-sonic-protagonizan-nueva-pelicula",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Spaceballs 2 lanzó su primer tráiler y se burla de Dune y Avatar.",
+          "url": "https://hipertextual.com/cine-television/spaceballs-2-the-new-one-primer-teaser-trailer/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Marvel pide a los fans evitar spoilers de Vengadores: Doomsday con la campaña \"Doom exige tu silencio\", como hizo con Endgame.",
+          "url": "https://www.vidaextra.com/cine/marvel-repite-estrategia-thanos-infinity-war-endgame-para-estreno-doomsday-doom-exige-tu-silencio",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La serie colombiana En diciembre llegaban las brisas, basada en la novela de Marvel Moreno, recibe críticas tras su estreno.",
+          "url": "https://www.elcolombiano.com/inicio/serie-en-diciembre-llegaban-las-brisas-marvel-moreno-criticas-CH44618039",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Palmeiras de Jhon Arias avanzó en la Copa Intercontinental y quedó a un partido de enfrentar al PSG.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/palmeiras-de-jhon-arias-quedo-a-un-partido-de-enfrentar-al-psg-484661",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Nacional cerró su 2026 con un empate 1-1 ante Once Caldas, con gol de James Rodríguez.",
+          "url": "https://colombia.as.com/futbol/gol-de-james-para-cerrar-el-ano-nacional-se-despide-del-2026-con-empate-ante-once-caldas-f202612-n/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Ya están definidos los ocho clubes colombianos en torneos Conmebol de 2027; Santa Fe aseguró cupo a la Libertadores.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-va-la-reclasificacion-ya-estan-definidos-los-ocho-equipos-de-colombia-en-torneos-de-conmebol-santa-fe-aseguro-copa-libertadores-3608294",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El Liverpool cayó 1-2 ante el Oporto en la Champions League.",
+          "url": "https://www.marca.com/futbol/champions-league/2026/12/09/liverpool-1-2-oporto-resumen-video.html",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "El PSV y el Atlético de Madrid empataron 1-1 en la Champions League.",
+          "url": "https://www.marca.com/futbol/champions-league/2026/12/09/psv-1-1-atletico-madrid-resumen-video.html",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lionel Messi tendrá su propio muñeco Ken dentro de la colección de Barbie.",
+          "url": "https://www.semana.com/deportes/articulo/messi-recrea-figura-historica-hecha-por-mattel-asi-es-el-muneco-del-mundo-barbie-con-bandera-de-argentina/202626/",
+          "medios": 7
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
