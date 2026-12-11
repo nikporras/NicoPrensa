@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-11",
+  "title": "Gadi Eisenkot es el nuevo primer ministro de Israel y acaba con la era Netanyahu",
+  "rates": {
+    "dolar": "$3.530,93",
+    "libra": "$4.543,57",
+    "real": "R$ 7,48"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Sindicatos piden 16 % de alza al mínimo"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula recibe su diploma de presidente en el TSE"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Reino Unido prohíbe visitas de todos los eritreos"
+    },
+    {
+      "emoji": "💻",
+      "text": "EE.UU. investiga a Nvidia por vínculo con Megaspeed"
+    },
+    {
+      "emoji": "🎮",
+      "text": "The Witcher 4 estrena tráiler con Lady Gaga"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Pattinson habla al fin de ser James Bond"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Ya hay fechas para la final de Copa BetPlay"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Gadi Eisenkot ganó la votación en la Knesset (58 a 50) y es el nuevo primer ministro de Israel, poniendo fin a la era Netanyahu. Su coalición va de la izquierda a los ultraortodoxos, con apoyo de partidos árabes.",
+          "url": "https://www.larepublica.co/globoeconomia/eisenkot-derroca-a-benjamin-netanyahu-y-sera-el-nuevo-primer-ministro-de-israel-4544215",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "GTA 6 arrasó en The Game Awards 2026: se llevó el premio a Juego del Año (GOTY) y ocho galardones en total, incluido Mejor Actuación para Manni L. Pérez por Lucía.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/confirmado-gta-6-mejor-juego-ano-se-corona-premio-goty-estos-todos-ganadores-the-game-awards-2026",
+          "verified": true,
+          "medios": 14,
+          "seccion": "juegos"
+        },
+        {
+          "text": "Murió a los 81 años Don McLean, el cantautor estadounidense de \"American Pie\" y \"Vincent\", dos de las canciones más famosas de los años 70.",
+          "url": "https://www.france24.com/es/cultura/20261211-don-mclean-el-cantautor-de-la-ic%C3%B3nica-american-pie-muri%C3%B3-a-los-81-a%C3%B1os",
+          "verified": true,
+          "medios": 12,
+          "seccion": "politica"
+        },
+        {
+          "text": "La revista TIME nombró a Dario Amodei, CEO de Anthropic (la empresa de Claude), Persona del Año 2026 por su papel en el avance de la inteligencia artificial y sus advertencias sobre sus riesgos.",
+          "url": "https://www.elcolombiano.com/inicio/dario-amodei-ceo-anthropic-persona-del-ano-revista-time-2026-NA44667318",
+          "verified": true,
+          "medios": 10,
+          "seccion": "tec"
+        },
+        {
+          "text": "Murió a los 67 años Eamonn Holmes, uno de los presentadores más conocidos de la televisión británica (GMTV, This Morning, GB News), tras una larga enfermedad.",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en",
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Arrancó la pelea por el salario mínimo 2027: las centrales obreras piden un alza del 16 % (a $2.031.049) y los gremios ofrecen 6,77 % (a $1.869.441).",
+          "url": "https://www.elespectador.com/economia/salario-minimo-2027-esta-es-la-cifra-de-aumento-que-proponen-los-sindicatos/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La Policía capturó a varios presuntos responsables del atentado contra el presidente Abelardo De La Espriella en Pasto. Alias Jimmy Caregato, señalado como cerebro del ataque, sigue prófugo.",
+          "url": "https://www.portafolio.co/economia/gobierno/capturan-a-presuntos-responsables-del-atentado-contra-abelardo-de-la-espriella-en-pasto-esto-es-lo-que-se-sabe-508082",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Sube a 20 la cifra de muertos del bombardeo en zona rural de Valdivia (Antioquia) contra la alianza del Clan del Golfo y disidencias de Calarcá. Más de 500 campesinos de Yarumal estarían desplazados.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/bombardeo-en-antioquia-deja-20-muertos-y-cuatro-detenidos-del-clan-del-golfo-y-las-disidencias-de-calarca-3608521",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Senado aprobó prorrogar por dos años los 375 cargos de la Contraloría que vigilan las regalías; el proyecto pasa a sanción presidencial pese a las críticas de Uribe.",
+          "url": "https://www.eltiempo.com/politica/congreso/senado-aprueba-prorroga-de-la-planta-de-375-funcionarios-de-la-contraloria-que-vigilan-las-regalias-proyecto-pasa-a-pasa-a-sancion-presidencial-3608513",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "MinEducación multó con $787 millones a la Fundación San José y a dos exdirectivos por expedir títulos de forma irregular, el caso ligado a Juliana Guerrero.",
+          "url": "https://www.elcolombiano.com/colombia/mineducacion-impone-multas-787-millones-fundacion-san-jose-dos-directivos-expedicion-irregular-titulos-HH44700546",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Capturaron a alias Chimbo de Oro, jefe financiero del Clan del Golfo en el Magdalena Medio.",
+          "url": "https://www.elcolombiano.com/inicio/captura-chimbo-de-magdalena-medio-clan-del-golfo-JP44698265",
+          "medios": 6
+        },
+        {
+          "text": "Bogotá vive hoy la Ciclovía Nocturna navideña con karaoke y actividades gratis.",
+          "url": "https://www.elcolombiano.com/colombia/hoy-ciclovia-nocturna-bogota-karaoke-actividades-navidenas-gratis-como-participar-horarios-LB44672845",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula fue diplomado por el TSE como presidente reelecto junto a Geraldo Alckmin; defendió reformas y dijo que este mandato cierra su ciclo político.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/apos-reeleicao-lula-e-geraldo-alckmin-sao-diplomados-pelo-tse.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "La Cámara de Diputados de Brasil aprobó en primera vuelta el texto base de la PEC de recorte de gastos, pieza clave del ajuste fiscal del Gobierno.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Edson Fachin, presidente del Supremo de Brasil, devolvió el caso del Banco Master al ministro André Mendonça como relator.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Un nuevo temblor de más de 4 grados sacudió varias ciudades de Venezuela; no se reportaron daños graves.",
+          "url": "https://www.semana.com/mundo/articulo/nuevo-temblor-en-venezuela-sacudio-varias-ciudades-supera-los-cuatro-grados-de-magnitud/202620/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Valdemar Costa Neto viaja a EE.UU. para reunirse con Eduardo Bolsonaro y calmar la crisis del PL.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/valdemar-viaja-aos-eua-para-se-encontrar-com-eduardo-bolsonaro-na-tentativa-de-debelar-crise-no-pl.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "La Cámara de Brasil aprobó el proyecto que grava a las big techs y sube impuestos a los bancos.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "En una medida sin precedentes, el Ministerio del Interior británico prohibió a todos los ciudadanos de Eritrea viajar al Reino Unido, en medio de una disputa por las deportaciones de solicitantes de asilo.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "verified": true,
+          "medios": 10,
+          "lang": "en"
+        },
+        {
+          "text": "Netanyahu, ahora líder de la oposición, prometió una \"lucha diaria\" para tumbar al nuevo gobierno de Eisenkot.",
+          "url": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "La sudafricana Navi Pillay recibió el Nobel de la Paz en Oslo y denunció crímenes de guerra y genocidios cometidos con impunidad.",
+          "url": "https://elpais.com/internacional/2026-12-10/navi-pillay-al-recibir-el-nobel-de-la-paz-somos-testigos-de-crimenes-de-guerra-y-genocidios-cometidos-con-impunidad.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Fallas en los sistemas fronterizos de seis países dejaron expuestos los datos de pasaporte de líderes mundiales y grandes ejecutivos; entre los afectados estarían Harry y Meghan.",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Sadiq Khan planea buscar un cuarto mandato como alcalde de Londres en las elecciones de 2028.",
+          "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Simeon Barclay ganó el Premio Turner 2026 con una obra sobre la identidad británica.",
+          "url": "https://es.euronews.com/2026/12/10/simeon-barclay-gana-el-premio-turner-2026-por-the-ruin-sobre-identidad-britanica",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Nvidia presentó con retraso su informe ante la SEC y confirmó que el Departamento de Justicia y el de Comercio de EE.UU. la investigan por su relación con la empresa Megaspeed.",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/10/nvidia-presenta-con-retraso-su-informe-ante-la-sec-y-confirma-que-el-doj-y-el-departamento-de-comercio-la-investigan-por-su-vinculo-con-megaspeed/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Nestlé investiga una filtración de datos tras un ciberataque en el que los hackers le exigieron un rescate de 80 millones de dólares.",
+          "url": "https://es.euronews.com/2026/12/10/nestle-investiga-filtracion-de-datos-tras-rescate-de-80-millones-exigido-por-hackers",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Superintendencia de Industria y Comercio ordenó inspeccionar a Tigo por las alzas en sus tarifas y revisar si cumple las condiciones de su integración con Movistar.",
+          "url": "https://www.eltiempo.com/tecnosfera/sic-ordena-inspeccion-a-tigo-por-alzas-en-tarifas-y-revision-al-cumplimiento-de-condiciones-de-su-integracion-con-movistar-tras-quejas-de-usuarios-3608301",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "OpenAI reveló que 30 millones de consultas a ChatGPT consumen el agua equivalente a una ducha.",
+          "url": "https://www.infobae.com/tecno/2026/12/10/openai-revelo-que-30-millones-de-consultas-a-chatgpt-consumen-el-agua-equivalente-a-una-ducha/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "WhatsApp lanzó una nueva alerta que avisa de posibles estafas y marca mensajes sospechosos.",
+          "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/nueva-alerta-de-whatsapp-advierte-sobre-posibles-estafas-y-permite-identificar-mensajes-sospechosos-asi-se-activa-3608237",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Microsoft confirmó fallas de Bluetooth en Windows 11 tras su última actualización.",
+          "url": "https://www.infobae.com/tecno/2026/12/11/microsoft-confirma-problemas-con-bluetooth-en-windows-11-tras-ultima-actualizacion/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "The Witcher 4 mostró un nuevo tráiler en The Game Awards y CD Projekt confirmó que Lady Gaga participa en el juego.",
+          "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-tiene-nuevo-trailer-no-te-vas-a-creer-como-luce-esa-lady-gaga-hay-muchos-detalles-sorpresas-que-comentar",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Resident Evil Requiem recibirá en marzo de 2027 el DLC Echoes of Spencer, con el regreso de Chris Redfield.",
+          "url": "https://www.eurogamer.es/resident-evil-requiem-recibira-el-dlc-echoes-of-spencer-en-marzo-de-2027",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "The Simpsons: Hit & Run vuelve 23 años después: Activision mostró tráiler y ventana de lanzamiento de la nueva versión.",
+          "url": "https://www.3djuegos.com/juegos/the-simpsons-hit-run-2027/noticias/fin-remake-the-simpsons-hit-run-existe-tiene-trailer-ventana-lanzamiento-revive-mejor-juego-springfield-23-anos-despues",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Anunciado BioShock: Memento Mori, la nueva entrega de la saga, durante The Game Awards.",
+          "url": "https://www.eurogamer.es/anunciado-bioshock-memento-mori",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El remake de Star Wars: Knights of the Old Republic reapareció con novedades y llegará a Xbox Game Pass.",
+          "url": "https://www.levelup.com/noticias/remake-de-star-wars-knights-of-the-old-republic-reaparece-para-mostrar-sus-novedades-en-the-game-awards-2026-llegara-a-xbox-game-pass/",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Capcom confirmó que el remake de Resident Evil Code Veronica llegará en 2027.",
+          "url": "https://www.3djuegos.com/juegos/resident-evil-veronica/noticias/capcom-vuelve-a-confirmarlo-habra-nuevo-resident-evil-2027-remake-code-veronica-tiene-ventana-lanzamiento",
+          "medios": 6
+        },
+        {
+          "text": "Kingdom Hearts IV tendrá un mundo de Zootrópolis y a Vincent de Final Fantasy VII.",
+          "url": "https://www.vidaextra.com/rpg/kingdom-hearts-iv-regreso-sora-tendra-parada-zootropolis-viviremos-a-vincent-final-fantasy-vii",
+          "medios": 4
+        },
+        {
+          "text": "Injustice 3 ya es oficial y confirma a Batwoman, Beast Boy y Constantine.",
+          "url": "https://www.levelup.com/noticias/injustice-3-ya-es-oficial-y-confirma-a-batwoman-beast-boy-plastic-man-constantine-y-mas-personajes-de-dc-comics/",
+          "medios": 3
+        },
+        {
+          "text": "El creador de Big Walk pidió un boicot a Xbox durante The Game Awards.",
+          "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Robert Pattinson habló por primera vez de su elección como nuevo James Bond: dice que el papel \"lo supera por completo\".",
+          "url": "https://www.espinof.com/actores-y-actrices/robert-pattinson-habla-al-fin-su-fichaje-como-nuevo-james-bond-me-supera-completo",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "CD Projekt y Keanu Reeves presentaron Night City Stories, una serie animada de Cyberpunk 2077 que llegará a Netflix.",
+          "url": "https://www.levelup.com/noticias/cd-projekt-red-y-keanu-reeves-revelan-night-city-stories-nueva-serie-animada-de-cyberpunk-2077-que-podras-disfrutar-en-netflix/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Llegan las primeras críticas de Dune: Parte 3: la BBC la ve como un éxito asegurado, mientras otros medios españoles salen decepcionados.",
+          "url": "https://www.bbc.com/mundo/articles/c3rrg892wv7jo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "John Leguizamo, nominado al Globo de Oro por La odisea, podría ser el primer colombiano en ganarlo.",
+          "url": "https://www.semana.com/jet-set/articulo/john-leguizamo-podria-convertirse-en-el-primer-colombiano-en-ganar-un-globo-de-oro-por-su-papel-en-la-odisea/202608/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La película de The Apothecary Diaries (Los diarios de la boticaria) ya tiene fecha de estreno en cines.",
+          "url": "https://www.espinof.com/anime/pelicula-the-apothecary-diaries-confirma-su-fecha-estreno-maomao-jinshi-llegaran-a-pantalla-grande-tesoro-difunta-dama",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La temporada final de The Walking Dead: Daryl Dixon ya tiene fecha de estreno.",
+          "url": "https://www.tvline.com/2341465/the-walking-dead-daryl-dixon-season-4-release-date-criminal-trailer-prime-video/",
+          "medios": 1,
+          "lang": "en"
+        },
+        {
+          "text": "Sonic 4 confirma el reparto de su doblaje latino, con Luisito Comunica.",
+          "url": "https://www.levelup.com/noticias/luisito-comunica-regresa-en-sonic-4-la-pelicula-quien-interpreta-a-amy-rose-la-secuela-confirma-el-reparto-de-la-version-con-doblaje-latino/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "La Dimayor confirmó días y horarios de la final de la Copa BetPlay entre América de Cali y Once Caldas.",
+          "url": "https://colombia.as.com/futbol/america-vs-once-caldas-dias-y-horarios-confirmados-para-la-final-de-copa-betplay-f202612-n/",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "El colombiano Camilo Durán volvió a marcar con el Celtic en la Europa League y se consolida entre los goleadores del torneo.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/camilo-duran-extiende-su-racha-goleadora-con-celtic-en-europa-league-484930",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Juan Guillermo Cuadrado reapareció tras la eliminación de Millonarios con un mensaje en el que aclaró su futuro en el club.",
+          "url": "https://www.semana.com/deportes/articulo/se-va-o-se-queda-juan-guillermo-cuadrado-dedico-mensaje-a-millonarios-y-confirmo-su-futuro/202644/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "España e Italia jugarán una final histórica del Mundial Sub-17.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/espana-e-italia-se-preparan-para-una-final-historica-en-el-mundial-sub-17-484912",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El valor de mercado de Luis Díaz baja en Alemania tras la mala racha del Bayern.",
+          "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/luis-diaz-se-devalua-en-alemania-f202612-n/",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Falcao explicó por qué fracasó en el Manchester United: no fue el momento correcto.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/radamel-falcao-garcia-explico-los-motivos-por-los-que-fracaso-en-manchester-united-no-fue-el-momento-correcto-3608531",
+          "medios": 5
+        },
+        {
+          "text": "Dayro Moreno señaló el problema que ve en el ataque de Atlético Nacional.",
+          "url": "https://www.elcolombiano.com/inicio/dayro-moreno-opino-sobre-alfredo-morelos-y-el-ataque-de-nacional-IB44670932",
+          "medios": 5
+        },
+        {
+          "text": "Esto valen las nóminas de Bucaramanga y Santa Fe, finalistas de la Liga BetPlay.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-y-santa-fe-esto-valen-las-nominas-de-los-finalistas-de-la-liga-betplay-2026-ii-3608375",
+          "medios": 9
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
