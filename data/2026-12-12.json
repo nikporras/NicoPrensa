@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-12",
+  "title": "Putin acepta dos treguas navideñas en Ucrania, según Trump",
+  "rates": {
+    "dolar": "$3.507,07",
+    "libra": "$4.572,60",
+    "real": "R$ 7,43"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Augusto Beltrán reemplaza a Lafaurie en Fedegán"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula reparte ministerios con el MDB y el PSD"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Coche bomba en Kiev mata a un general"
+    },
+    {
+      "emoji": "💻",
+      "text": "Hackers atacan falla crítica de Windows"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Hazelight anuncia It Takes Another Two"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Timberlake cuenta su ruptura con Britney Spears"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Slot: vender a Luis Díaz fue un error"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Trump anunció que Putin aceptó dos treguas en Ucrania: del 31 de diciembre al 2 de enero y del 6 al 8 de enero (Navidad ortodoxa), además de un canje de 3.404 prisioneros.",
+          "url": "https://www.elcomercio.com/actualidad/mundo/putin-habria-aceptado-tregua-en-ucrania-navidad-ano-nuevo-segun-trump/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "Murió a los 117 años la británica Ethel Caterham, la persona más longeva del mundo.",
+          "url": "https://www.elcolombiano.com/inicio/muerte-ethel-caterham-117-anos-persona-mas-longeva-mundo-EE44735742",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "Medios nicaragüenses reportan que Daniel Ortega estaría hospitalizado en estado grave; lleva más de 30 días sin aparecer y el Gobierno no da parte médico.",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/daniel-ortega-lider-del-regimen-de-nicaragua-estaria-hospitalizado-en-grave-estado-de-salud-lleva-mas-de-30-dias-sin-apariciones-publicas-3608863",
+          "verified": true,
+          "medios": 7,
+          "seccion": "latam"
+        },
+        {
+          "text": "Según The New York Times, el Gobierno de Trump presiona a la cúpula cubana para que acepte el exilio o se arriesgue a una invasión.",
+          "url": "https://www.elespectador.com/mundo/america/ee-uu-presiona-a-los-lideres-de-cuba-les-propone-exilio-o-invasion/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "latam"
+        },
+        {
+          "text": "Un tiroteo contra un centro islámico en Milwaukee (EE.UU.) dejó dos muertos, incluido el atacante; la policía lo califica de ataque dirigido.",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261211-ee-uu-al-menos-dos-muertos-deja-un-tiroteo-en-un-centro-isl%C3%A1mico-de-milwaukee",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Augusto Beltrán asumió la presidencia de Fedegán tras la salida de José Félix Lafaurie, que llevaba 22 años al frente del gremio.",
+          "url": "https://www.larepublica.co/economia/augusto-beltran-llega-a-fedegan-tras-la-salida-de-jose-felix-lafaurie-del-gremio-4545281",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "La JEP impuso un día de arresto a la ministra de Minas, María Noemí Arboleda, por no asistir en persona a una audiencia.",
+          "url": "https://www.eltiempo.com/justicia/jep-colombia/jep-impuso-un-dia-de-arresto-a-la-ministra-de-minas-maria-noemi-arboleda-por-incumplir-la-orden-de-asistir-personalmente-a-una-audiencia-3608816",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Ecopetrol y Pdvsa firmaron un memorando para rehabilitar el gasoducto Antonio Ricaurte, importar gas venezolano y apoyar la producción en 10 campos.",
+          "url": "https://www.larepublica.co/economia/alianza-entre-ecopetrol-y-pdvsa-para-importar-gas-de-venezuela-y-producir-en-10-campos-4545093",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Murió Hugo Riascos, músico de 85 años, segunda víctima del atentado con dron en Pasto durante la visita del presidente De La Espriella; la Fiscalía verifica a cuatro capturados.",
+          "url": "https://www.elcolombiano.com/colombia/fallece-hugo-riascos-segunda-victima-mortal-atentado-presidente-abelardo-de-la-espriella-pasto-AD44745410",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Un ataque contra policías en una estación de servicio de Los Patios (Norte de Santander) dejó un uniformado muerto y dos heridos.",
+          "url": "https://www.semana.com/nacion/articulo/atentado-contra-policias-en-una-estacion-de-servicio-en-los-patios-norte-de-santander/202621/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Consejo de Estado levantó otras tres restricciones a las corridas de toros.",
+          "url": "https://www.elespectador.com/judicial/consejo-de-estado-las-razones-para-levantar-restricciones-claves-para-las-corridas-de-toros/",
+          "medios": 5
+        },
+        {
+          "text": "Un atentado con motobomba en El Paujil, Caquetá, dejó un policía herido.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-con-motobomba-en-el-paujil-caqueta-deja-un-policia-herido-3608671",
+          "medios": 6
+        },
+        {
+          "text": "De La Espriella ofrece una recompensa por alias Bruno, cabecilla del Clan del Golfo.",
+          "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-recompensa-cabecilla-clan-del-golfo-NH44706847",
+          "medios": 5
+        },
+        {
+          "text": "Estados Unidos revocó la visa de la exfiscal capturada Angélica Monsalve.",
+          "url": "https://www.semana.com/nacion/articulo/estados-unidos-revoca-la-visa-de-la-capturada-exfiscal-angelica-monsalve/202631/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: Lula negocia los ministerios de su nuevo gobierno con el PSD de Kassab y el MDB, y anunciaría los nombres después del G20.",
+          "url": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: Flávio y Eduardo Bolsonaro se reunieron con Valdemar Costa Neto en EE.UU. y pidieron el control de un órgano del PL.",
+          "url": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: un detenido confesó el asesinato del alcalde de Rio Bonito, en el estado de Río de Janeiro.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "México cumple 20 años de la guerra contra el narco que lanzó Felipe Calderón en Michoacán, con un balance de violencia que no cede.",
+          "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Río de Janeiro controlará el acceso a sus playas con requisas a los bañistas.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.shtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "La Cámara de Brasil aprobó en segundo turno la PEC de ajuste fiscal.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/camara-pec-ajuste-fiscal-segundo-turno.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "La Fiscalía General de Brasil pide más tiempo para aplicar el fin de la jornada 6x1.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/escala-5x2-pgr-defende-mais-tempo-para-a-implementacao-da-reducao-da-jornada-de-trabalho.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Flávio Dino envió a Fachin el pedido de investigar un instituto fundado por André Mendonça.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Un coche bomba en el centro de Kiev mató al general de brigada Serhii Sirchenko y a otras tres personas; Ucrania lo califica de acto terrorista.",
+          "url": "https://ambito.com/mundo/un-coche-bomba-mato-al-oficial-mayor-rango-ucrania-pleno-centro-kiev-n6354823",
+          "verified": true,
+          "medios": 13
+        },
+        {
+          "text": "El Senado de EE.UU. aprobó por 82 votos contra 14 financiar el Gobierno hasta el 19 de marzo y evitó un cierre antes de la medianoche.",
+          "url": "https://www.infobae.com/america/agencias/2026/12/12/el-senado-de-eeuu-vota-a-favor-para-evitar-el-cierre-del-gobierno-antes-de-la-medianoche/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Carles Puigdemont vuelve hoy a Cataluña tras más de nueve años en Bélgica, luego de que el Supremo archivara su causa por la amnistía.",
+          "url": "https://www.democrata.es/politica/puigdemont-vuelve-hoy-espana-horario-regreso-barcelona/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Europa celebra la salida de Netanyahu y aspira a relanzar sus relaciones con Israel bajo el nuevo gobierno de Eisenkot.",
+          "url": "https://elpais.com/internacional/2026-12-11/europa-celebra-la-salida-de-netanyahu-y-aspira-a-relanzar-sus-relaciones-con-israel.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Murió Punch, el macaco de un zoológico de Japón que se hizo viral por no separarse de su peluche.",
+          "url": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Eritrea condena la prohibición de visas del Reino Unido tras el choque por la devolución de migrantes.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "medios": 5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Hackers ya explotan una falla crítica de Windows pocas horas después de que Microsoft publicara el parche de emergencia.",
+          "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/microsoft-anuncia-nueva-actualizacion-de-emergencia-por-falla-critica-de-seguridad-en-windows-que-equipos-estan-en-riesgo-y-como-protegerlos-3608559",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "OpenAI apagó GPT-5 y o3 en su API y pide a los desarrolladores migrar a GPT-6.2 Sol.",
+          "url": "https://www.infobae.com/tecno/2026/12/11/openai-apago-gpt-5-y-o3-en-su-api-y-pide-pasar-a-gpt-62-sol/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El telescopio espacial Roman de la NASA publicó sus primeras imágenes del universo.",
+          "url": "https://www.lanacion.com.ar/ciencia/primeras-imagenes-del-telescopio-espacial-romano-de-la-nasa-revelan-la-belleza-del-universo-nid11122026/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La sonda Voyager 1 volvió a enviar datos después de que la NASA la \"apagara y encendiera\", aunque sus fallas siguen sin resolverse.",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "La Unión Europea acordó crear el euro digital para depender menos de las plataformas de pago de EE.UU.",
+          "url": "https://www.3djuegos.com/tecnologia/noticias/ue-acuerda-crear-euro-digital-para-reducir-dependencia-plataformas-pagos-ee-uu",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La NASA eligió a Rocket Lab para construir, lanzar y operar las naves de su constelación de clima espacial.",
+          "url": "https://rocketlabcorp.com/updates/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation/",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Contrabandistas de chips de Nvidia para China ahora los compran en Europa.",
+          "url": "https://www.infobae.com/tecno/2026/12/11/contrabandistas-de-chips-de-nvidia-para-china-pasaron-a-comprarlos-en-europa-tras-el-cerco-de-estados-unidos/",
+          "medios": 3
+        },
+        {
+          "text": "Mark Zuckerberg y Priscilla Chan esperan su cuarto hijo.",
+          "url": "https://elpais.com/gente/2026-12-11/mark-zuckerberg-y-su-esposa-priscilla-chan-esperan-su-cuarto-hijo.html",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Hazelight anunció It Takes Another Two, secuela de su aclamado juego cooperativo, para 2028.",
+          "url": "https://www.vidaextra.com/aventura-plataformas/anunciado-it-takes-another-two-secuela-uno-juegos-multijugador-cooperativos-excepcionales-que-llegara-2028",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "FromSoftware anunció Armored Core: Prisoner's Vigil, que saldrá en 2027.",
+          "url": "https://www.eurogamer.es/fromsoftware-ha-anunciado-armored-core-prisoners-vigil-y-saldra-en-2027",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El estudio de Untitled Goose Game retiró el juego de Xbox como protesta contra Microsoft.",
+          "url": "https://www.infobae.com/tecno/2026/12/10/el-estudio-de-untitled-goose-game-retiro-el-juego-de-xbox-como-protesta-contra-microsoft/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "The Duskbloods tendrá edición de colección, amiibo y una Nintendo Switch 2 de edición limitada.",
+          "url": "https://www.levelup.com/noticias/the-duskbloods-tendra-una-edicion-de-coleccion-un-amiibo-y-hasta-un-nintendo-switch-2-de-edicion-limitada/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Señor de los Anillos tendrá un nuevo juego protagonizado por Legolas.",
+          "url": "https://www.levelup.com/noticias/el-senor-de-los-anillos-tendra-un-juego-protagonizado-por-legolas-pero-los-fans-de-la-franquicia-temen-que-sea-tan-malo-como-el-de-gollum/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Microsoft respondió al llamado a boicotear Xbox y Game Pass hecho en The Game Awards.",
+          "url": "https://generacionxbox.com/microsoft-responde-al-llamamiento-al-boicot-de-xbox-y-game-pass-en-the-game-awards/",
+          "medios": 6
+        },
+        {
+          "text": "Resident Evil tendrá una serie animada de antología.",
+          "url": "https://www.levelup.com/noticias/resident-evil-requiem-confirma-la-fecha-de-estreno-para-su-primer-dlc-de-historia-la-franquicia-de-capcom-tendra-una-serie-animada-de-antologia/",
+          "medios": 3
+        },
+        {
+          "text": "Final Fantasy VII Revelation mostró su mundo y confirmó una colaboración con Fortnite.",
+          "url": "https://www.levelup.com/noticias/final-fantasy-vii-revelation-revela-un-nuevo-vistazo-a-su-asombroso-mundo-y-confirma-una-colaboracion-con-fortnite-battle-royale/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Justin Timberlake empieza a contar su historia: su versión de la ruptura con Britney Spears y del escándalo del Super Bowl con Janet Jackson.",
+          "url": "https://elpais.com/gente/2026-12-11/justin-timberlake-empieza-a-contar-su-historia-de-por-que-rompio-con-britney-spears-a-su-vision-del-escandalo-en-la-super-bowl-con-janet-jackson.html",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Los directores de Vengadores: Doomsday admiten que terminaron la película hace apenas semana y media, a días del estreno.",
+          "url": "https://www.espinof.com/directores-y-guionistas/directores-vengadores-doomsday-admiten-que-terminaron-pelicula-marvel-hace-semana-media-asi",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El músico Gotye demandó a Doechii por 10 millones de dólares por usar \"Somebody That I Used to Know\" en su canción \"Anxiety\" sin pagarle.",
+          "url": "https://elpais.com/us/entretenimiento/2026-12-12/el-musico-gotye-demanda-a-doechii-por-10-millones-de-dolares-por-usar-su-somebody-that-i-used-to-know-para-crear-anxiety-sin-pagarle.html",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Meredith Baxter no apareció en el reencuentro de Family Ties en la gala por los 100 años de NBC porque estaba enferma.",
+          "url": "https://variety.com/2026/tv/news/why-meredith-baxter-wasnt-in-family-ties-reunion-nbc100-1236972773/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "El elenco de The Office se reunió 13 años después del final de la serie, en la celebración de los 100 años de NBC.",
+          "url": "https://www.elcolombiano.com/inicio/reencuentro-elence-the-office-serie-nbc-100-anos-PH44704913",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Arne Slot rompió el silencio y dijo que vender a Luis Díaz al Bayern Múnich fue un error del Liverpool.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/arne-slot-rompe-el-silencio-y-califica-como-un-error-la-venta-de-luis-diaz-al-bayern-munich-ademas-ventila-se-nego-a-jugar-en-pretemporada-3608613",
+          "verified": true,
+          "medios": 14
+        },
+        {
+          "text": "La Selección Colombia femenina quedó en el Grupo B del Mundial de Brasil 2027 y ya conoce a sus rivales.",
+          "url": "https://www.elcolombiano.com/inicio/sorteo-mundial-femenino-2027-seleccion-colombia-en-que-grupo-quedo-FF44720489",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Es oficial: Rafael Dudamel deja de ser el técnico del Deportivo Cali.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/ya-es-oficial-deportivo-cali-confirmo-la-salida-del-tecnico-rafael-dudamel-una-huella-imborrable-3608808",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Flamengo anunció la contratación del técnico uruguayo Joaquín Papa.",
+          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/11/flamengo-anuncia-papa-e-barroca.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Carlos Darwin Quintero se despidió de Millonarios.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/carlos-darwin-quintero-se-despide-de-millonarios-485127",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "James Rodríguez habló tras la eliminación de Nacional y dejó un mensaje de cara a 2027.",
+          "url": "https://www.semana.com/deportes/articulo/james-rodriguez-rompe-su-silencio-tras-el-fracaso-de-atletico-nacional-mensaje-de-cara-al-2027/202608/",
+          "medios": 6
+        },
+        {
+          "text": "Ángelo Marsiglia analizó el difícil grupo de Colombia en el Mundial Femenino.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/angelo-marsiglia-dt-de-la-seleccion-colombia-hizo-su-analisis-de-lo-que-sera-el-dificil-grupo-tras-el-sorteo-del-mundial-femenino-3608714",
+          "medios": 7
+        },
+        {
+          "text": "Willer Ditta perdió a su padre a horas de la final entre Cruz Azul y Chivas.",
+          "url": "https://www.elcolombiano.com/inicio/willer-ditta-muerte-papa-final-cruz-azul-mexico-chivas-guadalajara-HH44704388",
+          "medios": 4
+        },
+        {
+          "text": "Gerardo Pelusso tiene el corazón dividido en la final de Liga entre Santa Fe y Bucaramanga.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/gerardo-pelusso-con-el-corazon-dividido-en-la-final-de-liga-entre-santa-fe-y-bucaramanga-3608825",
+          "medios": 7
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
