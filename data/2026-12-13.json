@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-13",
+  "title": "Explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.600 heridos",
+  "rates": {
+    "dolar": "$3.507,07",
+    "libra": "$4.572,60",
+    "real": "R$ 7,43"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Gobierno cuestiona arresto de la JEP a ministra"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula promete reforma política y del Judiciario"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Médicos de Gaza salvan bebé de madre muerta"
+    },
+    {
+      "emoji": "💻",
+      "text": "Tesla trae su conducción asistida a Colombia"
+    },
+    {
+      "emoji": "🎮",
+      "text": "PlayStation alerta por juegos de 200 millones"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Tarantino desata polémica sobre actores de Hollywood"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Kompany respalda públicamente a Luis Díaz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Serbia: una serie de explosiones en la fábrica de explosivos Prva Iskra, en Barič, cerca de Belgrado, deja al menos 11 muertos y unos 1.600 heridos. Las autoridades investigan la causa.",
+          "url": "https://www.semana.com/mundo/articulo/tragedia-en-serbia-explosion-de-una-fabrica-de-explosivos-deja-mas-de-700-heridos-y-varios-muertos/202641/",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Trump anunció que Putin participará por videoconferencia en la cumbre del G20 de Miami, que arranca este lunes, y pidió a Zelensky cerrar un acuerdo de paz. También cenará con Xi Jinping.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/13/trump-anuncio-que-putin-participara-de-la-cumbre-del-g20-por-videoconferencia-e-insto-a-zelensky-a-aceptar-un-acuerdo-de-paz/",
+          "verified": true,
+          "medios": 10,
+          "seccion": "politica"
+        },
+        {
+          "text": "River Plate es campeón del Clausura argentino: venció 4-2 en penales a Rosario Central tras el 0-0 y jugará la Libertadores 2027.",
+          "url": "https://www.elcolombiano.com/inicio/river-plate-campeon-futbol-argentino-LC44759626",
+          "verified": true,
+          "medios": 12,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Asesinan en la cárcel La Picota a alias Carnal, presunto jefe de Los del Sur. Otros reclusos lo apuñalaron durante su examen médico de ingreso.",
+          "url": "https://www.eltiempo.com/justicia/delitos/asesinan-en-la-carcel-la-picota-a-jorge-enrique-rincon-riano-alias-carnal-presunto-jefe-de-los-del-sur-asi-ocurrio-el-ataque-3608980",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Un juez envió a la cárcel a los cuatro presuntos implicados en el atentado con explosivos en Pasto contra el presidente De La Espriella, que dejó dos muertos.",
+          "url": "https://www.semana.com/nacion/articulo/a-prision-los-cuatro-implicados-en-atentado-contra-abelardo-de-la-espriella-en-pasto-estos-eran-sus-roles/202652/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El ministro del Interior, Alejandro Ordóñez, calificó de desproporcionada la orden de arresto de la JEP contra la ministra de Minas, María Nohemí Arboleda.",
+          "url": "https://www.portafolio.co/economia/gobierno/gobierno-cuestiona-orden-de-arresto-de-la-jep-contra-la-ministra-de-minas-que-paso-508193",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Fiscalía investiga un supuesto plan para atacar a Miguel Uribe Turbay mientras estaba hospitalizado en la Fundación Santa Fe. Habrían ofrecido $500 millones.",
+          "url": "https://www.semana.com/nacion/articulo/exclusivo-pagaban-500-millones-para-rematar-a-miguel-uribe-en-la-fundacion-santa-fe-asi-lo-advierten-los-investigadores/202653/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Defensoría del Pueblo suspende su labor humanitaria en el Catatumbo por hechos que ponen en riesgo a sus equipos.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/defensoria-del-pueblo-suspende-labores-humanitarias-en-el-catatumbo-por-hechos-que-comprometen-la-seguridad-de-sus-equipos-en-norte-de-santander-3608999",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Cae en Medellín el presunto cerebro financiero de la banda La Terraza. Hubo cinco capturados en el operativo.",
+          "url": "https://www.semana.com/nacion/medellin/articulo/cayo-el-cerebro-financiero-de-la-terraza-cinco-capturados-en-operacion-relampago-contra-el-crimen-en-medellin/202620/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Atentado con explosivos contra la sede de la empresa de servicios públicos de Campoalegre, Huila.",
+          "url": "https://www.elcolombiano.com/colombia/atentado-explosivos-huila-sede-servicios-publicos-campoalegre-KD44748828",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El papa León XIV estaría pensando en visitar Colombia en una nueva gira por Sudamérica.",
+          "url": "https://www.larepublica.co/globoeconomia/leon-xiv-contemplaria-visitar-colombia-en-una-proxima-gira-por-sudamerica-4545781",
+          "medios": 6
+        },
+        {
+          "text": "La Defensoría alerta que El Niño pone en riesgo la energía y el agua potable hasta 2027.",
+          "url": "https://www.semana.com/nacion/articulo/alerta-por-fenomeno-de-el-nino-defensoria-del-pueblo-advierte-riesgos-en-el-suministro-de-energia-y-agua-potable-hasta-2027/202623/",
+          "medios": 5
+        },
+        {
+          "text": "Hay pelea en el Pacto Histórico por las alianzas para 2027 y Petro dice que ya tomó una decisión.",
+          "url": "https://www.elcolombiano.com/colombia/pacto-historico-coalicion-elecciones-2027-division-interna-FD44743475",
+          "medios": 7
+        },
+        {
+          "text": "La antioqueña Vanessa Pulgarín ganó por segunda vez el Miss Grand All Stars.",
+          "url": "https://www.elcolombiano.com/inicio/vanessa-pulgarin-corona-segunda-vez-consecutiva-reina-miss-grand-all-stars-EC44753766",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: Lula habló de una reforma política y otra del Judiciario, y dijo que enviará un proyecto contra los supersalarios del sector público.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: murió de rabdomiólisis un hombre rescatado tras un naufragio en Rio Grande do Sul. Los sobrevivientes habían improvisado una balsa con cilindros de gas.",
+          "url": "https://www.cnnbrasil.com.br/saude/o-que-e-rabdomiolise-que-levou-resgatado-de-naufragio-no-rs-a-morte/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el covid-19 causa el 58 % de las muertes por síndromes respiratorios en el país.",
+          "url": "https://www.cnnbrasil.com.br/saude/covid-19-responde-por-58-das-mortes-por-sindromes-respiratorias-no-brasil/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Toyota presentó la nueva Hilux para Latinoamérica, fabricada en Argentina, y confirmó una versión eléctrica para 2027.",
+          "url": "https://www.larepublica.co/empresas/toyota-presento-la-nueva-hilux-en-latinoamerica-y-fortalece-su-apuesta-industrial-en-argentina-4545754",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lula usa la Navidad en el Palacio de la Alvorada para acercarse al centrão y ampliar su base.",
+          "url": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "La colombiana Paola Jara fue la primera de su país en cantarle las mañanitas a la Virgen de Guadalupe en México.",
+          "url": "https://www.infobae.com/colombia/2026/12/12/paola-jara-es-la-primera-colombiana-en-cantarle-las-mananitas-a-la-virgen-de-guadalupe-fue-un-regalo-de-dios/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Gaza: médicos salvan a una bebé que nació por cesárea después de que su madre muriera en un bombardeo israelí.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Reino Unido: Andy Burnham presentó un plan a 10 años que, según él, reparará el «vandalismo social» de la austeridad, con ayudas concretas para familias.",
+          "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Trump sobre Cuba: dice que todavía no ha pensado en una acción militar, pero que «algo sucederá» en un futuro no muy lejano.",
+          "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Israel dividido en las calles: marchas de apoyo al nuevo gobierno de Eisenkot y detenciones en protestas convocadas por Netanyahu.",
+          "url": "https://www.france24.com/es/medio-oriente/20261213-israel-dividido-en-las-calles-marcha-de-apoyo-a-gadi-eisenkot-y-detenciones-en-protestas-opositoras",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Londres: arrestan a un hombre por un presunto intento de secuestro de una niña de tres años en el sur de la ciudad.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La guerra en Ucrania y el futuro de la IA serán los ejes de la cumbre del G20 en Miami.",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/12/la-guerra-en-ucrania-y-el-futuro-de-la-ia-entre-los-principales-ejes-de-la-cumbre-del-g20-en-miami/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Tesla mostró en Medellín su sistema de conducción asistida FSD, que llegará a Colombia, Chile, Uruguay y Argentina.",
+          "url": "https://www.eltiempo.com/economia/tesla-trae-su-sistema-de-conduccion-asistida-fsd-a-latinoamerica-colombia-chile-uruguay-y-argentina-son-los-paises-a-donde-llegara-3608912",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Bill Gates calificó de «sumamente inusual» la presión de Trump para el regreso de Jensen Huang a Nvidia.",
+          "url": "https://www.infobae.com/tecno/2026/12/13/es-sumamente-inusual-bill-gates-cuestiona-presion-de-trump-para-el-regreso-de-jensen-huang-a-nvidia/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un estudiante de doctorado descubrió, con ayuda de la IA Claude, un posible nuevo planeta enano en el Sistema Solar.",
+          "url": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Colombia es el cuarto país de la OCDE que más usa inteligencia artificial en el trabajo.",
+          "url": "https://www.larepublica.co/globoeconomia/colombia-es-cuarta-de-la-ocde-en-el-uso-de-inteligencia-artificial-en-el-trabajo-4545387",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Esta noche, del 13 al 14 de diciembre, es el pico de las Gemínidas, la lluvia de meteoros más intensa del año. Se ven mejor lejos de las luces de la ciudad.",
+          "url": "https://www.ntn24.com/noticias-ciencia-y-tecnologia/lluvia-de-meteoros-geminidas-iluminara-el-cielo-en-diciembre-esta-es-la-fecha-y-la-hora-para-observar-el-fenomeno-astronomico-672717",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Comprar un Tesla ya es más barato en Colombia: así quedaron los precios de fin de año.",
+          "url": "https://www.semana.com/vehiculos/articulo/comprar-un-tesla-ya-es-mas-barato-en-colombia-asi-quedaron-los-precios-de-sus-modelos-para-temporada-de-fin-de-ano/202648/",
+          "medios": 5
+        },
+        {
+          "text": "Expertos dan cuatro consejos para protegerse del «apocalipsis de hackeos» impulsado por la IA.",
+          "url": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "El director de tecnología de PlayStation Studios advierte que los presupuestos de 200 millones de dólares son un peligro para la industria y propone juegos más cortos.",
+          "url": "https://www.geeknetic.es/Noticia/41194/El-director-de-tecnologia-de-PlayStation-Studios-advierte-de-que-los-presupuestos-de-200-millones-son-un-peligro-para-la-industria.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "GTA 6 pierde su 99 en Metacritic tras una reseña de 7/10 y baja al segundo puesto entre los juegos mejor valorados de la historia.",
+          "url": "https://criticalhits.com.br/games/gta-6-cai-para-segundo-lugar-no-metacritic-apos-nota-7-10/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Hollow Knight: Silksong ya recibió Sea of Sorrow, su primer DLC gratuito.",
+          "url": "https://www.levelup.com/noticias/hollow-knight-silksong-ya-recibio-sea-of-sorrow-su-primer-dlc-gratuito-y-asi-puedes-acceder-a-la-nueva-aventura/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Xbox Game Pass prepara un 2027 cargado, con unos 70 juegos en el horizonte.",
+          "url": "https://generacionxbox.com/xbox-game-pass-prepara-un-2027-espectacular-70-juegos-en-el-horizonte-y-grandes-estrenos/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Epic Games Store confirma su calendario de Navidad: 18 juegos gratis, cada uno por 24 horas.",
+          "url": "https://generacionxbox.com/calendario-de-juegos-gratis-de-navidad-en-la-epic-games-store-18-titulos-confirmados-por-24-horas/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Final Fantasy VII Revelation publica sus requisitos para PC y exigirá unos 250 GB de espacio.",
+          "url": "https://www.3djuegos.com/juegos/final-fantasy-vii-revelation/guias-y-trucos/esta-tu-pc-a-altura-final-fantasy-vii-revelation-estos-sus-requisitos-minimos-recomendados",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Quentin Tarantino causa polémica al decir que hoy es difícil encontrar «hombres de verdad» entre los actores de Hollywood.",
+          "url": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "Robert De Niro presentó Saturday Night Live con dardos contra Trump, y Mick Jagger apareció vestido de mujer en un sketch navideño.",
+          "url": "https://deadline.com/2026/12/robert-de-niro-goes-method-taxi-driver-snl-opening-monologue-1237249026/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Joe Carnahan contó que escribió el guion de Bad Boys 5 en tres semanas usando IA como asistente de investigación.",
+          "url": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "El supervisor de efectos visuales de Vengadores: Doomsday explica por qué el CGI se ve cada vez peor en el cine.",
+          "url": "https://www.espinof.com/divulgacion/supervisor-vfx-vengadores-doomsday-explica-que-cgi-se-ve-cada-vez-peor-cine-tengo-varias-teorias-al-respecto",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "J.K. Rowling no irá al preestreno de la nueva serie de Harry Potter por compromisos familiares.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/jk-rowling-diz-que-nao-vai-a-pre-estreia-de-harry-potter-por-compromissos-familiares.shtml",
+          "verified": false,
+          "medios": 1,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El sketch inicial de SNL parodió a Kash Patel y Pete Hegseth en la fiesta navideña de la Casa Blanca.",
+          "url": "https://variety.com/2026/tv/news/snl-cold-open-aziz-ansari-kash-patel-colin-jost-hegseth-1236973296/",
+          "medios": 2,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Vincent Kompany respaldó públicamente a Luis Díaz y habló de su estado físico antes del próximo partido del Bayern en la Bundesliga.",
+          "url": "https://www.semana.com/deportes/articulo/vincent-kompany-respalda-publicamente-a-luis-diaz-el-mensaje-que-resuena-en-bayern-munich/202631/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Sorpresa en Doha: el Mamelodi Sundowns eliminó al Palmeiras de Jhon Arias y jugará contra el PSG la final de la Copa Intercontinental.",
+          "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/mamelodi-hace-historia-elimina-a-palmeiras-de-arias-y-enfrentara-al-psg-f202612-n/",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Manchester City y Chelsea empataron 3-3 en un partidazo marcado por Palmer y Rogers.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261212/1004262321/palmer-rogers-escandalo-festival-goles-city-chelsea.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Cristiano Ronaldo volvió a marcar con Al Nassr y sigue acercándose a los 1.000 goles.",
+          "url": "https://www.semana.com/deportes/articulo/cristiano-ronaldo-sigue-haciendo-historia-marco-con-al-nassr-y-se-acerca-a-los-1000-goles/202647/",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "El Barcelona goleó 0-6 al Málaga y sigue imparable como líder de LaLiga.",
+          "url": "https://www.marca.com/futbol/primera-division/2026/12/12/malaga-0-6-barcelona-resumen-laliga-j16-video.html",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Con el apoyo de Neymar padre, Marcelo Teixeira fue reelegido presidente del Santos.",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Santa Fe y Bucaramanga, finalistas de la Liga BetPlay, están en la parte baja del top 10 de clubes más valiosos.",
+          "url": "https://www.larepublica.co/ocio/santa-fe-y-bucaramanga-en-la-parte-baja-del-top-10-de-los-clubes-mas-valiosos-4545776",
+          "medios": 1
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
