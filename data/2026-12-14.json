@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-14",
+  "title": "Terremoto en China deja al menos 61 muertos",
+  "rates": {
+    "dolar": "$3.507,07",
+    "libra": "$4.574,16",
+    "real": "R$ 7,43"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Drones del ELN matan a seis militares en Ábrego"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula llega al G20 con críticas a Trump"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Irán ataca base de EE.UU. en Kuwait"
+    },
+    {
+      "emoji": "💻",
+      "text": "Exempleados de OpenAI y Anthropic piden ley de IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "GTA 6 ya está entre los 10 más vendidos"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Burnham descarta impuesto a Netflix para la BBC"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Bucaramanga gana 2-0 a Santa Fe en la final"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Un terremoto en la provincia de Gansu, en el noroeste de China, deja al menos 61 muertos y 88 heridos según la prensa estatal. Siguen los rescates entre viviendas derrumbadas.",
+          "url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
+          "verified": true,
+          "medios": 13,
+          "seccion": "politica"
+        },
+        {
+          "text": "Caída de WhatsApp, Instagram y Facebook: miles de usuarios en Europa, América y Australia reportaron fallas en los servicios de Meta.",
+          "url": "https://www.eltiempo.com/tecnosfera/apps/usuarios-reportan-fallas-en-whatsapp-instagram-y-facebook-servicios-de-meta-presentarian-problemas-en-sus-plataformas-3609113",
+          "verified": true,
+          "medios": 12,
+          "seccion": "tec"
+        },
+        {
+          "text": "Arranca en Miami la cumbre del G20 presidida por Trump: Putin participa por video, habrá cena con Xi Jinping y Zelenski no fue invitado.",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261213-el-g20-de-trump-putin-participa-por-zoom-habr%C3%A1-cena-con-xi-y-zelenski-no-est%C3%A1-invitado",
+          "verified": true,
+          "medios": 11,
+          "seccion": "politica"
+        },
+        {
+          "text": "Muere a los 87 años Lee Majors, protagonista de la serie \"El hombre de los seis millones de dólares\".",
+          "url": "https://elpais.com/television/2026-12-13/muere-lee-majors-estrella-de-el-hombre-de-los-seis-millones-de-dolares-a-los-87-anos.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "cine"
+        },
+        {
+          "text": "Muere Deen Castronovo, baterista de Journey, a los 62 años tras desplomarse en pleno concierto.",
+          "url": "https://www.elcolombiano.com/inicio/deen-castronovo-baterista-de-journey-NA44770872",
+          "verified": true,
+          "medios": 8,
+          "seccion": "cine"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Un ataque con drones explosivos atribuido al ELN en Ábrego, Norte de Santander, deja seis militares muertos y cuatro heridos.",
+          "url": "https://www.elcolombiano.com/colombia/ataque-drones-eln-abrego-norte-de-santander-militares-muertos-heridos-HB44762261",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Un camión cargado con explosivos detonó en la vía Panamericana, en El Patía (Cauca), hirió a cinco militares y obligó a cerrar la carretera.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-atentado-con-explosivos-en-la-via-panamericana-entre-narino-y-cauca-vehiculo-de-carga-detono-artefactos-y-dejo-cinco-militares-heridos-3609086",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La ministra de Minas, María Nohemí Arboleda, calificó de \"política y desproporcionada\" la orden de arresto que le impuso la JEP.",
+          "url": "https://www.semana.com/politica/articulo/ministra-de-minas-le-responde-a-la-jep-por-orden-de-arresto-en-su-contra-decision-politica-y-desproporcionada/202635/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Colombia recibió de Estados Unidos cinco helicópteros Black Hawk UH-60 para reforzar la lucha de la Policía contra el narcotráfico.",
+          "url": "https://www.elcolombiano.com/colombia/colombia-recibe-cinco-helicopteros-black-hawk-uh-60-estados-unidos-GA44770644",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Nuevo ataque contra funcionarios del Inpec en Barranquilla: sicarios que buscaban a un dragoneante asesinaron a su hermana.",
+          "url": "https://www.semana.com/nacion/barranquilla/articulo/nuevo-ataque-contra-funcionarios-del-inpec-en-barranquilla-sicarios-buscaban-a-un-dragoneante-y-asesinaron-a-su-hermana/202650/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El gobernador de Antioquia anunció que la tasa de seguridad no se cobrará en 2027.",
+          "url": "https://www.semana.com/politica/articulo/gobernador-de-antioquia-andres-julian-rendon-anuncio-que-tasa-de-seguridad-para-el-departamento-no-se-cobraria-en-el-2027/202653/",
+          "medios": 6
+        },
+        {
+          "text": "El alcalde de Florencia fue hospitalizado tras un fuerte accidente en una carrera de carritos de balineras.",
+          "url": "https://www.elcolombiano.com/colombia/alcalde-florencia-accidente-carrito-balineras-MB44769948",
+          "medios": 5
+        },
+        {
+          "text": "Los tributaristas del Icdt proponen ajustes a la Ley de Rescate económico.",
+          "url": "https://www.larepublica.co/economia/las-propuestas-de-los-tributaristas-del-icdt-para-ajustar-la-ley-de-rescate-economico-4545872",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula llegó a Miami para la cumbre del G20 con un discurso crítico hacia Trump.",
+          "url": "https://www.dw.com/es/lula-llega-a-miami-para-cumbre-g20-con-un-discurso-crítico-hacia-trump/a-80214431?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Brasil: el juez Flávio Dino, del Supremo, votó por mantener este miércoles 16 el inicio de la jornada 5x2 (fin de la escala 6x1), con un periodo de transición.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "En Haití, miles de personas huyen de la capital por la ofensiva de las fuerzas de seguridad contra las bandas armadas.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-en-hait%C3%AD-miles-de-personas-huyen-de-la-capital-ante-la-ofensiva-contra-las-bandas-armadas",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Díaz-Canel alertó de una amenaza militar \"real y creciente\" de EE.UU. y pidió preparar la defensa de Cuba.",
+          "url": "https://www.semana.com/mundo/articulo/miguel-diaz-canel-alerta-sobre-una-amenaza-militar-real-y-creciente-de-ee-uu-y-llama-a-preparar-la-defensa-en-cuba/202622/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Magé confirma una muerte por mpox y ya son tres los fallecidos en el estado de Río de Janeiro.",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/morte-por-mpox-no-rj.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El Inmet emite tres alertas de tormenta para el sur de Brasil, con riesgo máximo en Rio Grande do Sul.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/inmet-emite-tres-alertas-de-tempestade-para-o-sul-rs-tem-risco-maximo/",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "La Guardia Revolucionaria de Irán dice haber destruido un centro de control de drones de EE.UU. en la base Ali Al Salem de Kuwait. Kuwait condenó el ataque y advirtió de una respuesta.",
+          "url": "https://www.infobae.com/america/agencias/2026/12/14/iran-dice-haber-destruido-un-centro-de-mando-de-estados-unidos-en-un-ataque-contra-kuwait/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Muere a los 88 años Paul Martin, ex primer ministro de Canadá e impulsor del G20.",
+          "url": "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Reino Unido acusa a Rusia de lanzar un gran ciberataque contra su sector energético.",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Eisenkot anunció que su gabinete aprobará una comisión estatal de investigación sobre el ataque de Hamás del 7 de octubre.",
+          "url": "https://es.euronews.com/2026/12/13/el-primer-ministro-israeli-eisenkot-impulsa-una-comision-estatal-sobre-los-ataques-del-7-d",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El primer ministro británico, Andy Burnham, anticipó que confrontará a Putin por la invasión de Ucrania durante el G20.",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "China y EE.UU. llegan al G20 con una negociación comercial pendiente.",
+          "url": "https://www.elespectador.com/economia/china-y-ee-uu-llegan-al-g20-con-una-negociacion-comercial-pendiente-que-se-espera/",
+          "medios": 3
+        },
+        {
+          "text": "La Cancillería colombiana felicita a Gadi Eisenkot como nuevo primer ministro de Israel.",
+          "url": "https://www.semana.com/mundo/articulo/cancilleria-rompe-el-silencio-y-felicita-a-gadi-eisenkot-como-nuevo-primer-ministro-de-israel-hermandad-inquebrantable/202626/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Exempleados de OpenAI y Anthropic piden a California una ley para frenar el avance de la inteligencia artificial.",
+          "url": "https://www.infobae.com/estados-unidos/2026/12/13/exempleados-de-openai-y-anthropic-piden-a-california-una-ley-para-frenar-el-avance-de-la-ia/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "OpenAI aplaza a 2027 la presentación de su primer dispositivo, diseñado con Jony Ive.",
+          "url": "https://neoteo.com/es/openai-ya-no-planea-presentar-su-dispositivo-en-2026",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Expertos advierten de los riesgos de descargar stickers con sonido en WhatsApp.",
+          "url": "https://www.semana.com/tecnologia/articulo/advierten-sobre-los-riesgos-de-descargar-stickers-con-sonido-en-whatsapp-este-es-el-llamado-que-hacen-los-expertos/202648/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Microsoft prepara mejoras de Windows 11 pensadas para los PC gaming en 2027.",
+          "url": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "JPMorgan deja a Bitcoin fuera de sus perspectivas para 2027, semanas después de pronosticar que superaría al oro.",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-leaves-bitcoin-2027-outlook-200000176.html",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "GTA 6 entra en el top 10 de los videojuegos más vendidos de la historia en menos de un mes desde su lanzamiento.",
+          "url": "https://www.levelup.com/en/news/grand-theft-auto-6-breaks-into-top-10-best-selling-video-games-of-all-time-less-than-a-month-after-launch/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "El nuevo Batman Arkham de Rocksteady apunta al regreso de Bruce Wayne, con Unreal Engine 5.",
+          "url": "https://generacionxbox.com/el-nuevo-batman-arkham-apunta-al-regreso-de-bruce-wayne-con-unreal-engine-5/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El remake de BioShock será más que un lavado de cara: añadirá mejoras y cosas que fueron imposibles en el original.",
+          "url": "https://www.levelup.com/noticias/remake-de-bioshock-sera-mas-que-un-lavado-de-cara-pues-anadira-estas-mejoras-y-hara-realidad-algo-que-fue-imposible-en-el-juego-original/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Lords of the Fallen II costará 10 euros menos que el primer juego.",
+          "url": "https://generacionxbox.com/lords-of-the-fallen-ii-va-a-contracorriente-costara-10-euros-menos-que-el-anterior/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Halo: Campaign Evolved, el remake de Halo, recibirá una gran actualización con un modo muy querido por los fans.",
+          "url": "https://www.3djuegos.com/juegos/halo-campaign-evolved/noticias/hay-nuevo-motivo-para-volver-a-jugar-al-remake-halo-shooter-xbox-recibira-gran-actualizacion-modo-muy-querido-fans",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "GTA 5, Red Dead Redemption 2 y otros juegos de Rockstar ya se pueden jugar en la nube sin consola.",
+          "url": "https://www.levelup.com/en/news/play-gta-5-red-dead-redemption-2-and-more-rockstar-games-titles-in-the-cloud-no-console-required/",
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "PlayStation hace gratis un juego para un jugador sin necesidad de PS Plus.",
+          "url": "https://screenrant.com/playstation-free-single-player-game-no-ps-plus/",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Andy Burnham descarta un impuesto a Netflix para financiar la BBC.",
+          "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Muere Al Leong, el actor que hacía de villano en las grandes películas de acción de los 80 y 90.",
+          "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "A cuatro días del estreno de Avengers: Doomsday (18 de diciembre), lo que hay que saber del Doctor Doom y de Marvel antes de verla.",
+          "url": "https://hipertextual.com/cine-television/lo-que-debes-saber-para-ver-avengers-doomsday-si-no-te-da-tiempo-para-ver-todo-marvel/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Una miniserie de Netflix lidera el ranking mundial de la plataforma con más de 3,9 millones de vistas.",
+          "url": "https://www.semana.com/cultura/television/articulo/la-miniserie-de-netflix-que-lidera-el-ranking-mundial-y-supera-los-39-millones-de-vistas-arrasa-con-particular-historia/202642/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El colombiano Felipe Saruma reveló su entrevista con los actores de Jumanji, con un detalle colombiano que llamó la atención.",
+          "url": "https://www.semana.com/gente/articulo/felipe-saruma-sorprende-al-revelar-entrevista-con-los-actores-de-jumanji-el-inesperado-detalle-colombiano-que-llamo-la-atencion/202608/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lindsay Wagner, de La mujer biónica, despide a Lee Majors y recuerda su amistad.",
+          "url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Breaking Bad lidera un ranking de las mejores series de televisión de todos los tiempos.",
+          "url": "https://www.larepublica.co/ocio/breaking-bad-lidera-el-ranking-de-las-mejores-series-de-television-de-todos-los-tiempos-4545769",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Bucaramanga venció 2-0 a Santa Fe en El Campín en la ida de la final de la Liga BetPlay y queda a 90 minutos del título.",
+          "url": "https://www.semana.com/deportes/articulo/bucaramanga-domo-al-leon-en-el-campin-le-gano-a-santa-fe-2-a-0-en-el-partido-de-ida-por-el-titulo/202651/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Luis Díaz cometió un penalti en la derrota del Bayern Múnich ante el Hoffenheim, que complica a los bávaros en la Bundesliga.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/a-luis-diaz-no-le-sale-una-en-alemania-video-del-increible-penalti-que-cometio-en-el-juego-entre-bayern-munich-y-hoffenheim-3609043",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Harry Kane gana el premio BBC Sports Personality of the Year 2026.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "El Manchester United de Pochettino cae ante el colista Crystal Palace y se hunde en la crisis.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/crisis-sin-freno-en-old-trafford-el-manchester-united-de-pochettino-cae-ante-el-colero-crystal-palace-y-queda-al-borde-del-abismo-3609065",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Real Madrid goleó 5-0 al Osasuna en LaLiga.",
+          "url": "https://www.marca.com/futbol/2026/12/13/real-madrid-5-0-osasuna-resumen-video.html",
+          "verified": true,
+          "medios": 10
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Italia ganó el Mundial Sub-17 al vencer a España en una final con cuatro goles.",
+          "url": "https://www.semana.com/deportes/articulo/italia-campeona-del-mundial-sub-17-freno-a-espana-en-una-final-con-cuatro-goles/202659/",
+          "medios": 8
+        },
+        {
+          "text": "El fichaje del colombiano Kevin Viveros por el CSKA de Moscú queda en suspenso a la espera de más exámenes médicos.",
+          "url": "https://www.marca.com/co/2026/12/13/fichaje-kevin-viveros-cska-moscu-suspenso-perdirle-pruebas-medicas.html",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
