@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-15",
+  "title": "Colombia rompe relaciones con Cuba y Nicaragua",
+  "rates": {
+    "dolar": "$3.502,50",
+    "libra": "$4.489,34",
+    "real": "R$ 7,40"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Nuevo recorte de $3,2 billones al gasto público"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Ecuador declara emergencia nacional por El Niño"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "EE.UU. e India firman acuerdo comercial"
+    },
+    {
+      "emoji": "💻",
+      "text": "Google lanza Gemini Agent, su asistente autónomo"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Xbox sancionó por error a jugadores de GTA 6"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Doomsday divide en sus primeras reacciones"
+    },
+    {
+      "emoji": "⚽",
+      "text": "El Manchester City inicia su apelación en Londres"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "El presidente Abelardo de la Espriella rompió formalmente las relaciones de Colombia con Cuba y Nicaragua. El personal diplomático de ambos países tiene 24 horas para salir.",
+          "url": "https://www.dw.com/es/colombia-rompe-formalmente-relaciones-con-cuba-y-nicaragua/a-80225545",
+          "verified": true,
+          "medios": 14,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Hombres armados mataron a 14 personas en Padilla, Cauca. Según el Ministerio de Defensa, fue un ajuste de cuentas de las disidencias de las Farc.",
+          "url": "https://www.semana.com/nacion/cali/articulo/confirman-que-masacre-de-padilla-deja-14-personas-muertas-estas-son-las-identidades/202636/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Choque en el G20 de Miami: Putin negó por video que lo de Ucrania sea una invasión, el británico Burnham le exigió parar la guerra y Xi criticó el proteccionismo.",
+          "url": "https://www.elespanol.com/mundo/america/eeuu/20261215/shenzhen-chocan-g20-xi-afea-aranceles-trump-putin-ignora-intento-distension-ucrania/1003744494399_0.html",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "Delcy Rodríguez anunció en Venezuela un indulto para más de 1.000 personas vinculadas al conflicto político. Las primeras liberaciones empezaron el mismo lunes.",
+          "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "latam"
+        },
+        {
+          "text": "Murió a los 94 años el cacique Raoni Metuktire, voz mundial de la Amazonía. Lula decretó tres días de luto en Brasil.",
+          "url": "https://elpais.com/america/2026-12-14/muere-el-cacique-raoni-metuktire-voz-de-la-amazonia-y-lider-historico-de-la-causa-indigena.html",
+          "verified": true,
+          "medios": 6,
+          "seccion": "latam"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El presidente anunció otro recorte de $3,2 billones al gasto público y pidió facultades al Congreso para reducir el tamaño del Estado.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-anuncia-nuevo-recorte-de-3-2-billones-al-gasto-publico-pide-facultades-al-congreso-para-reducir-tamano-del-estado-en-3609371",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Se acercan las posturas sobre el salario mínimo de 2027: los empresarios subieron su oferta a 8,86 % y los sindicatos bajaron a 14,4 %. Hoy vence el primer plazo para acordar.",
+          "url": "https://www.portafolio.co/economia/ni-6-77-ni-16-estas-son-las-nuevas-propuestas-de-salario-minimo-2027-empresarios-se-sube-y-sindicatos-se-bajan-508290",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El Gobierno inició los trámites para extraditar a EE.UU. a los cuatro capturados por el atentado con dron contra el presidente en Pasto.",
+          "url": "https://www.elcolombiano.com/colombia/reaccion-capturados-atentado-contra-de-la-espriella-extradicion-IP44781485",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "LATAM advirtió que puede negar o cancelar tiquetes a personas en listas restrictivas como la Clinton, tras la polémica por un pasaje vendido a Gustavo Petro.",
+          "url": "https://www.elcolombiano.com/colombia/latam-bloquea-venta-de-tiquetes-lista-clinton-petro-alcocer-PK44824803",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Un incendio forestal en Cerro Gordo, en Mosquera, consumió unas 40 hectáreas y avanza hacia Soacha. Se pidió apoyo aéreo para hoy.",
+          "url": "https://www.semana.com/nacion/articulo/bomberos-de-tres-municipios-enfrentan-incendio-forestal-en-el-cerro-gordo-en-mosquera-pidieron-apoyo-a-la-fuerza-aerea/202656/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El exministro Antonio Sanguino y otros 31 militantes renuncian a la Alianza Verde",
+          "url": "https://www.elcolombiano.com/colombia/politica-antonio-sanguino-renuncia-alianza-verde-gustavo-petro-AI44800321",
+          "medios": 7
+        },
+        {
+          "text": "Colombia envió una nota de protesta a China por regalos entregados a través de Petro",
+          "url": "https://www.elcolombiano.com/colombia/cancilleria-china-petro-regalos-ninos-pereira-JO44799536",
+          "medios": 5
+        },
+        {
+          "text": "La Procuraduría apeló el permiso de salida sin vigilancia para Jaime Saade, condenado por el asesinato de Nancy Mestre",
+          "url": "https://www.infobae.com/colombia/2026/12/14/procuraduria-apelo-el-permiso-sin-vigilancia-para-jaime-saade-condenado-por-el-asesinato-de-nancy-mestre/",
+          "medios": 5
+        },
+        {
+          "text": "De la Espriella alista una medida para reincorporar a militares y policías retirados",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-alista-medida-especial-para-reincorporar-a-militares-y-policias-necesitamos-100-mil-personas/202603/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Ecuador declaró una emergencia nacional de 90 días por las lluvias asociadas a El Niño, que ya dejan más de 234.000 afectados.",
+          "url": "https://es.euronews.com/2026/12/14/ecuador-declara-una-emergencia-nacional-de-90-dias",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Brasil: el Supremo va 4 a 0 a favor de que la jornada 5x2 empiece este miércoles 16. La votación cierra esta noche.",
+          "url": "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: un gran incendio en la zona comercial de la Rua 25 de Março, en São Paulo, seguía activo tras 24 horas y un edificio podría desplomarse.",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/o-que-se-sabe-e-o-que-falta-saber-sobre-o-incendio-na-regiao-da-25-de-marco-centro-de-sp.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: Lula ofreció el Ministerio de Puertos y Aeropuertos a Marcos Pereira, presidente del partido del gobernador Tarcísio de Freitas. Aún no hay respuesta.",
+          "url": "https://www.em.com.br/politica/2026/12/7554381-lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.html",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "São Paulo confirma su primera muerte por mpox de 2026",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sao-paulo-confirma-primeira-morte-por-mpox-em-2026-estado-tem-897-casos.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El Gobierno de Brasil y el Banco Central buscan una solución a la crisis del banco BRB",
+          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Río de Janeiro llega al nivel 3 de alerta por calor extremo, cerca de los 40 grados",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "EE.UU. e India firmaron un acuerdo para bajar aranceles que Trump valora en 500.000 millones de dólares e incluye compras de aviones Boeing.",
+          "url": "https://gestion.pe/mundo/eeuu/eeuu-e-india-firman-acuerdo-comercial-al-margen-del-g20-noticia/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El nuevo Gobierno de Israel aprobó la comisión que investigará los fallos de seguridad del ataque de Hamás del 7 de octubre de 2023, a la que se oponía Netanyahu.",
+          "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Irán asegura que otros seis buques se incendiaron al chocar con minas en el estrecho de Ormuz. EE.UU. había desmentido un reporte similar sobre cinco barcos.",
+          "url": "https://www.infobae.com/america/agencias/2026/12/14/iran-informa-de-incendios-en-seis-buques-tras-chocar-con-minas-en-el-estrecho-de-ormuz/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El primer ministro chino, Li Qiang, visitará el Reino Unido en enero, según anunció Londres tras la reunión de Burnham con Xi Jinping.",
+          "url": "https://uk.news.yahoo.com/chinas-premier-visit-uk-highest-033203491.html",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Se conoció el testamento de Warren Buffett: 100 millones de dólares para su esposa, 20 millones para cada hijo y casi toda su fortuna para la fundación familiar.",
+          "url": "https://www.portafolio.co/economia/se-conoce-el-testamento-de-warren-buffett-cuanto-recibieron-su-esposa-sus-hijos-y-sus-empleados-508309",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Una revisión oficial denuncia graves fallas en el cuidado social en Inglaterra",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Australia recuerda a las víctimas del ataque antisemita de Bondi Beach un año después",
+          "url": "https://www.france24.com/es/video/20261214-australia-recuerda-a-las-16-v%C3%ADctimas-del-ataque-antisemita-en-bondi-beach-un-a%C3%B1o-despu%C3%A9s",
+          "medios": 5
+        },
+        {
+          "text": "David Lisnard llena Lyon y aspira a romper el duelo entre Le Pen y Mélenchon en Francia",
+          "url": "https://es.euronews.com/2026/12/14/david-lisnard-llena-lyon-y-aspira-a-romper-el-duelo-le-pen-melenchon",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Google lanzó Gemini Agent, un asistente que hace tareas por su cuenta usando Gmail, Calendar o Drive. Por ahora llega a EE.UU., Canadá, Australia y Corea del Sur.",
+          "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "OpenAI presentó Skydive, con el que ChatGPT maneja las aplicaciones del Mac mientras hablas con él. Los usuarios Pro del Reino Unido y Europa deberán esperar.",
+          "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Una falla de unas 11 horas en la nube Microsoft Azure afectó servicios en varios países, y la aerolínea IndiGo canceló unos 260 vuelos. Microsoft no ve indicios de ciberataque.",
+          "url": "https://www.eltiempo.com/tecnosfera/apps/falla-mundial-de-microsoft-azure-desata-caos-tecnologico-reportan-260-vuelos-cancelados-y-servicios-afectados-durante-11-horas-3609133",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Dario Amodei, jefe de Anthropic, reconoció que nadie en la industria entiende del todo qué pasa dentro de los modelos avanzados de IA.",
+          "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Apple lanzó iOS 27.3, con correcciones de seguridad y una app Salud rediseñada. Funciona desde el iPhone 11.",
+          "url": "https://www.semana.com/tecnologia/articulo/ya-es-oficial-ios-273-apple-confirmo-todos-los-detalles-de-la-mas-reciente-actualizacion-de-su-sistema-operativo/202627/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El jefe de Apple defiende su apuesta por Siri con inteligencia artificial",
+          "url": "https://www.infobae.com/tecno/2026/12/14/el-ceo-de-apple-defiende-su-apuesta-por-siri-con-ia-queremos-crear-funciones-que-a-la-gente-le-encanten/",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Xbox admitió que suspendió por error a jugadores que desbloquearon un logro de GTA 6 con lenguaje vulgar, y ya empezó a retirar las sanciones.",
+          "url": "https://generacionxbox.com/xbox-reconoce-su-error-con-gta-6-y-comienza-a-retirar-los-baneos/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Larian mostrará el primer gameplay de Divinity, su RPG tras Baldur's Gate 3, el 22 de abril de 2027 en la feria PAX East.",
+          "url": "https://www.3djuegos.com/juegos/divinity-larian-studios/noticias/baldur-s-gate-3-sabemos-cuando-veremos-primer-gameplay-divinity-nuevo-rpg-fantasia-larian-studios",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Rumor: según un filtrador, Capcom trabaja en un nuevo Devil May Cry. La compañía no lo ha confirmado.",
+          "url": "https://www.levelup.com/noticias/devil-may-cry-tendria-un-nuevo-juego-en-desarrollo-segun-un-insider-que-anticipo-otros-anuncios-de-capcom/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Ciara Berkeley, la nueva Ciri de The Witcher 4, contó que sufre el síndrome del impostor y que lo aprovecha para interpretar al personaje.",
+          "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/ciara-berkeley-presion-interpretar-a-ciri-the-witcher-4-puedo-usar-ansiedad-forma-creativa",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "El pequeño estudio Soli Games cierra y retirará de Steam su juego Cave of Treats. Se puede conseguir gratis hasta el 15 de febrero.",
+          "url": "https://www.levelup.com/noticias/estudio-cerrara-y-eliminara-para-siempre-su-juego-mas-reciente-de-steam-pero-puedes-conseguirlo-gratis-por-tiempo-limitado/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La supuesta filtración de los juegos gratis de Navidad de Epic Games Store tiene truco",
+          "url": "https://generacionxbox.com/la-supuesta-filtracion-de-los-juegos-gratis-de-navidad-de-la-epic-games-store-tiene-truco/",
+          "medios": 2
+        },
+        {
+          "text": "Los fans de Capcom protestan porque sus juegos no ganaron ningún premio en The Game Awards",
+          "url": "https://generacionxbox.com/los-fans-de-capcom-estallan-tras-the-game-awards-2026-cero-premios-para-sus-juegos/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday tuvo su estreno mundial en Los Ángeles con reacciones divididas: elogios para el Doctor Doom de Robert Downey Jr. y críticas a una trama enredada.",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Salió el primer tráiler de El Señor de los Anillos: La caza de Gollum, con Jamie Dornan como nuevo Aragorn. Se estrena el 17 de diciembre de 2027.",
+          "url": "https://www.espinof.com/trailers/senor-anillos-caza-gollum-presenta-su-espectacular-trailer-tierra-media-tolkien-peter-jackson-regresa-todo-alto",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Universal superó los 2.000 millones de dólares en la taquilla de EE.UU. en 2026, impulsada por Super Mario Galaxy: La Película.",
+          "url": "https://www.levelup.com/noticias/super-mario-galaxy-la-pelicula-recibio-calificaciones-pesimas-pero-su-exito-multimillonario-ayudo-a-universal-a-superar-un-record-de-taquilla/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un tribunal de París multó con 1.000 euros a Omar Sy, protagonista de Lupin, por insultar a un revisor de tren. Fue absuelto de amenazas y violencia.",
+          "url": "https://es.euronews.com/2026/12/14/condenan-a-omar-sy-a-1000-por-injuriar-a-un-revisor-de-la-sncf-en-paris",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Marvel rodará parte de Avengers: Secret Wars en Almería, España, según el diario Ideal.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/marvel-imita-al-hollywood-clasico-se-ha-fijado-almeria-para-cierre-su-nuevo-gran-evento-vengadores-secret-wars",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los críticos de la BBC eligen las 26 mejores películas de 2026",
+          "url": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
+          "medios": 5
+        },
+        {
+          "text": "Murió a los 30 años el cineasta brasileño Caio Vieira, que trabajó con Marina Sena",
+          "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/quem-era-caio-vieira-cineasta-mineiro-que-trabalhou-com-marina-sena-e-morreu-aos-30-anos.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Christopher Nolan rinde homenaje a un clásico de la ciencia ficción que marcó su infancia",
+          "url": "https://www.3djuegos.com/tv-series/noticias/christopher-nolan-rinde-homenaje-a-mayores-obras-maestras-historia-ciencia-ficcion-mis-primeras-experiencias-cinematograficas",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Empezó en Londres la apelación del Manchester City contra el fallo que lo declaró culpable de más de 100 cargos financieros. La decisión se espera a inicios de 2027.",
+          "url": "https://elcomercio.pe/deporte-total/futbol-mundial/manchester-city-expresa-su-confianza-en-el-inicio-de-su-audiencia-de-apelacion-ante-la-premier-league-noticia/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Jonathan Tah defendió a Luis Díaz tras el penalti que cometió en la derrota 3-1 del Bayern ante Hoffenheim y elogió su trabajo defensivo.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/luis-diaz-recibio-respaldo-de-companero-en-bayern-munich-485834",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Atlético Nacional, en el puesto 30, es el único club colombiano entre los 30 mejores del ranking Conmebol para 2027. Lidera Palmeiras.",
+          "url": "https://www.elcolombiano.com/deportes/futbol/atletico-nacional-ranking-conmebol-2027-palmeiras-flamengo-fluminense-boca-juniors-CK44828903",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "Se cayó el fichaje del colombiano Kevin Viveros por el CSKA de Moscú, que iba a pagar unos 27 millones de dólares al Athletico Paranaense.",
+          "url": "https://www.elcolombiano.com/inicio/por-que-se-cayo-fichaje-kevin-viveros-cska-moscu-rusia-PJ44813729",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Palmeiras prepara una oferta de 15 millones de euros por Danilo, del descendido Botafogo, pedido especial de Abel Ferreira para 2027.",
+          "url": "https://www.lance.com.br/palmeiras/palmeiras-prepara-oferta-por-danilo-e-tem-meia-do-botafogo-como-plano-a.html",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Francisco Calvo llegó a Barranquilla para firmar con Junior",
+          "url": "https://colombia.as.com/futbol/francisco-calvo-llega-a-barranquilla-para-firmar-con-junior-vengo-a-ser-campeon-f202612-n/",
+          "medios": 4
+        },
+        {
+          "text": "Luis Manuel Seijas criticó con dureza a Santa Fe tras perder con Bucaramanga y Franco Fagúndez le respondió",
+          "url": "https://www.marca.com/co/2026/12/14/pecho-frio-dura-critica-luis-manuel-seijas-santa-fe-respuesta-franco-fagundez.html",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
