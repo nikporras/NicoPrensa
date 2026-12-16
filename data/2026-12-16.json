@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-16",
+  "title": "Salario mínimo en Colombia subirá 10,1 % en 2027",
+  "rates": {
+    "dolar": "$3.505,18",
+    "libra": "$4.494,90",
+    "real": "R$ 7,40"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Congreso irá a extras por la Ley de Rescate"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Supremo de Brasil abre puerta a rebajar pena de Bolsonaro"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Zelenski ofrece renunciar si Rusia termina la guerra"
+    },
+    {
+      "emoji": "💻",
+      "text": "EE.UU. aprueba análisis de sangre que detecta varios cánceres"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Directivo de Epic: la IA haría un GTA 6"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Avengers: Doomsday llega al cine y divide a la crítica"
+    },
+    {
+      "emoji": "⚽",
+      "text": "América gana la ida de la Copa BetPlay"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Colombia ya tiene salario mínimo para 2027: sube 10,1 % y queda en $1.927.746, más $294.254 de auxilio de transporte. Es el primer acuerdo en tres años, aunque la CUT no lo respaldó.",
+          "url": "https://www.elespectador.com/politica/de-la-espriella-y-congresistas-reaccionan-al-aumento-de-101-del-salario-minimo-para-2027/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Un ataque con drones explosivos atribuido a disidencias de las Farc dejó 63 heridos en Inzá, Cauca. Diez de ellos están en cuidados intensivos.",
+          "url": "https://www.semana.com/nacion/articulo/a-63-se-elevo-cifra-de-heridos-tras-ataque-terrorista-de-disidencias-en-inza-cauca/202654/",
+          "verified": true,
+          "medios": 7,
+          "seccion": "colombia"
+        },
+        {
+          "text": "El G20 cerró en Miami con una declaración que Brasil se negó a respaldar. El texto no menciona el cambio climático ni las guerras de Ucrania e Irán, y Trump rechazó una regulación mundial de la IA.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/15/el-g20-cerro-su-cumbre-con-una-declaracion-sin-el-respaldo-de-brasil-y-sin-referencias-a-las-guerras-de-ucrania-e-iran/",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Rusia y Ucrania intercambiaron 500 prisioneros de guerra cada una, primera fase del que sería el mayor canje del conflicto. Los bombardeos rusos sobre Kiev y Dnipró continuaron.",
+          "url": "https://www.swissinfo.ch/spa/rusia-y-ucrania-intercambian-500-prisioneros-de-guerra-en-un-importante-canje/92547142",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "Brasil estrena hoy la jornada 5x2, con dos días de descanso por semana. El Supremo rechazó aplazarla y la semana laboral baja de 44 a 42 horas.",
+          "url": "https://www.gazetaweb.com/noticias/politica/stf-conclui-julgamento-e-por-maioria-mantem-inicio-da-5x2-nesta-quarta-feira-965552",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt",
+          "seccion": "latam"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Gobierno citó al Congreso a sesiones extraordinarias del 17 al 21 de diciembre para terminar de debatir la Ley de Rescate Económico, que busca reducir el déficit fiscal.",
+          "url": "https://www.eltiempo.com/politica/congreso/gobierno-expide-decreto-para-que-congreso-se-vaya-a-sesiones-extraordinarias-hasta-el-21-de-diciembre-para-debatir-ley-de-rescate-y-proyecto-del-cne-3609686",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El embajador de Cuba salió de Colombia rumbo a Caracas tras la ruptura de relaciones. La Habana calificó la decisión de injustificada y Nicaragua también respondió a la medida.",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-confirmo-que-el-embajador-de-cuba-salio-de-colombia-y-revelo-su-destino/202616/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Fiscalía confirmó que investiga a la ex primera dama Verónica Alcocer por denuncias de Eva Ferrer relacionadas con narcotráfico. Alcocer niega las acusaciones.",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-investigacion-veronica-alcocer-denuncias-eva-ferrer-JP44873291",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Dos policías resultaron heridos por un dron con explosivos lanzado contra la estación de Potrerito, en Jamundí, Valle del Cauca.",
+          "url": "https://www.semana.com/nacion/cali/articulo/dos-policias-heridos-tras-ataque-con-dron-cargado-de-explosivos-a-estacion-en-potreritos-valle-del-cauca/202619/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Sube la tensión con China: la Cancillería acusó al embajador Zhu Jingyang de interferir en asuntos internos por sus declaraciones. La embajada asegura que sus regalos navideños no tienen color político.",
+          "url": "https://www.portafolio.co/economia/gobierno/continua-la-tension-entre-colombia-y-china-cancilleria-lanza-fuerte-advertencia-al-embajador-y-cuestiona-su-papel-508399",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Dos niños murieron en Colombia tras ingerir pólvora en diciembre",
+          "url": "https://www.elcolombiano.com/colombia/ninos-muerte-polvora-diciembre-alertas-KB44897508",
+          "medios": 2
+        },
+        {
+          "text": "El alcalde Galán presentó al Congreso una reforma penal contra la inseguridad",
+          "url": "https://www.eltiempo.com/bogota/alcalde-galan-propone-reforma-penal-para-combatir-la-inseguridad-en-bogota-acelerar-juicios-castigar-la-reincidencia-y-herramientas-a-la-policia-3609470",
+          "medios": 2
+        },
+        {
+          "text": "Medellín expulsó a 89 venezolanos señalados de cometer delitos",
+          "url": "https://www.eltiempo.com/colombia/medellin/alcalde-fico-gutierrez-muestra-el-video-de-la-expulsion-de-89-venezolanos-de-medellin-el-que-venga-a-delinquir-no-tiene-espacio-3609399",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "El Supremo de Brasil validó la ley que puede reducir las penas de Jair Bolsonaro y de cientos de condenados por el intento de golpe. La rebaja no es automática: se revisará caso por caso.",
+          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Cuba indultará a 709 presos por Navidad, decisión que comunicó al Vaticano. Es la tercera excarcelación masiva del año en la isla.",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Venezuela empezó a liberar presos políticos tras el indulto masivo. La ONG Foro Penal confirmó 103 excarcelaciones en su primer balance y varias organizaciones piden publicar la lista.",
+          "url": "https://www.elcolombiano.com/inicio/video-liberacion-de-presos-politicos-venezuela-LL44836085",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Senado de Brasil podría votar esta semana el fin de la reelección para presidente, gobernadores y alcaldes, con mandatos de cinco años.",
+          "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Unicef alerta sobre la violencia que sufren niños y adolescentes en América Latina",
+          "url": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
+          "medios": 6
+        },
+        {
+          "text": "La Cámara de Brasil aprobó el Desenrola 3.0 para renegociar deudas",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Trabajadores chinos volvieron a protestar por sus salarios en la planta de BYD en Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/chineses-protestam-novamente-por-salario-na-byd-que-rompe-com-terceirizada/",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Zelenski dijo que está dispuesto a renunciar y a no volver a ser candidato si Rusia pone fin a la guerra. Trump afirmó que su instinto le dice que Putin quiere un acuerdo y Zelenski no.",
+          "url": "https://es-us.noticias.yahoo.com/zelenski-dispuesto-dejar-cargo-rusia-224744140.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Burnham confirmó que todos los hogares del Reino Unido pagarán por la BBC, vean o no televisión. Serían £150 al año desde 2028, en lugar de la licencia actual de £180.",
+          "url": "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "La inflación del Reino Unido se mantuvo en 3,6 % en noviembre, por debajo de lo previsto. El Banco de Inglaterra decide mañana si vuelve a subir los tipos de interés.",
+          "url": "https://www.fxstreet.es/news/el-euro-sube-ligeramente-frente-a-la-libra-esterlina-tras-unos-datos-de-inflacion-del-ipc-del-reino-unido-mas-bajos-202612160716",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un agente federal de EE.UU. fue acusado de asesinato en segundo grado por la muerte a tiros del enfermero Alex Pretti en Minneapolis, ocurrida en enero.",
+          "url": "https://www.semana.com/mundo/articulo/agente-de-ice-enfrenta-cargos-por-la-muerte-de-alex-pretti-en-mineapolis/202640/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Londres investiga la filtración de un informe de su embajador en Washington. En él advertía que la amistad de Trump con Putin frena la paz en Ucrania.",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Dos aviones chocaron en tierra en el aeropuerto JFK de Nueva York y dejaron tres heridos leves",
+          "url": "https://es.euronews.com/2026/12/15/tres-heridos-tras-el-choque-de-dos-aviones-en-el-aeropuerto-jfk-de-nueva-york",
+          "medios": 6
+        },
+        {
+          "text": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
+          "url": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
+          "medios": 6
+        },
+        {
+          "text": "Trump acepta responder preguntas bajo juramento en su demanda por difamación contra la BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "La muerte de una conductora a manos de un agente federal conmociona a San Francisco",
+          "url": "https://elcomercio.pe/mundo/eeuu/olivia-kim-quinn-la-muerte-de-una-conductora-a-manos-de-un-agente-federal-conmociona-a-california-san-francisco-cbp-estados-unidos-ultimas-noticia/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "EE.UU. aprobó Galleri, el primer análisis de sangre autorizado en ese país para buscar señales de muchos tipos de cáncer a la vez. Es para mayores de 50 años y con receta médica.",
+          "url": "https://www.eluniverso.com/internacional/estados-unidos/estados-unidos-aprueba-el-primer-analisis-de-sangre-para-detectar-varios-tipos-de-cancer-nota/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Nvidia dejará de enviar a China varios chips de IA, incluso modelos que las normas de EE.UU. todavía permiten vender. No explicó el motivo ni cuánto durará la pausa.",
+          "url": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Tesla logró luz verde para su conducción asistida en los 27 países de la Unión Europea. La autorización formal se espera en enero y el conductor deberá seguir siempre atento.",
+          "url": "https://es.euronews.com/2026/12/15/tesla-logra-luz-verde-para-su-conduccion-asistida-en-los-27-paises-de-la-ue",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "TSMC, el mayor fabricante de chips del mundo, construirá un complejo en Texas con una inversión de 22.600 millones de dólares y más de 2.000 empleos.",
+          "url": "https://es-us.noticias.yahoo.com/tsmc-construir%C3%A1-f%C3%A1bricas-semiconductores-texas-031741547.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "SpaceX planea el vuelo 16 de Starship para el 20 de diciembre, si recibe el permiso. Intentará atrapar con los brazos de la torre tanto el propulsor como la nave.",
+          "url": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un ciberataque a la empresa de pagos Redsys expuso unas 500.000 tarjetas en España",
+          "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
+          "medios": 3
+        },
+        {
+          "text": "Nvidia estaría preparando un nuevo Shield TV tras años de espera",
+          "url": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
+          "medios": 6
+        },
+        {
+          "text": "Australia pide salvaguardas internacionales para la IA por los ciberataques",
+          "url": "https://www.dw.com/es/australia-pide-salvaguardas-internacionales-para-ia-por-ciberataques/a-80235581?maca=spa-rss-sp-all-1122-rdf",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Un directivo de Epic Games afirmó que con IA se podría crear en pocos meses un juego comparable a GTA 6, que tardó años. Tim Sweeney, jefe de la empresa, lo respaldó.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-hizo-gta-6-8-anos-epic-games-dice-que-podria-hacer-ia-estrenarlo-como-fuera-call-of-duty",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Nintendo hará su primer Direct de 2027 el 7 de enero, dedicado solo a Metroid Ravenous. El juego sale el 28 de enero.",
+          "url": "https://www.3djuegos.com/juegos/metroid-ravenous/noticias/nintendo-confirma-fecha-primer-direct-2027-protagoniza-juego-san-sebastian-reyes-sera-segunda-semana-ano",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Halo: Campaign Evolved estrenó gratis el modo multijugador Tiroteo, con 10 mapas y 9 modos. Ojo: al instalarlo se reinicia el progreso de las misiones a medias.",
+          "url": "https://generacionxbox.com/halo-campaign-evolved-estrena-tiroteo-con-10-mapas-9-modos-y-armaduras-gratis/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Los suscriptores de Amazon Prime pueden jugar gratis en la nube a 007 First Light, nominado a juego del año, a través de Amazon Luna.",
+          "url": "https://www.3djuegos.com/juegos/007-first-light/noticias/estas-suscrito-a-amazon-prime-puedes-jugar-gratis-a-uno-nominados-a-goty-game-awards-2026",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El remake de Star Wars KOTOR aún no tiene acuerdo para llegar a Game Pass el día de su estreno. Sus creadores dicen que la confusión nació de un error en el tráiler, pero no lo descartan.",
+          "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/has-leido-que-star-wars-kotor-remake-llegara-a-game-pass-salida-error",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El remake de Resident Evil Zero apuntaría a 2028, según un filtrador",
+          "url": "https://generacionxbox.com/resident-evil-zero-remake-apunta-a-2028-capcom-habria-tenido-que-rehacer-buena-parte-del-juego/",
+          "medios": 2
+        },
+        {
+          "text": "Así mantuvo CD Projekt en secreto la aparición de Lady Gaga en The Witcher 4",
+          "url": "https://www.vidaextra.com/rpg/asi-mantuvo-cd-projekt-secreto-aparicion-lady-gaga-the-witcher-4",
+          "medios": 3
+        },
+        {
+          "text": "Un actor de Saros critica la toxicidad de los jugadores con mujeres y minorías",
+          "url": "https://www.3djuegos.com/juegos/saros/noticias/perteneces-a-minoria-eres-mujer-tienen-motosierras-preparadas-actor-exclusivo-ps5-saros-habla-toxicidad-jugadores",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday llega a los cines con críticas duras: 3DJuegos la ve confusa y con demasiados personajes, aunque elogia al Doctor Doom de Robert Downey Jr.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/7-anos-despues-endgame-marvel-se-estrella-villano-previsible-cine-critica-vengadores-doomsday",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La bola negra, de Los Javis, avanzó en cinco categorías de la preselección de los Óscar, incluida mejor película internacional. Las nominaciones se anuncian el 21 de enero.",
+          "url": "https://es.euronews.com/2026/12/15/la-bola-negra-de-los-javis-entra-en-la-carrera-por-los-oscar-en-cinco-categorias",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El nuevo tráiler de Narnia: El sobrino del mago muestra por fin a Aslan, con la voz de Meryl Streep. Llega al cine el 12 de febrero y a Netflix el 2 de abril.",
+          "url": "https://hipertextual.com/cine-television/narnia-el-sobrino-del-mago-nuevo-trailer-aslan-meryl-streep-voz/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La bola negra también lidera los Premios Goya con 20 nominaciones, e iguala el récord de El buen patrón. La gala será el 6 de febrero.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000237279/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Marvel publicó un emotivo video de despedida a Patrick Stewart, fallecido en octubre, con imágenes de su último trabajo como el Profesor X.",
+          "url": "https://www.elcomercio.com/tendencias/cine/marvel-video-despedida-profesor-x-avengers-doomsday-patrick-stewart/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La argentina La virgen de la tosquera quedó fuera de la preselección del Óscar",
+          "url": "https://www.losandes.com.ar/espectaculos/oscar-2027-la-virgen-la-tosquera-quedo-fuera-la-shortlist-mejor-pelicula-internacional-n6018029",
+          "medios": 2
+        },
+        {
+          "text": "La Fiscalía pide 56 años y medio de cárcel para el productor José Luis Moreno",
+          "url": "https://www.lavanguardia.com/gente/20261215/11708999/fiscalia-pide-56-anos-medio-carcel-jose-luis-moreno-estafa-falsedad-documental-fraude-fiscal.html",
+          "medios": 3
+        },
+        {
+          "text": "El presentador del tiempo Chris Fawkes deja la BBC",
+          "url": "https://www.standard.co.uk/showbiz/chris-fawkes-bbc-weather-presenter-b1309058.html",
+          "medios": 3,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "América de Cali venció 1 a 0 a Once Caldas en la ida de la final de la Copa BetPlay, con gol de Rafael Carrascal. El título se define el sábado en Manizales.",
+          "url": "https://www.futbolred.com/futbol-colombiano/copa-betplay/america-de-cali-vencio-a-once-caldas-y-tomo-ventaja-en-final-de-copa-colombia-2026-goles-y-resumen-276496",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Lionel Messi ganó su tercer premio seguido al mejor jugador de la MLS, algo que nadie había logrado. Marcó 26 goles en 31 partidos de la temporada regular.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/lionel-messi-hace-historia-en-la-mls-gana-su-tercer-premio-mvp-consecutivo-3609577",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Bayern Múnich, cuarto en la Bundesliga, tratará su crisis en privado, según el director deportivo Max Eberl. Luis Díaz es uno de los más señalados por el mal momento.",
+          "url": "https://www.semana.com/deportes/articulo/primeras-medidas-en-bayern-munich-por-la-crisis-se-hara-en-privado-y-luis-diaz-ya-fue-notificado/202639/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Manchester City goleó 5 a 0 al Bradford y está en semifinales de la Copa de la Liga inglesa. Rayan Cherki brilló con un gol y tres asistencias.",
+          "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17644268/manchester-city-vs-bradford-resultado-copa-de-la-liga-inglaterra",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Internacional de Porto Alegre anunció a Jair Ventura como nuevo técnico, con contrato hasta el final de 2027.",
+          "url": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17644003/internacional-anuncia-jair-ventura-novo-tecnico",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Barcelona venció 3 a 0 al Zaragoza y avanzó en la Copa del Rey",
+          "url": "https://www.marca.com/futbol/2026/12/15/zaragoza-0-3-barcelona-copa-rey-video.html",
+          "medios": 5
+        },
+        {
+          "text": "Betis ganó 3 a 0 al Zamora en la Copa del Rey",
+          "url": "https://as.com/futbol/copa_del_rey/demasiado-betis-para-el-zamora-f202612-n/",
+          "medios": 4
+        },
+        {
+          "text": "El príncipe William critica las normas financieras del fútbol",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss",
+          "medios": 6,
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
