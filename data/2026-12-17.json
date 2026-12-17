@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-17",
+  "title": "Trump veta la ley de archivos de Epstein",
+  "rates": {
+    "dolar": "$3.476,11",
+    "libra": "$4.483,80",
+    "real": "R$ 7,36"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Capturan al alcalde de Sincelejo, Yahir Acuña"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Brasil, México y Canadá crean grupo de cooperación"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "La UE e India firman su acuerdo comercial"
+    },
+    {
+      "emoji": "💻",
+      "text": "Google pagará 1.000 millones por datos de menores"
+    },
+    {
+      "emoji": "🎮",
+      "text": "EA y Savvy se fusionan en Savvy Entertainment"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Doomsday y Dune apuntan a un estreno histórico"
+    },
+    {
+      "emoji": "⚽",
+      "text": "El PSG gana su segunda Copa Intercontinental"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Trump vetó, minutos antes de que entrara en vigor, la ley que obligaba a publicar más archivos del caso Epstein. La Cámara de Representantes planea votar hoy para anular el veto, lo que exige dos tercios en ambas cámaras.",
+          "url": "https://www.excelsior.com.mx/internacional/trump-veta-ley-divulgar-archivos-epstein-congreso-eu-revertirlo",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "Colombia y Estados Unidos cerraron un acuerdo comercial que elimina el arancel extra del 12,5 % para flores, confecciones, palma y esmeraldas, entre otros. Aún faltan la revisión legal y la firma para que entre en vigor.",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/arancel-cero-en-ee-uu-para-flores-moda-y-palma-asi-es-el-acuerdo-que-aliviara-a-miles-de-exportadores-colombianos/202653/",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Un proyectil de artillería israelí mató a cuatro cascos azules de la ONU en el sur de Siria e hirió a otras 12 personas. Israel habla de un accidente y su primer ministro, Gadi Eisenkot, ordenó investigar.",
+          "url": "https://es.euronews.com/2026/12/16/un-ataque-israeli-contra-una-posicion-de-la-onu-en-siria-deja-2-nepalies-muertos-y-12-heri",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Jensen Huang, jefe de Nvidia, admitió ante el Congreso de EE. UU. más relaciones con mujeres extranjeras, según varios medios. La fiscal general de Nueva York investiga qué sabía la empresa de su relación con una presunta espía china.",
+          "url": "https://www.infobae.com/tecno/2026/12/16/jensen-huang-ceo-de-nvidia-admite-que-tuvo-relaciones-sexuales-con-mas-mujeres-extranjeras/",
+          "verified": true,
+          "medios": 14,
+          "seccion": "tec"
+        },
+        {
+          "text": "Santa Fe es campeón de la Liga BetPlay: remontó el 0-2 de la ida con un 3-1 en Bucaramanga y ganó en los penales. Es su estrella número 11.",
+          "url": "https://www.elcolombiano.com/inicio/santa-fe-bucaramanga-final-campeon-AM44956611",
+          "verified": true,
+          "medios": 7,
+          "seccion": "futbol"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "La Policía capturó a Yahir Acuña, alcalde de Sincelejo, por presuntas irregularidades en contratos con los bomberos. Él pide que se respete su presunción de inocencia.",
+          "url": "https://www.semana.com/nacion/articulo/capturado-el-alcalde-de-sincelejo-yahir-acuna-esto-se-sabe/202637/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Senado aprobó, por 58 votos contra 32, un primer bloque de 33 artículos de la Ley de Rescate. Quedaron fuera los puntos sobre gasolina, ACPM y descuentos del SOAT.",
+          "url": "https://www.semana.com/confidenciales/articulo/senado-aprueba-el-primer-bloque-de-articulos-de-la-ley-de-rescate/202610/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La Fiscalía pidió a la Corte Suprema definir si investiga al senador Iván Cepeda por presuntas irregularidades en la financiación de su campaña de 2025. Su defensa cuestiona la actuación del fiscal del caso.",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-compulsa-copias-ivan-cepeda-corte-suprema-LN44944285",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Enviaron a prisión a alias Crosty, quinto señalado por el atentado con dron contra el presidente De la Espriella en Pasto, en el que murieron dos adultos mayores. No aceptó los cargos.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-lanzo-advertencia-tras-captura-de-crosty-quinto-senalado-en-atentado-en-su-contra-en-pasto-se-equivocaron-3609882",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La deuda de Colombia podría llegar al 91,2 % del PIB en 2030 si no hay ajuste fiscal, advierten expertos. Piden al Congreso un recorte permanente de al menos 4 puntos del PIB.",
+          "url": "https://www.portafolio.co/economia/deuda-de-colombia-podria-llegar-al-91-2-del-pib-en-2030-si-no-se-hace-un-ajuste-fiscal-segun-expertos-508478",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Motociclistas protestaron en el centro de Bogotá y afectaron la movilidad",
+          "url": "https://www.semana.com/vehiculos/articulo/manifestacion-de-motociclistas-en-el-centro-de-bogota-este-miercoles-16-de-diciembre-este-es-el-punto-afectado/202655/",
+          "medios": 4
+        },
+        {
+          "text": "Los colombianos ya pueden cancelar internet y telefonía por un chat de 24 horas",
+          "url": "https://www.elcolombiano.com/inicio/como-cancelar-plan-de-telefonia-television-interner-chat-24-horas-NI44911941",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil, México y Canadá crearon un grupo para cooperar en comercio y seguridad, en medio de las presiones de Trump. Lula, Sheinbaum y Carney se reunirán cada año desde 2027.",
+          "url": "https://www.laprensa.hn/mundo/sheinbaum-lula-carney-grupo-trilateral-comercio-seguridad-LL32935482",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La defensa de Bolsonaro pidió al Supremo de Brasil bajar su condena de 27 años y 3 meses a unos 22 años, tras el aval a la ley que cambia el cálculo de penas.",
+          "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-reducao-da-pena-para-22-anos-apos-stf-confirmar-dosimetria/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Venezuela queda con menos de 100 presos políticos tras 225 excarcelaciones, según la ONG Foro Penal. En Cuba, dos organizaciones confirman al menos 23 liberados.",
+          "url": "https://es.euronews.com/2026/12/16/venezuela-reduce-a-menos-de-100-sus-presos-politicos-y-cuba-confirma-nuevas-excarcelacione",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El juez Flávio Dino devolvió el caso del Banco Master y el Supremo de Brasil ya puede retomar el juicio. El proceso incluye un informe policial sobre el juez Alexandre de Moraes y el fundador del banco.",
+          "url": "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El juez Fux suspende una decisión de Dino y mantiene la credencial de senador de Deltan Dallagnol",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/fux-suspende-decisao-de-dino-deltan.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Nicolás Maduro buscará que se desestime el caso en su contra en Estados Unidos",
+          "url": "https://www.dw.com/es/nicolás-maduro-buscará-que-se-desestime-el-caso-en-su-contra-en-ee-uu/a-80246504?maca=spa-rss-sp-all-1122-rdf",
+          "medios": 5
+        },
+        {
+          "text": "Estados Unidos estaría planeando enviar más tropas a Guantánamo, según medios",
+          "url": "https://www.dw.com/es/ee-uu-estaría-planeando-enviar-más-tropas-a-guantánamo-según-medios/a-80246472?maca=spa-rss-sp-inter-1008-rdf",
+          "medios": 5
+        },
+        {
+          "text": "El Gobierno de Brasil no tiene plazo para comprar más vacunas contra el mpox",
+          "url": "https://www.cnnbrasil.com.br/saude/vacina-contra-mpox-governo-do-brasil-nao-tem-prazo-para-novas-compras/",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "La Unión Europea e India firmaron en Bruselas su acuerdo de libre comercio, tras 19 años de negociación. Esperan que entre en vigor hacia el verano europeo de 2027.",
+          "url": "https://forbes.es/ultima-hora/1090936/la-ue-e-india-firman-un-historico-acuerdo-de-libre-comercio-que-esperan-entre-en-vigor-en-verano-de-2027/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Irán afirma que cuatro petroleros sufrieron explosiones e incendios en el estrecho de Ormuz, dos de ellos por minas. La versión no ha sido verificada de forma independiente.",
+          "url": "https://www.elfinanciero.com.mx/mundo/2026/12/16/cierre-del-estrecho-de-ormuz-iran-afirma-que-cuatro-petroleros-sufrieron-explosiones-e-incendios/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Burnham presenta hoy su plan de 10 años para el Reino Unido. Incluye un tope de 60 peniques por milla en billetes de tren 'anytime' de larga distancia y bus gratis en Inglaterra para jóvenes de 16 y 17 años.",
+          "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "El Consejo de Seguridad de la ONU falló por undécima vez en elegir al sucesor de António Guterres. La costarricense Rebeca Grynspan lideró con 10 votos, pero con dos objeciones de miembros permanentes.",
+          "url": "https://es.euronews.com/2026/12/17/el-consejo-de-seguridad-no-consigue-elegir-al-sucesor-de-antonio-guterres",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Corte Suprema de EE. UU. revisará el fallo que obliga a Trump a pagar 83 millones de dólares por difamar a la escritora E. Jean Carroll.",
+          "url": "https://elpais.com/us/2026-12-16/el-supremo-revisara-el-fallo-que-exige-que-trump-pague-una-compensacion-de-83-millones-de-dolares-a-la-columnista-e-jean-carroll.html",
+          "verified": true,
+          "medios": 7
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Tommy Robinson recibe una condena de cárcel suspendida por acosar a periodistas",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "2026 sería el año más caluroso registrado en el Reino Unido, según la Met Office",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Archivos de 1999 revelan que Tony Blair quería acercarse a Putin",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "La BBC calcula si le conviene el nuevo cobro universal de 150 libras",
+          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+          "medios": 5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Google pagará 1.000 millones de dólares en EE. UU. por ofrecer Gemini a menores de 13 años sin permiso de sus padres, según la acusación. Los colegios podrán apagar la IA del buscador.",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "OpenAI asegura que su IA demostró la conjetura de Beal, un problema matemático con premio de un millón de dólares. Ningún experto independiente lo ha verificado todavía.",
+          "url": "https://es.euronews.com/2026/12/16/openai-asegura-que-su-ia-demuestra-la-conjetura-de-beal-del-millon-de-dolares",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Anthropic, OpenAI y Meta frenaron una red vinculada a Rusia que usaba sus plataformas para atraer extranjeros con empleos falsos y enviarlos a la guerra en Ucrania.",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/ia-de-anthropic-openai-y-meta-se-unieron-y-frenaron-red-rusa-de-reclutamiento-que-ofrecia-empleos-millonarios-a-extranjeros-para-la-guerra-en-ucrania-3609743",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Muse, el agente de IA de Meta, ya tiene app gratuita para Windows. Organiza el calendario, hace reservas y puede controlar el PC si el usuario lo activa.",
+          "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Vision Pro de Apple casi desaparece de sus tiendas en EE. UU.: solo 3 de 269 permiten recogerlo. Apple no ha anunciado su final, pero los reportes apuntan a que dejará de venderlo.",
+          "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un cofundador de Anthropic asegura que ha comenzado la singularidad de la IA",
+          "url": "https://www.genbeta.com/inteligencia-artificial/cofundador-anthropic-asegura-que-ha-comenzado-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
+          "medios": 5
+        },
+        {
+          "text": "Google lanza Gemini Titanium, una IA de ciberseguridad solo para socios aprobados",
+          "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+          "medios": 4
+        },
+        {
+          "text": "El Metro de Medellín lanza una nueva aplicación que reemplaza a la App Cívica",
+          "url": "https://www.elcolombiano.com/inicio/nueva-aplicacion-civica-metro-de-medellin-EI44913043",
+          "medios": 5
+        },
+        {
+          "text": "El nuevo sistema de conducción autónoma de Tesla llega a Colombia",
+          "url": "https://www.semana.com/vehiculos/articulo/muestran-como-funciona-y-cuanto-vale-el-nuevo-sistema-100-autonomo-de-tesla-que-llego-a-colombia/202603/",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Electronic Arts y la saudí Savvy Games se fusionarán en Savvy Entertainment, con Andrew Wilson al frente. Reunirá sagas como EA Sports FC, Battlefield y Los Sims.",
+          "url": "https://www.vidaextra.com/industria/electronic-arts-savvy-games-group-arabia-saudi-se-fusionan-para-crear-savvy-entertainment-andrew-wilson-al-frente",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Squadron 42, la campaña de Star Citizen, saldrá el 30 de junio de 2027 tras 14 años de espera. Tendrá unas 40 horas y actores como Henry Cavill y Mark Hamill.",
+          "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Marathon, el shooter de Bungie, tendrá una edición gratuita en marzo de 2027, junto con una gran actualización.",
+          "url": "https://www.3djuegos.com/juegos/marathon-2026/noticias/se-confirma-version-gratuita-marathon-que-llegara-muy-pronto-shooter-bungie-tendra-ultima-oportunidad-para-brillar",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "DokeV, el mundo abierto de los creadores de Crimson Desert, reaparece con un nuevo gameplay. Apunta a la segunda mitad de 2028.",
+          "url": "https://www.3djuegos.com/juegos/dokev/noticias/hace-cinco-anos-nos-costo-creer-que-algo-asi-fuese-posible-hoy-padres-crimson-desert-presumen-su-otro-mundo-abierto-nuevo-gameplay",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Anuncian Tainted Grail: A King Foretold, cierre de la trilogía de rol. Llegará en la primavera de 2027 a PC, PS5 y Xbox Series.",
+          "url": "https://www.vidaextra.com/rpg/anunciado-final-trilogia-celebrada-saga-rpg-tainted-grail",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los responsables de Star Wars KOTOR quieren que sea el mayor remake de la historia",
+          "url": "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
+          "medios": 3
+        },
+        {
+          "text": "Los creadores de Expedition 33 estarían preparando un gran anuncio",
+          "url": "https://www.3djuegos.com/juegos/clair-obscur-expedition-33/noticias/creadores-expedition-33-estan-preparando-gran-anuncio-cada-vez-hay-pistas-que-apuntan-a-su-nuevo-juego",
+          "medios": 2
+        },
+        {
+          "text": "Microsoft tiene planes para mantener los juegos físicos en la próxima Xbox",
+          "url": "https://generacionxbox.com/microsoft-tiene-planes-para-mantener-los-juegos-fisicos-en-la-proxima-xbox/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday y Dune: Parte Tres apuntan a recaudar juntas unos 1.100 millones de dólares en su primer fin de semana. Doomsday ya suma 240 millones en preventas en Norteamérica, un récord.",
+          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Dune: Parte Tres llega a los cines y cierra la trilogía de Denis Villeneuve. Las primeras impresiones elogian las actuaciones, la imagen y la música.",
+          "url": "https://lahora.gt/lh-bienestar/ccano/2026/12/16/dune-parte-tres-conquista-a-la-critica-primeras-impresiones-tras-su-preestreno/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "HBO pidió a los fans de Harry Potter no acercarse al estreno de la nueva serie en Leicester Square, Londres, por seguridad. La serie llega el 25 de diciembre.",
+          "url": "https://www.espinof.com/hbo/eres-fan-harry-potter-se-te-ocurra-acercarte-a-premiere-piedra-filosofal-hbo-te-urge",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Nadia Albina, actriz de Orgullo y prejuicio de Netflix, criticó a la presentadora Megyn Kelly por sus comentarios sobre la diferencia física que tiene en una extremidad.",
+          "url": "https://www.independent.co.uk/bulletin/culture/pride-and-prejudice-netflix-nadia-albina-megyn-kelly-b3103632.html",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Dick Van Dyke, estrella de Mary Poppins, cumplió 101 años y cuenta que sigue yendo al gimnasio unas tres veces por semana.",
+          "url": "https://www.espinof.com/actores-y-actrices/dick-van-dyke-a-sus-101-anos-siempre-he-hecho-ejercicio-tres-dias-a-semana-sigo-yendo-al-gimnasio",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Avengers: Doomsday llega a los cines de Colombia con funciones desde la medianoche",
+          "url": "https://www.infobae.com/colombia/2026/12/16/avengers-doomsday-llega-a-colombia-con-funciones-desde-la-medianoche-y-reacciones-divididas-de-la-critica/",
+          "medios": 6
+        },
+        {
+          "text": "El actor porno Nacho Vidal es detenido en España por una presunta agresión sexual",
+          "url": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html",
+          "medios": 8
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El PSG venció 2-0 al Mamelodi Sundowns en Doha y ganó su segunda Copa Intercontinental seguida. Marcaron Ferrán Torres y Ndjantou.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/psg-derrota-al-mamelodi-sundowns-en-doha-y-consigue-su-segundo-titulo-consecutivo-de-la-copa-intercontinental-3609824",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Sudamérica podría tener hasta ocho selecciones en el Mundial 2030: tres anfitrionas, tres cupos directos y dos por repechaje, según confirmó la FIFA.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/sudamerica-tendria-hasta-ocho-selecciones-en-el-mundial-de-2030-fifa-confirma-la-decision-3609699",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Junior y Santa Fe irán a la fase de grupos de la Copa Libertadores 2027. América y Nacional jugarán la fase previa, y Bucaramanga irá a la Sudamericana.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-quedaron-los-cupos-a-torneos-internacionales-america-de-carambola-a-copa-libertadores-bucaramanga-a-sudamericana-3609949",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Publican los audios del VAR de la final de ida de la Copa BetPlay entre América y Once Caldas. La Comisión Arbitral sostiene que no hubo mano de Dany Rosero, como reclamaba el equipo de Manizales.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/comision-arbitral-responde-al-once-caldas-y-revela-audios-del-var-de-una-polemica-jugada-en-la-final-de-la-copa-betplay-contra-america-3609934",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Varios clubes de la Premier League critican que el Manchester City pueda fichar en enero, pese a ser declarado culpable de 114 irregularidades financieras. El club apela el fallo.",
+          "url": "https://www.cooperativa.cl/noticias/deportes/futbol/liga-inglesa/clubes-de-la-premier-league-cuestionaron-que-manchester-city-pueda/2026-12-16/122457.html",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cristiano Ronaldo marca un doblete con Al-Nassr y llega a 991 goles",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/cristiano-ronaldo-marco-dos-goles-ante-al-fayha-llego-a-991-y-quedo-a-nueve-de-los-mil-tantos-oficiales-3609861",
+          "medios": 9
+        },
+        {
+          "text": "Una joya de Atlético Nacional es el jugador más costoso del fútbol colombiano",
+          "url": "https://www.semana.com/deportes/articulo/ni-james-rodriguez-ni-emerson-batalla-joya-de-atletico-nacional-es-el-jugador-mas-costoso-del-fpc/202623/",
+          "medios": 5
+        },
+        {
+          "text": "Atlético Nacional ya conoce sus posibles rivales en la Copa Libertadores 2027",
+          "url": "https://www.elcolombiano.com/inicio/atletico-nacional-copa-libertadores-2027-CK44930277",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
