@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-18",
+  "title": "El Congreso de EE.UU. anula el veto de Trump y la nueva ley sobre el caso Epstein entra en vigor",
+  "rates": {
+    "dolar": "$3.459,43",
+    "libra": "$4.415,68",
+    "real": "R$ 7,25"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Angie Rodríguez se retracta de acusaciones contra Sarabia"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Congreso de Brasil tumba vetos de Lula"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "El BCE sube los tipos al 2,75 %"
+    },
+    {
+      "emoji": "💻",
+      "text": "EE.UU. anuncia imputación contra Alice Huang"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Stranger than Heaven estrena demo gratuita"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Doomsday rompe récord de asistencia en Colombia"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Nacional y América ya conocen rivales en Libertadores"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "El Congreso de EE.UU. anuló el veto de Trump y la nueva ley que obliga a publicar más archivos del caso Epstein ya es ley. Varios republicanos votaron contra el presidente.",
+          "url": "https://www.dw.com/es/ee-uu-congreso-anula-veto-de-trump-a-nueva-ley-sobre-el-caso-epstein/a-80260107?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 13,
+          "seccion": "politica"
+        },
+        {
+          "text": "Moody's mantuvo la nota de Colombia en Baa3, el último escalón del grado de inversión, pero cambió la perspectiva a negativa por el deterioro fiscal.",
+          "url": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
+          "verified": true,
+          "medios": 9,
+          "seccion": "colombia"
+        },
+        {
+          "text": "La Comisión Europea multó a TikTok con 1.910 millones de euros por el diseño adictivo de su app (scroll infinito y reproducción automática). TikTok apelará.",
+          "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
+          "verified": true,
+          "medios": 9,
+          "seccion": "tec"
+        },
+        {
+          "text": "Netflix se quedó con los derechos de streaming en inglés y español de los Mundiales de 2030 y 2034, los 104 partidos de cada torneo.",
+          "url": "https://www.lanacion.com.ar/espectaculos/netflix-anuncio-un-acuerdo-millonario-con-la-fifa-para-transmitir-los-mundiales-de-2030-y-2034-nid18122026/",
+          "verified": true,
+          "medios": 9,
+          "seccion": "futbol"
+        },
+        {
+          "text": "El Senado de Filipinas destituyó a la vicepresidenta Sara Duterte por enriquecimiento ilícito y la inhabilitó de por vida, lo que acaba con su aspiración presidencial de 2028.",
+          "url": "https://www.lanacion.com.ar/el-mundo/golpe-al-clan-duterte-destituyeron-a-la-vicepresidenta-de-filipinas-y-la-inhabilitaron-de-por-vida-nid17122026/",
+          "verified": true,
+          "medios": 4,
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Por orden judicial, Angie Rodríguez, exdirectora del Dapre, se retractó de sus acusaciones contra Laura Sarabia y reconoció que no tenía pruebas. Petro reaccionó en redes.",
+          "url": "https://www.eltiempo.com/justicia/delitos/angie-rodriguez-rectifico-acusaciones-en-contra-de-laura-sarabia-retiro-senalamientos-de-chantaje-a-gustavo-petro-y-reconocio-que-no-tenia-pruebas-3610219",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Senado ya aprobó cerca del 80 % de los artículos de la Ley de Rescate Fiscal, mientras la Cámara va en torno al 25 %.",
+          "url": "https://www.portafolio.co/economia/gobierno/senado-le-toma-ventaja-a-la-camara-y-aprueba-cerca-del-80-de-los-articulos-de-la-ley-de-rescate-fiscal-508573",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La nueva cárcel de Riohacha recibió a sus primeros 363 presos, según confirmó el presidente Abelardo de la Espriella.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/eron-la-nueva-carcel-de-riohacha-ya-tiene-a-sus-primeros-internos-presidente-abelardo-de-la-espriella-confirma-traslado-de-363-presos-3610232",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Fiscalía ordenó la detención con fines de extradición de la exfiscal Angélica Monsalve, requerida por Venezuela.",
+          "url": "https://www.elcolombiano.com/colombia/angelica-monsalve-seguira-detenida-por-la-fiscalia-JA44997349",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Sandra Ramírez, exintegrante de las Farc, reapareció en redes y aseguró que sigue en Colombia, en medio de sus procesos ante la JEP.",
+          "url": "https://www.elcolombiano.com/colombia/sandra-ramirez-exfarc-reaparecio-redes-sociales-paradero-jep-GA44993656",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La jornada escolar de los colegios oficiales de Bogotá aumentará a 8 horas diarias.",
+          "url": "https://www.semana.com/nacion/bogota/articulo/jornada-escolar-de-colegios-oficiales-de-bogota-aumentara-a-8-horas-diarias-asi-funcionaria/202636/",
+          "medios": 7
+        },
+        {
+          "text": "Yahir Acuña, alcalde capturado de Sincelejo, fue trasladado de urgencia a una clínica cardiovascular.",
+          "url": "https://www.elcolombiano.com/colombia/yahir-acuna-alcalde-de-sincelejo-capturado-fue-trasladado-de-urgencia-BA44992102",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "El Congreso de Brasil tumbó 12 vetos de Lula, entre ellos los que frenaban aumentos salariales para el poder judicial.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil aprobó el presupuesto de 2027 con un récord de 68.700 millones de reales en enmiendas de los parlamentarios.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "La Corte Penal Internacional ordenó arrestar a dos altos mandos militares venezolanos por presuntos crímenes de lesa humanidad bajo el gobierno de Maduro.",
+          "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La justicia argentina ordenó quitarle la tobillera electrónica a Cristina Kirchner y flexibilizó su régimen de visitas.",
+          "url": "https://elpais.com/argentina/2026-12-18/la-justicia-argentina-ordena-retirar-la-tobillera-electronica-a-cristina-kirchner.html",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El expresidente José Sarney fue hospitalizado por cuarta vez con neumonía e insuficiencia cardíaca.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sarney-e-internado-pela-quarta-vez-com-pneumonia-e-insuficiencia-cardiaca.shtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula confirmó a Márcio Elias Rosa, aliado de Alckmin, como ministro de Defensa.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Los partidos se unen por la reelección de Hugo Motta en la Cámara de Brasil y aíslan al PL.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/partidos-se-unem-pela-reeleicao-de-motta-para-presidencia-da-camara-e-isolam-pl.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Detienen en Brasilia a Leonardo Valverde, investigado como enlace entre Ibaneis y Vorcaro.",
+          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "El Banco Central Europeo subió los tipos un cuarto de punto, al 2,75 %. Es la tercera subida del año por la inflación que dejó el choque energético.",
+          "url": "https://es-us.noticias.yahoo.com/bce-sube-tipos-inter%C3%A9s-25-140200218.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Una explosión en una mina de carbón del este de la India deja al menos 42 muertos y pocas esperanzas para los atrapados.",
+          "url": "https://elpais.com/internacional/2026-12-17/decenas-de-muertos-y-desaparecidos-en-una-mina-de-carbon-en-la-india.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Senado de EE.UU. aprobó por unanimidad prohibir la fabricación y venta de autos chinos durante 15 años. Falta la Cámara.",
+          "url": "https://www.elcolombiano.com/inicio/carros-chinos-prohibicion-venta-ee-uu-congreso-MO44971872",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El NHS advierte que las reservas de sangre están en niveles críticos y que podrían cancelarse cirugías en Inglaterra.",
+          "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "El secretario de Comercio de EE.UU., Howard Lutnick, negó en una tensa audiencia ser responsable de que chips de Nvidia llegaran a China.",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Lutnick dijo que Alice Huang, pareja del jefe de Nvidia, \"será imputada muy pronto\", en un nuevo giro del escándalo de la compañía.",
+          "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Meta lanzó Muse 2, su nueva IA de video e imagen, que ya genera clips de hasta 30 segundos.",
+          "url": "https://www.infobae.com/tecno/2026/12/17/meta-actualiza-su-ia-de-video-e-imagen-con-muse-2-clips-de-30-segundos/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Demandan a Musk y a SpaceX porque, según la familia, el chatbot Grok habría orientado al suicidio a un hombre endeudado.",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/musk-e-spacex-sao-processados-apos-grok-supostamente-orientar-homem-endividado-a-cometer-suicidio.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Canadá y Nueva Zelanda alertan por ciberataques hechos con IA y piden a la población guardar efectivo y alimentos.",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/alerta-en-canada-y-nueva-zelanda-por-casos-de-ciberataques-con-el-uso-de-ia-piden-a-los-ciudadanos-almacenar-dinero-en-efectivo-y-alimentos-3609694",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La BBC investiga cómo una herramienta de IA está disparando los ataques informáticos: expertos hablan de una \"fase de caos\" en ciberseguridad.",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Bill Gates recomienda sus cinco libros clave de este año.",
+          "url": "https://www.infobae.com/tecno/2026/12/17/la-biblioteca-de-bill-gates-este-ano-5-libros-clave-del-cuerpo-humano-al-exilio-de-steve-jobs/",
+          "medios": 5
+        },
+        {
+          "text": "Lo que se sabe de la nueva variante de Covid-19 que vigilan en el Reino Unido.",
+          "url": "https://www.emjreviews.com/general-healthcare/news/everything-you-need-to-know-about-the-new-covid-19-variant/",
+          "medios": 3,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Stranger than Heaven, el nuevo RPG del estudio de Yakuza, ya tiene demo gratis y el progreso pasará al juego completo en 2027.",
+          "url": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/puedes-probar-gratis-uno-rpg-esperados-raros-2027-hay-muy-buenas-noticias-stranger-than-heaven",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El CEO de Sony dice que la PS5 se sigue vendiendo bien pese a las subidas de precio y que no hay prisa por lanzar la PS6.",
+          "url": "https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Paradox, el estudio de Crusader Kings, obliga a sus empleados a usar IA y advierte que negarse tendrá consecuencias.",
+          "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Pierre Hintze deja la dirección de Halo Studios, y un veterano de Bungie llevará la narrativa del próximo Halo.",
+          "url": "https://www.levelup.com/noticias/pierre-hintze-deja-la-direccion-de-halo-studios-mientras-methodical-games-recluta-a-un-veterano-que-trabajo-en-los-primeros-juegos-de-la-saga/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Armatus, el juego de acción con toques de RPG que mezcla Gears of War y Hades, ya tiene fecha de estreno en Game Pass a inicios de 2027.",
+          "url": "https://www.3djuegos.com/juegos/armatus/noticias/promesas-game-pass-para-principios-2027-tiene-fecha-accion-toques-rpg-que-mezcla-gears-of-war-hades",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Path of Exile 2 enfrenta críticas por obligar a reiniciar el progreso cada cuatro meses.",
+          "url": "https://www.vidaextra.com/rpg/path-of-exile-2-se-enfrenta-a-problema-que-diablo-resolvio-hace-12-anos-volver-a-jugarla-cada-4-meses-ridiculo",
+          "medios": 2
+        },
+        {
+          "text": "Un analista cree que Xbox tal como la conocemos dejará de existir en 2027.",
+          "url": "https://www.levelup.com/noticias/analista-cree-que-el-final-de-xbox-llegara-en-2027-pues-microsoft-tiene-un-plan-para-que-su-division-de-juegos-deje-de-existir-tal-como-la-conocemos/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday rompió el récord histórico de asistencia en un estreno en los cines de Colombia.",
+          "url": "https://www.semana.com/cultura/cine/articulo/locura-en-las-salas-de-cine-avengers-doomsday-rompe-el-record-historico-de-asistencia-en-cines-de-colombia/202640/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Ya salieron las primeras reacciones a la serie de Harry Potter de HBO, y el Snape de la serie se llevó la mayor ovación.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/primeras-reacciones-a-serie-harry-potter-estan-aqui-personaje-polemico-hbo-se-ha-llevado-mayor-ovacion",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Los hermanos Russo respondieron a las malas críticas de Doomsday y pidieron al público formarse su propia opinión.",
+          "url": "https://hipertextual.com/cine-television/hermanos-russo-responden-criticas-negativas-avengers-doomsday/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un analista de Wall Street advierte que Doomsday puede batir récords de taquilla y aun así debilitar la marca Marvel.",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Crunchyroll mostró la primera imagen de la nueva película de Makoto Shinkai, el director de Your Name y Suzume.",
+          "url": "https://www.espinof.com/anime/fin-regresa-director-your-name-suzume-crunchyroll-desvela-primera-imagen-nueva-pelicula-makoto-shinkai",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Shiloh, hija de Angelina Jolie y Brad Pitt, habla por primera vez y pide anonimato.",
+          "url": "https://elpais.com/us/entretenimiento/2026-12-16/shiloh-hija-de-angelina-jolie-y-brad-pitt-habla-por-primera-vez-y-pide-anonimato-y-respeto-agradeceria-que-me-apartaran-de-ese-mundo.html",
+          "medios": 6
+        },
+        {
+          "text": "Caracol anuncia el estreno de la cuarta temporada de Sin senos sí hay paraíso.",
+          "url": "https://www.semana.com/cultura/television/articulo/estreno-de-sin-senos-si-hay-paraiso-4-en-colombia-canal-hora-de-emision-y-mas-detalles-de-su-nueva-temporada/202653/",
+          "medios": 3
+        },
+        {
+          "text": "Milan y Sasha, hijos de Shakira y Piqué, posaron solos en la alfombra roja de Doomsday.",
+          "url": "https://elpais.com/gente/2026-12-17/milan-y-sasha-hijos-de-shakira-y-pique-por-primera-vez-sin-sus-padres-en-una-alfombra-roja-y-confiados-en-el-photocall-de-vengadores-doomsday.html",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Se sorteó la fase previa de la Libertadores 2027: Atlético Nacional y América de Cali ya conocen sus rivales.",
+          "url": "https://colombia.as.com/futbol/copa-libertadores-2027-partidos-y-rivales-de-atletico-nacional-y-america-de-cali-en-la-fase-2-f202612-n/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Sorteo de la Sudamericana: en la Fase 1 habrá Medellín vs. Once Caldas y Cali vs. Bucaramanga.",
+          "url": "https://colombia.as.com/futbol/sorteo-copa-sudamericana-fase-1-medellin-vs-once-caldas-y-cali-vs-bucaramanga-f202612-n/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Brighton no pasó del 1-1 ante el Panathinaikos en Europa.",
+          "url": "https://www.mundodeportivo.com/futbol/20261217/1004264404/brighton.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "El Real Madrid le ganó 3-1 al Real Ávila y avanzó en la Copa del Rey.",
+          "url": "https://www.marca.com/futbol/copa-rey/2026/12/18/real-avila-1-3-real-madrid-copa-rey-video.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Endrick dijo que quiere irse del Real Madrid por la falta de minutos, y sus declaraciones causaron polémica en España y Brasil.",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/endrick-dispara-sobre-momento-no-real-madrid-quero-sair/",
+          "verified": true,
+          "medios": 9,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El exfiscal Francisco Barbosa fue nombrado asesor principal de Gianni Infantino en la FIFA.",
+          "url": "https://www.semana.com/politica/articulo/exfiscal-francisco-barbosa-fue-nombrado-asesor-principal-del-presidente-de-la-fifa-gianni-infantino/202620/",
+          "medios": 7
+        },
+        {
+          "text": "Carrascal, Batalla y Fagúndez, en el equipo ideal de la Liga BetPlay 2026.",
+          "url": "https://colombia.as.com/futbol/carrascal-batalla-fagundez-el-equipo-ideal-de-la-liga-betplay-2026-f202612-n/",
+          "medios": 7
+        },
+        {
+          "text": "Emerson Rivaldo, de Santa Fe, lanzó una indirecta a Millonarios tras ser campeón.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/emerson-rivaldo-delantero-de-santa-fe-lanzo-indirecta-a-millonarios-tras-celebrar-la-estrella-me-toco-cambiarme-de-bando-para-ser-campeon-3610202",
+          "medios": 4
+        },
+        {
+          "text": "Este es el premio económico que recibe Santa Fe por ganar la Liga BetPlay.",
+          "url": "https://colombia.as.com/futbol/santa-fe-campeon-de-la-liga-betplay-este-es-el-premio-economico-que-reciben-por-conquistar-el-titulo-f202612-n/",
+          "medios": 6
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
