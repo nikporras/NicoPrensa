@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-19",
+  "title": "Luigi Mangione, condenado a más de 35 años de prisión",
+  "rates": {
+    "dolar": "$3.445,69",
+    "libra": "$4.432,32",
+    "real": "R$ 7,25"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Banco de la República sube tasas al 12,50 %"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Trabuco deja Bradesco para asumir Hacienda en Brasil"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Hungría levanta su último veto a Ucrania"
+    },
+    {
+      "emoji": "💻",
+      "text": "ChatGPT ya puede ver videos en vivo"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Take-Two confirma GTA 6 para PC"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Michael Durrell, actor de Beverly Hills 90210"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Tensión en la Dimayor por derechos de TV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Luigi Mangione fue condenado a más de 35 años de prisión por el asesinato de Brian Thompson, CEO de UnitedHealthcare, y así termina un caso que conmocionó a EE.UU.",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261218-luigi-mangione-es-condenado-a-m%C3%A1s-de-35-a%C3%B1os-de-prisi%C3%B3n-por-el-asesinato-del-ceo-de-unitedhealthcare",
+          "verified": true,
+          "medios": 14,
+          "seccion": "politica"
+        },
+        {
+          "text": "La Cámara de Representantes aprobó la reforma tributaria de De la Espriella: habrá más declarantes de renta y un impuesto a los megarricos.",
+          "url": "https://elpais.com/america-colombia/2026-12-19/la-camara-de-representantes-aprueba-la-reforma-tributaria-de-de-la-espriella-con-mas-declarantes-de-renta-y-un-impuesto-a-los-megarricos.html",
+          "verified": true,
+          "medios": 3,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Luis Díaz rompió su mala racha con un golazo y el Bayern cerró el año con un 2-0 ante el Werder Bremen.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/luis-diaz-rescata-al-bayern-munich-con-un-golazo-y-cierra-el-ano-con-triunfo-2-0-ante-werder-bremen-3610495",
+          "verified": true,
+          "medios": 11,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Justin Timberlake contó en un documental que sufrió abusos sexuales a los tres años en una guardería.",
+          "url": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "seccion": "cine"
+        },
+        {
+          "text": "Un militar de EE.UU. fue declarado culpable de fraude por ganar más de 400.000 dólares apostando a la captura de Maduro.",
+          "url": "https://www.cnnbrasil.com.br/internacional/militar-dos-eua-e-condenado-por-apostar-e-lucrar-mais-de-us-400-mil-com-captura-de-maduro/",
+          "verified": true,
+          "medios": 11,
+          "lang": "pt",
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "En su última reunión del año, el Banco de la República subió las tasas de interés al 12,50 %.",
+          "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Angie Rodríguez, exdirectora del Dapre, estaría en EE.UU. como testigo protegida y entregaría información sobre Petro.",
+          "url": "https://www.elcolombiano.com/colombia/angie-rodriguez-estaria-en-estados-unidos-como-testigo-protegida-y-entregaria-informacion-sobre-petro-HD45022261",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "De la Espriella y Zelenski acordaron cooperar para crear un escudo antidrones en Colombia y revisar la situación de colombianos en Ucrania.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/de-la-espriella-y-zelenski-acuerdan-cooperacion-para-crear-un-escudo-antidrones-en-colombia-y-revisar-situacion-de-colombianos-en-ucrania-3610410",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La JEP suspendió provisionalmente la orden de arresto contra la ministra de Minas, María Nohemí Arboleda.",
+          "url": "https://www.semana.com/nacion/articulo/la-jep-suspendio-provisionalmente-la-orden-de-arresto-contra-la-ministra-de-minas-maria-nohemi-arboleda/202620/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La exsenadora Sandra Ramírez se presentó ante la JEP, que la requirió por el caso de reclutamiento de menores.",
+          "url": "https://www.eltiempo.com/justicia/jep-colombia/sandra-ramirez-se-presento-ante-la-jep-tras-ser-requerida-por-el-caso-de-reclutamiento-de-menores-3610553",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Usuarios de Tigo y Movistar recibirán una compensación automática por fallas en telefonía e internet.",
+          "url": "https://www.infobae.com/colombia/2026/12/18/usuarios-de-tigo-y-movistar-recibiran-compensacion-automatica-por-fallas-en-telefonia-e-internet-asi-se-reflejara-en-las-facturas/",
+          "medios": 7
+        },
+        {
+          "text": "Hombres armados bloquearon la vía Panamericana y quemaron un camión.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/hombres-armados-atravesaron-camion-y-quemaron-otro-vehiculo-en-la-via-panamericana-esto-se-sabe-3610498",
+          "medios": 3
+        },
+        {
+          "text": "El volcamiento de un camión con gas obligó a cerrar la Autopista Norte en Chía.",
+          "url": "https://www.semana.com/vehiculos/articulo/bloqueo-total-en-la-autopista-norte-asi-esta-la-movilidad-en-la-salida-de-bogota-a-causa-del-volcamiento-de-un-camion-cisterna/202654/",
+          "medios": 3
+        },
+        {
+          "text": "El Dane demandó por 584 millones de pesos a su exdirector Juan Daniel Oviedo.",
+          "url": "https://www.elcolombiano.com/colombia/demanda-juan-daniel-oviedo-director-dane-consejo-estado-CF45049308",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Luiz Carlos Trabuco dejó la presidencia del consejo de Bradesco para asumir el Ministerio de Hacienda de Brasil.",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/",
+          "verified": true,
+          "medios": 11,
+          "lang": "pt"
+        },
+        {
+          "text": "El gobierno de Brasil confirmó un salario mínimo de R$ 1.743 desde enero; el decreto saldría antes de Navidad.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Guilherme Boulos y Erika Hilton se afiliaron al PT en un acto junto a Lula en São Bernardo do Campo.",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Una serie de cancelaciones en Nicaragua aviva versiones sobre la salud de Daniel Ortega y la sucesión de Rosario Murillo.",
+          "url": "https://www.semana.com/mundo/articulo/ya-hay-una-sucesion-con-rosario-murillo-cual-es-la-realidad-de-nicaragua-con-y-sin-daniel-ortega/202652/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El diplomático Audo Faleiro asumiría la cancillería de Brasil en lugar de Mauro Vieira.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula criticó el monto récord de enmiendas parlamentarias en el presupuesto de 2027.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "La defensa de Maduro y Cilia Flores busca frenar el juicio en EE.UU.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
+          "medios": 5
+        },
+        {
+          "text": "Trump anticipa que en dos años pasará algo muy dramático y positivo en Cuba.",
+          "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-aseguro-que-en-los-proximos-dos-anos-pasara-algo-muy-dramatico-y-positivo-en-cuba-nid19122026/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Hungría retiró su veto y Ucrania y Moldavia podrán abrir los dos últimos capítulos de negociación para entrar en la UE.",
+          "url": "https://es.euronews.com/2026/12/17/ucrania-y-moldavia-proximos-a-abrir-todos-los-capitulos-de-negociacion-para-su-adhesion-a",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Según Rusia, Ucrania atacó con drones el puente de Kerch, que une Rusia con la Crimea anexionada.",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "El israelí Gadi Eisenkot dijo que Israel seguirá ocupando Gaza y no descarta desarmar a Hamás por la fuerza.",
+          "url": "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Tras otro intento fallido de elegir al sucesor de Guterres, la ONU estudia nombrar un líder interino por dos meses.",
+          "url": "https://elpais.com/internacional/2026-12-18/la-onu-baraja-un-lider-para-dos-meses-tras-fracasar-otro-intento-de-atajar-la-crisis.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Cuba refuerza sus defensas ante las amenazas de EE.UU. y el aumento de vuelos de reconocimiento.",
+          "url": "https://es.euronews.com/2026/12/18/cuba-refuerza-sus-defensas-ante-las-amenazas-de-estados-unidos",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El canciller de la Universidad de Cambridge niega haber acosado a estudiantes tras una investigación.",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro",
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Una mujer resultó gravemente herida en una atracción de un carnaval bajo techo en Glasgow.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Víctimas de bandas de grooming relatan su experiencia ante una investigación pública en el Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "OpenAI presentó GPT-Live-1.2, un modelo que permite a ChatGPT ver videos y analizar la pantalla del celular.",
+          "url": "https://www.semana.com/tecnologia/articulo/openai-presenta-gpt-live-12-el-modelo-que-permite-a-chatgpt-ver-videos-y-analizar-la-pantalla-del-celular/202650/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Anthropic ofrece hasta 100 millones de dólares para que laboratorios prueben ideas biológicas descubiertas por Claude.",
+          "url": "https://www.infobae.com/tecno/2026/12/18/anthropic-ofrece-hasta-usd-100-millones-para-que-laboratorios-prueben-ideas-biologicas-halladas-por-claude/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La revista Science eligió como avance científico del año la IA que revolucionó las matemáticas.",
+          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Con apenas un mes de vida, Google ya prepara un sustituto de Gemini 4 Hydrogen para competir con Claude Opus 5.5.",
+          "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Microsoft detectó un fallo en las actualizaciones de Windows 11 que puede afectar a los usuarios.",
+          "url": "https://www.semana.com/tecnologia/articulo/windows-11-tiene-un-problema-que-preocupa-a-microsoft-esto-es-lo-que-debe-hacer-para-no-resultar-afectado/202646/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Newsweek demandó a OpenAI por usar millones de artículos para entrenar ChatGPT sin pagar.",
+          "url": "https://www.infobae.com/tecno/2026/12/18/newsweek-demando-a-openai-por-usar-millones-de-articulos-periodisticos-para-entrenar-chatgpt-sin-pagar/",
+          "medios": 2
+        },
+        {
+          "text": "Mark Zuckerberg y Priscilla Chan dieron la bienvenida a su cuarto hijo.",
+          "url": "https://elpais.com/gente/2026-12-18/mark-zuckerberg-y-su-esposa-priscilla-chan-dan-la-bienvenida-a-su-cuarto-hijo-una-semana-despues-de-anunciar-el-embarazo.html",
+          "medios": 3
+        },
+        {
+          "text": "Denuncian presuntos sobrecostos de la Procuraduría en un iPad y pantallas.",
+          "url": "https://www.elcolombiano.com/colombia/procuraduria-colombia-digital-presuntos-sobrecostos-ipad-pantallas-contrato-CE45051542",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Take-Two confirmó que GTA 6 también llegará a PC.",
+          "url": "https://generacionxbox.com/take-two-confirma-la-llegada-de-gta-6-a-pc/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "IOI y Amazon confirmaron que 007 First Light tendrá secuela.",
+          "url": "https://www.eurogamer.es/ioi-y-amazon-confirman-que-007-first-light-tendra-secuela",
+          "verified": true,
+          "medios": 12
+        },
+        {
+          "text": "Nintendo emitirá la próxima semana un Direct dedicado a la película de The Legend of Zelda.",
+          "url": "https://www.eurogamer.es/nintendo-emitira-la-proxima-semana-un-direct-de-la-pelicula-the-legend-of-zelda",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "CD Projekt Red se inspiró en Red Dead Redemption 2 para The Witcher 4.",
+          "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-quiere-aprender-red-dead-redemption-2-cd-projekt-red-se-ha-inspirado-mejor-que-tiene-western-rockstar",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Call of Duty: Modern Warfare 4 se puede jugar gratis durante 72 horas en Xbox y PC, campaña incluida.",
+          "url": "https://generacionxbox.com/call-of-duty-modern-warfare-4-ahora-gratis-durante-72-horas-en-xbox-y-pc-campana-incluida/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un fan de LEGO encontró una pieza de PlayStation sin lanzar en su set de El Señor de los Anillos.",
+          "url": "https://www.vidaextra.com/cultura/fan-lego-quiere-montar-su-set-senor-anillos-encuentra-pieza-que-pertenece-a-playstation-lego",
+          "medios": 3
+        },
+        {
+          "text": "Empresas chinas pagan a jóvenes africanos para jugar videojuegos.",
+          "url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió Michael Durrell, actor conocido por Beverly Hills, 90210.",
+          "url": "https://www.elcolombiano.com/inicio/michael-durrell-actor-muerte-beverly-hills-90210-ID45027807",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Robert Downey Jr. cambió a mitad del rodaje su forma de interpretar al Doctor Muerte en Avengers: Doomsday.",
+          "url": "https://www.fotogramas.es/noticias-cine/a74733487/vengadores-doomsday-por-que-robert-downey-jr-interpreta-doom-tony-stark/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Se filtró cuántas escenas postcréditos tendría Avengers: Doomsday.",
+          "url": "https://www.semana.com/cultura/cine/articulo/avengers-doomsday-filtran-cuantas-escenas-postcreditos-incluiria-la-pelicula/202616/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Las ventas de la novela En diciembre llegaban las brisas, de Marvel Moreno, subieron un 200 % tras su estreno en Netflix.",
+          "url": "https://www.semana.com/cultura/libros/articulo/ventas-de-en-diciembre-llegaban-las-brisas-se-disparan-un-200-tras-su-llegada-a-netflix-el-fenomeno-que-revive-a-marvel-moreno/202657/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El colombiano Guillermo Quintero ganó en Francia el primer premio Patricio Guzmán con su documental Relicto.",
+          "url": "https://www.semana.com/cultura/cine/articulo/el-colombiano-guillermo-quintero-gana-el-primer-premio-patricio-guzman-en-francia-por-su-documental-relicto/202659/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El País critica que el multiverso le quitó la frescura a Avengers: Doomsday.",
+          "url": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
+          "medios": 4
+        },
+        {
+          "text": "Sobrevivientes de la tragedia de los Andes cuentan a la BBC las decisiones que tomaron.",
+          "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
+          "medios": 3
+        },
+        {
+          "text": "Lanzan boletas de cine desde 8.500 pesos para ver Doomsday, Hexe y Dune 3 este fin de semana.",
+          "url": "https://www.eltiempo.com/cultura/gente/cine-desde-8-500-lanzan-promocion-de-boletas-para-este-fin-de-semana-para-ver-avengers-doomsday-hexe-y-dune-3610474",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Asamblea tensa en la Dimayor: Win Sports sigue, pero el G8 endureció su postura sobre el reparto del dinero de la TV.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/candente-asamblea-de-dimayor-win-sports-sigue-pero-el-g8-endurecio-su-posicion-por-la-reparticion-del-dinero-de-los-derechos-de-tv-3610537",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Hay incertidumbre y versiones cruzadas sobre el futuro de Franco Fagúndez en Santa Fe.",
+          "url": "https://www.semana.com/deportes/articulo/cruce-de-versiones-sobre-el-futuro-de-franco-fagundez-en-santa-fe-hay-incertidumbre/202627/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Manchester United está en crisis y en puestos de descenso de la Premier League.",
+          "url": "https://www.elcolombiano.com/inicio/manchester-united-grande-de-la-premier-league-en-peligro-de-descenso-MD45022680",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Hull City, la sensación de la Premier, está bajo investigación.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261218/1004264828/hull-city-sensacion-premier-investigado.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Vancouver Whitecaps de Thomas Müller venció 1-0 al New England Revolution y es campeón de la MLS Cup.",
+          "url": "https://www.mundodeportivo.com/futbol/internacional/major-league-soccer/20261219/1004264842/1-0-vancouver-thomas-mueller-campeon-mls-noquear-new-england-carles-gil.html",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Emerson Rivaldo se disculpó públicamente con Millonarios tras su polémica indirecta.",
+          "url": "https://www.semana.com/deportes/articulo/emerson-rilvado-se-disculpa-publicamente-con-millonarios-su-mensaje-tras-dejar-polemico-indirectazo/202654/",
+          "medios": 4
+        },
+        {
+          "text": "Nyoni, el mediocampista adolescente que le ahorró dinero al Liverpool.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+          "medios": 6,
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
