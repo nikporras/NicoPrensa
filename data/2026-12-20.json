@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-20",
+  "title": "Lluvias en Ecuador dejan más de 74 muertos",
+  "rates": {
+    "dolar": "$3.445,69",
+    "libra": "$4.424,65",
+    "real": "R$ 7,25"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "TransMilenio ya rueda por la carrera 68"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Moraes reduce penas a condenados del 8 de enero"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Francia despliega 70.000 policías por protestas"
+    },
+    {
+      "emoji": "💻",
+      "text": "Investigador de DeepMind renuncia y alerta sobre la IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Xbox anuncia película de Halo y serie de Warcraft"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere la actriz Geneviève Bujold a los 84 años"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Once Caldas, campeón inédito de la Copa BetPlay"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Las lluvias ligadas a El Niño dejan en Ecuador al menos 74 muertos y cerca de 142.000 damnificados. El Gobierno decretó emergencia nacional por 90 días y pide ayuda internacional.",
+          "url": "https://www.larepublica.co/globoeconomia/las-lluvias-en-ecuador-dejan-mas-de-74-fallecidos-y-cerca-de-142-000-damnificados-4550722",
+          "verified": true,
+          "medios": 8,
+          "seccion": "latam"
+        },
+        {
+          "text": "Netanyahu promete manifestaciones hasta tumbar al nuevo gobierno de Gadi Eisenkot y dice que \"la existencia\" de Israel está en peligro. En sus protestas se escucharon cánticos racistas.",
+          "url": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "Según medios de EE.UU., Washington cree que Rusia está detrás de las explosiones mortales en la fábrica de explosivos Prva Iskra de Serbia, que abastecía municiones para Ucrania.",
+          "url": "https://www.dw.com/es/medios-ee-uu-apunta-a-agentes-rusos-por-explosiones-en-serbia/a-80267163?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Pese a las malas críticas, \"Vengadores: Doomsday\" recaudó 318,4 millones de dólares en el mundo en su primer día, con récord de preestrenos en EE.UU. (75 millones).",
+          "url": "https://www.espinof.com/estrenos/malas-criticas-no-importan-vengadores-doomsday-hace-historia-taquilla-recauda-318-millones-su-primer-dia-cines",
+          "verified": true,
+          "medios": 3,
+          "seccion": "cine"
+        },
+        {
+          "text": "El presidente De La Espriella ordenó trasladar a Sneyder Pinilla, condenado por el caso UNGRD, a la cárcel de Cómbita y aislarlo por completo.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-ordena-trasladar-a-sneyder-pinilla-condenado-por-el-caso-ungrd-a-la-carcel-de-combita-aislelo-por-completo-3610648",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "TransMilenio empezó a rodar en tres tramos de la carrera 68 en Bogotá: 4 km de carriles exclusivos y cuatro estaciones nuevas, aunque la obra completa sigue en construcción.",
+          "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Ideam reporta 53 récords de temperatura máxima en lo que va de diciembre, en 18 departamentos y Bogotá, por El Niño y el inicio de la temporada seca.",
+          "url": "https://www.elespectador.com/ambiente/en-menos-de-20-dias-colombia-ha-batido-53-records-de-temperatura-maxima-segun-el-ideam/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Uribe criticó el impuesto al patrimonio que revivió la Cámara (0,5 % a 1,5 % sobre fortunas de más de unos 4.000 millones de pesos, hasta 2030): dice que espanta la inversión.",
+          "url": "https://www.larepublica.co/economia/uribe-cuestiono-el-impuesto-a-la-riqueza-que-revivio-en-la-camara-de-representantes-4550584",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "De La Espriella le advirtió a alias Silvana Guerrero, cabecilla del ELN, que \"le espera el infierno\", tras un video en el que ella amenaza a comunidades del Catatumbo.",
+          "url": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-envia-mensaje-a-cabecilla-del-eln-le-espera-el-infierno/202653/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La Policía incautó más de 7.800 botellas de licor adulterado en una bodega de Laureles, Medellín, listas para venderse en fin de año.",
+          "url": "https://www.elcolombiano.com/inicio/incautan-mas-de-7800-botellas-de-licor-adulterado-en-medellin-MJ45082394",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La exfiscal Angélica Monsalve fue trasladada a la cárcel de máxima seguridad de Ibagué.",
+          "url": "https://www.semana.com/nacion/articulo/asi-fue-el-operativo-de-traslado-de-la-exfiscal-angelica-monsalve-a-la-prision-de-maxima-seguridad-de-ibague/202640/",
+          "medios": 7
+        },
+        {
+          "text": "La Corte Constitucional fijó límites a la reserva bancaria y precisó qué información no pueden negar los bancos a sus clientes.",
+          "url": "https://www.eltiempo.com/justicia/cortes/fraudes-bancarios-en-colombia-corte-constitucional-precisa-los-derechos-de-los-clientes-frente-a-los-bancos-3610483",
+          "medios": 5
+        },
+        {
+          "text": "De La Espriella pidió investigar a la alcaldesa de San Onofre por un altercado con policías.",
+          "url": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-pidio-investigar-a-alcaldesa-de-san-onofre-tras-polemica-con-policias-esto-se-sabe/202615/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "El juez Alexandre de Moraes redujo las penas de Fátima de Tubarão (de 17 a 11 años y medio) y de más de 40 condenados por los ataques del 8 de enero en Brasil.",
+          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-fatima-de-tubarao-de-17-anos-para-11-anos-e-6-meses/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El brasileño Gabriel Medina venció a Ewing en cuartos y se coronó tetracampeón mundial de surf de la WSL.",
+          "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El presidente de Cuba advirtió a EE.UU. que la isla \"será el infierno en la tierra\" para cualquier invasor, en medio de la presión de Washington.",
+          "url": "https://www.semana.com/mundo/articulo/presidente-de-cuba-lanza-advertencia-a-estados-unidos-sera-el-infierno-en-la-tierra-para-cualquier-invasor/202604/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Lula, molesto por la presión para nombrar ministros, arma su nuevo gobierno con guiños al centro (Trabuco, Alckmin) pero con más petistas.",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El dúo Jorge e Mateus tiene otro show cancelado en el Nordeste tras una polémica política.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/musica/2026/12/jorge-e-mateus-tem-mais-um-show-cancelado-no-nordeste-apos-polemica-politica-entenda.shtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El Gobierno de Lula publicó una medida provisoria para el acuerdo de rescate del banco BRB.",
+          "url": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Gremios empresariales dicen que aplazar la reforma tributaria ayuda a las pequeñas y medianas empresas en Brasil.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Francia desplegó 70.000 policías ante nuevas protestas por el costo de vida a pocos días de Navidad; hubo cientos de detenidos y algunas marchas prohibidas.",
+          "url": "https://www.semana.com/mundo/articulo/70000-policias-se-movilizan-en-francia-por-nuevas-protestas-a-pocos-dias-de-navidad/202634/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Rumania acusa a Rusia de atacar tres buques de carga en sus aguas del mar Negro, un país miembro de la OTAN.",
+          "url": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El vicepresidente de EE.UU., JD Vance, fue abucheado en una conferencia conservadora y respondió a quienes lo interrumpían.",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "El rey Carlos III dará por primera vez su mensaje de Navidad desde su casa de Highgrove.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "La BBC presionaría al Gobierno de Burnham para que financie el World Service, en pleno debate sobre el futuro de la licencia de TV.",
+          "url": "https://www.thetimes.com/uk/politics/article/bbc-burnham-world-service-funding-9zvgww022",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los republicanos se rebelan contra Trump por su gestión del caso Epstein y el escándalo de Nvidia.",
+          "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+          "medios": 2
+        },
+        {
+          "text": "Tres adolescentes fueron detenidos tras disturbios en un centro comercial del Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss",
+          "medios": 5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Neel Nanda, investigador de Google DeepMind, renunció y advirtió que sin controles podría ocurrir un \"Chernóbil de la IA\".",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/neel-nanda-investigador-de-google-deepmind-renuncia-y-advierte-sobre-un-posible-chernobil-de-la-ia-si-no-se-establecen-controles-a-esta-tecnologia-3610609",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "SpaceX lanza hoy el vuelo 16 de Starship e intentará por primera vez atrapar con la torre el propulsor y la nave en una misma misión.",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Microsoft confirmó que atacantes están explotando una falla de Windows en servidores que permite filtrar claves y contraseñas.",
+          "url": "https://www.infobae.com/tecno/2026/12/18/microsoft-confirmo-que-atacan-servidores-con-una-falla-de-windows-que-filtra-claves-y-contrasenas/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un análisis con la IA de Anthropic mostró la utilidad de los mandos intermedios que Jack Dorsey consideraba burocracia innecesaria.",
+          "url": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Una periodista de la BBC probó durante semanas una pulsera con IA que graba conversaciones y cuenta los riesgos para la privacidad.",
+          "url": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Microsoft fijó fecha para implementar cifrado poscuántico que proteja sus sistemas de IA.",
+          "url": "https://www.infobae.com/tecno/2026/12/19/microsoft-fija-fecha-para-implementar-cifrado-poscuantico-que-proteja-sistemas-de-la-ia/",
+          "medios": 2
+        },
+        {
+          "text": "El Financial Times eligió a Dario y Daniela Amodei, creadores de Claude, como personas del año 2026.",
+          "url": "https://www.infobae.com/tecno/2026/12/18/daniela-y-dario-amodei-los-hermanos-que-crearon-anthropic-y-claude-las-personas-del-ano-2026-segun-financial-times/",
+          "medios": 1
+        },
+        {
+          "text": "Una IA reconstruye qué le dijo Materazzi a Zidane antes del famoso cabezazo.",
+          "url": "https://www.marca.com/futbol/2026/12/19/ia-revela-le-dijo-materazzi-zidane-famoso-cabezazo.html",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Xbox anunció una película de Halo y una serie de Warcraft, con los productores de la serie de Fallout.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/vamos-a-trabajar-duro-para-hacerles-justicia-xbox-suelta-bomba-anuncia-pelicula-halo-serie-warcraft-equipo-lujo-detras",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Epic Games Store regala por 24 horas su segundo juego de Navidad, el cooperativo PlateUp.",
+          "url": "https://www.3djuegos.com/juegos/plateup/noticias/llama-a-tus-amigos-reclamen-nuevo-juego-gratis-epic-games-cooperativo-para-4-jugadores-unas-criticas-fantasticas",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Jugadores descubren que GTA 6 tiene una pantalla de muerte exclusiva para una sola misión.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Los creadores de Vampire Survivors lanzaron un nuevo juego cooperativo gratis por tiempo limitado.",
+          "url": "https://www.vidaextra.com/aventura-plataformas/ultima-locura-creadores-vampire-survivors-juego-multijugador-que-puedes-descargar-gratis-te-das-prisa",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Valve canceló su gran festival de demos de Steam y no permitirá que otras compañías organicen el suyo.",
+          "url": "https://www.3djuegos.com/pc/noticias/valve-cancelo-su-gran-festival-demos-steam-no-permitira-que-otras-companias-organicen-suyo-hay-principal-sospechoso-detras-todo-esto",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Mario ya saltaba dentro de cuadros años antes de Super Mario 64, en un juego hecho para vender muebles de IKEA.",
+          "url": "https://www.3djuegos.com/juegos/super-mario-bros/noticias/mario-saltaba-dentro-cuadros-cuando-faltaban-anos-existiese-super-mario-64-hizo-para-vender-muebles-a-ikea",
+          "medios": 1
+        },
+        {
+          "text": "Lo ocurrido en SEGA con Stranger than Heaven muestra por qué las grandes empresas no quieren que sus creativos hablen.",
+          "url": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/grandes-empresas-no-quieren-que-creativos-hablen-que-ha-ocurrido-sega-explica-bien-que",
+          "medios": 1
+        },
+        {
+          "text": "Naruto: Shadow Rising reveló su fecha en Jump Festa y Kishimoto anunció un nuevo videojuego.",
+          "url": "https://www.levelup.com/noticias/naruto-shadow-rising-revelo-su-fecha-y-su-historia-en-jump-festa-2027-masashi-kishimoto-anuncio-un-nuevo-videojuego-un-tcg-y-mas-novedades-de-la-saga/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 84 años en Los Ángeles la actriz canadiense Geneviève Bujold, nominada al Óscar por \"Ana de los mil días\" y recordada por \"Coma\" e \"Inseparables\".",
+          "url": "https://www.primicias.ec/entretenimiento/cine/murio-actriz-genevieve-bujold-cuerda-floja-coma-139834/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Timothée Chalamet usó su paso por SNL para pedir al gobierno que ponga límites a la inteligencia artificial.",
+          "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Robert Pattinson y Matt Reeves preparan, tras \"The Batman 2\", el remake de un clásico de culto de terror y ciencia ficción.",
+          "url": "https://www.espinof.com/proyectos/robert-pattinson-matt-reeves-anuncian-su-nueva-pelicula-despues-the-batman-2-remake-clasico-culto-cine-terror-ciencia-ficcion",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El autor de \"Slow Horses\" dice que Jack Lowden habría sido un gran James Bond.",
+          "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "\"Dune: Parte tres\" llega a Fortnite con el traje de Zendaya y un gusano de arena.",
+          "url": "https://www.infobae.com/tecno/2026/12/19/dune-parte-tres-llega-a-fortnite-como-tener-el-traje-de-zendaya-un-gusano-de-arena-y-mas/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Maía y Marbelle lanzan Otro Capítulo, su nueva canción navideña.",
+          "url": "https://www.elcolombiano.com/inicio/colombia-maia-marbelle-lanzan-otro-capitulo-navidad-KG45076840",
+          "medios": 1
+        },
+        {
+          "text": "Michael B. Jordan, Tina Fey y Jason Momoa interrumpieron el monólogo de Chalamet en SNL.",
+          "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
+          "medios": 2,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Once Caldas venció al América en penales en el Palogrande y ganó por primera vez la Copa BetPlay.",
+          "url": "https://www.elespectador.com/deportes/futbol-colombiano/once-caldas-entro-en-el-palmares-de-la-copa-colombia-asi-quedo-el-listado-de-campeones/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Mourinho cierra la puerta a una salida de Endrick del Real Madrid en enero: \"ahora está más cerrada todavía\".",
+          "url": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
+          "verified": true,
+          "medios": 13
+        },
+        {
+          "text": "Gakpo marcó y el Liverpool ganó para meterse en la pelea por la cima de la Premier League.",
+          "url": "https://www.marca.com/futbol/premier-league/cronica/2026/12/19/gakpo-sube-liverpool-iraola-champions.html",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "River Plate venció a Belgrano y se coronó campeón del Trofeo de Campeones en Argentina.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/river-plate-se-consagra-campeon-del-trofeo-de-campeones-487011",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Millonarios empieza a moverse en el mercado y habría ofertado por el lateral Juan Pablo Patiño, de Nacional de Uruguay.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-se-empieza-a-mover-en-el-mercado-busca-a-juan-pablo-patino-para-el-lateral-izquerdo-y-ya-habria-oferta-3610408",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Barcelona goleó 3-0 a la Real Sociedad y cierra el año con récord.",
+          "url": "https://elpais.com/deportes/futbol/2026-12-19/el-barcelona-firma-una-victoria-record-ante-la-real-sociedad-para-celebrar-el-fin-de-ano.html",
+          "medios": 5
+        },
+        {
+          "text": "Un error insólito de Donnarumma complicó al Manchester City ante el Hull City.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/video-este-fue-el-insolito-error-del-portero-del-manchester-city-gianluigi-donnarumma-contra-el-hull-city-imperdonable-3610646",
+          "medios": 9
+        },
+        {
+          "text": "La CBF publicó el calendario del Brasileirão 2027.",
+          "url": "https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/19/brasileirao-2027-cbf-divulga-tabela.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El Rotherham despidió a Alex Bruce y Steve McClaren queda como técnico interino.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
