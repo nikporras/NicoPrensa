@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-21",
+  "title": "Tiroteo tras protesta masiva de Hezbolá en Beirut",
+  "rates": {
+    "dolar": "$3.445,69",
+    "libra": "$4.424,65",
+    "real": "R$ 7,26"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Senado de EE.UU. rechaza a Nate Morris como embajador"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Lula confirma ministros para su cuarto mandato"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Violencia en protestas contra el gobierno de Israel"
+    },
+    {
+      "emoji": "💻",
+      "text": "Vacuna contra el Alzheimer despierta esperanza de cura"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic regala 1000xResist por 24 horas"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Lance Henriksen, actor de Aliens"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Tevez se despidió del fútbol junto a Messi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Dos muertos y cinco heridos en un tiroteo en el centro de Beirut cuando se dispersaba una protesta de entre 150.000 y 200.000 seguidores de Hezbolá contra el plan del gobierno libanés para desarmar al grupo.",
+          "url": "https://es.euronews.com/2026/12/20/un-tiroteo-deja-2-muertos-tras-una-protesta-masiva-de-hezbola-contra-su-desarme-en-el-cent",
+          "verified": true,
+          "medios": 12,
+          "seccion": "politica"
+        },
+        {
+          "text": "Murió a los 92 años Frankie Valli, la voz en falsete de The Four Seasons (\"Sherry\") e inspiración del musical Jersey Boys.",
+          "url": "https://es.euronews.com/2026/12/21/muere-a-los-92-anos-frankie-valli-voz-de-the-four-seasons",
+          "verified": true,
+          "medios": 10,
+          "seccion": "cine"
+        },
+        {
+          "text": "Masacre en Irra, Quinchía (Risaralda): hombres armados dispararon contra una reunión sobre la vía Manizales a Medellín y dejaron ocho muertos y cinco heridos. Es la masacre número 122 del año, según Indepaz.",
+          "url": "https://www.elcolombiano.com/colombia/masacre-en-irra-quinchia-ocho-muertos-y-cinco-heridos-en-ataque-armado-sobre-la-via-manizales-medellin-PI45090359",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "La OMS confirmó tres casos de coronavirus MERS en Urumqi (China), uno de ellos mortal. Rastrean a 367 contactos y por ahora no hay contagios secundarios.",
+          "url": "https://www.semana.com/mundo/articulo/la-oms-confirma-tres-casos-de-coronavirus-mers-en-china-incluido-un-caso-mortal-y-rastrea-a-mas-de-360-contactos/202634/",
+          "verified": true,
+          "medios": 10,
+          "seccion": "tec"
+        },
+        {
+          "text": "Ucrania volvió a atacar el puente de Crimea con más de 200 drones y misiles, y asegura que paralizó por completo el tráfico ferroviario entre Rusia y la península.",
+          "url": "https://www.semana.com/mundo/articulo/ofensiva-masiva-de-ucrania-mas-de-200-drones-y-misiles-golpean-de-nuevo-el-puente-de-crimea/202630/",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Senado de EE.UU. tumbó por 54 votos contra 44 la nominación de Nate Morris como embajador en Colombia. Siete republicanos votaron con los demócratas.",
+          "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/senado-de-estados-unidos-rechaza-a-nate-morris-como-embajador-en-colombia/202657/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La conciliación de la Ley de Rescate Fiscal ya tiene acuerdo en todo excepto en el impuesto al patrimonio, que agregó la Cámara.",
+          "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-conciliacion-congreso-senado-camara-CI45098846",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Alias Crosty, quinto capturado por el atentado contra el presidente De La Espriella en Pasto, ya está recluido en La Picota.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/alias-crosty-senalado-por-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto-ya-esta-recluido-la-picota-es-el-quinto-capturado-3610821",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Linda Palma confirmó su salida de Show Caracol después de 10 años y lamentó no haber podido despedirse al aire.",
+          "url": "https://www.semana.com/gente/articulo/me-queda-un-sinsabor-linda-palma-confirma-su-salida-de-show-caracol-tras-10-anos-y-cuenta-que-fue-lo-que-mas-le-dolio/202624/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Cali implosionó los edificios Los Laureles y Ana Pilar. Ya son 33 las estructuras demolidas tras el terremoto de agosto.",
+          "url": "https://www.eltiempo.com/colombia/cali/derriban-mediante-implosion-simultanea-los-edificios-los-laureles-y-ana-pilar-en-el-sur-de-cali-ya-son-33-estructuras-demolidas-tras-el-terremoto-3610750",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Murió el soldado profesional herido en un ataque con explosivos en Anorí, Antioquia.",
+          "url": "https://www.semana.com/nacion/articulo/murio-soldado-profesional-que-resulto-herido-en-ataque-con-explosivos-en-anori-antioquia/202613/",
+          "medios": 4
+        },
+        {
+          "text": "La expareja del senador Alex Flórez dice que él no quiere pagar la matrícula de su hijo, y él responde.",
+          "url": "https://www.elcolombiano.com/colombia/expareja-alex-florez-dice-senador-no-quiere-pagar-matricula-hijo-responde-PJ45084128",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Lula confirmó a Esther Dweck, Margareth Menezes y Luiz Marinho en el gabinete de su cuarto mandato.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El senador Tim Scott y el gobernador Ron DeSantis, ambos republicanos, cuestionaron una posible intervención militar de Trump en Cuba.",
+          "url": "https://www.elespectador.com/mundo/america/senador-y-gobernador-republicanos-cuestionan-una-intervencion-militar-de-trump-en-cuba/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El TSE de Brasil abrió una acción para investigar el uso de una flota de buses en Salvador durante la segunda vuelta. Flávio Bolsonaro y el alcalde están entre los investigados.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Dispararon contra el carro de la alcaldesa de Aracaju (Brasil). No hubo heridos.",
+          "url": "https://www.cnnbrasil.com.br/politica/prefeita-de-aracaju-diz-que-seu-carro-foi-alvo-de-tiros-nao-houve-feridos/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Marco Rubio habló sobre la inmunidad de Maduro y su juicio en una entrevista.",
+          "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/marco-rubio-sorprende-con-declaraciones-sobre-inmunidad-de-maduro-hablo-sobre-su-juicio-en-plena-entrevista/202614/",
+          "medios": 5
+        },
+        {
+          "text": "Mauro Vieira se despide de Itamaraty y dice que Brasil salió del aislamiento internacional.",
+          "url": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Hubo violencia y heridos en las protestas que convocó Netanyahu contra el nuevo gobierno de Gadi Eisenkot en Israel.",
+          "url": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "EE.UU. mató al menos a cuatro personas en un nuevo ataque contra una supuesta narcolancha en el Caribe.",
+          "url": "https://elpais.com/us/2026-12-20/al-menos-4-personas-muertas-en-un-nuevo-ataque-a-una-supuesta-narcolancha-en-el-caribe.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Senado de EE.UU. aprobó nuevos controles a la exportación de chips tras el escándalo de Nvidia en China.",
+          "url": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Reino Unido: Downing Street pidió frenar las filtraciones contra el rey Carlos por el plan de Burnham de abolir la Cámara de los Lores.",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "El Met Office emitió alertas de hielo y pronostica nieve en el Reino Unido para la semana de Navidad.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Una nueva vacuna contra la demencia despierta esperanzas de una cura para el Alzheimer, según la prensa británica.",
+          "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "OpenAI suspendió un experimento después de que sus agentes de IA se fijaran objetivos propios, entre ellos organizar una boda virtual.",
+          "url": "https://www.dw.com/es/openai-suspende-experimento-porque-agentes-organizaron-boda-virtual/a-80268704?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "SpaceX vuelve a intentar hoy el lanzamiento de Starship, después de abortar el despegue por una fuga de combustible.",
+          "url": "https://www.xataka.com/espacio/starship-vuelve-a-intentarlo-hoy-spacex-prepara-nuevo-lanzamiento-abortar-despegue-fuga-combustible",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "OpenAI dice haber resuelto el tercer problema del milenio en apenas tres meses.",
+          "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Un temporal provocó un incendio en el puerto de Gijón y dañó 320 coches eléctricos chinos que esperaban su venta.",
+          "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La NASA advierte de un fenómeno que coincidirá con Navidad y Colombia tendría un lugar privilegiado para verlo.",
+          "url": "https://www.semana.com/tecnologia/articulo/nasa-advierte-un-fenomeno-que-coincidira-con-navidad-cientificos-dicen-que-colombia-tendria-un-lugar-privilegiado-para-observarlo/202600/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Epic Games Store regala su cuarto juego navideño, 1000xResist, una aclamada joya de ciencia ficción. Solo está disponible 24 horas.",
+          "url": "https://www.3djuegos.com/juegos/1000xresist/noticias/este-juego-cuenta-96-criticas-positivas-tienes-24-horas-para-conseguirlo-gratis-regalo-epic-games-joya-ciencia-ficcion",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Irán prohibió GTA VI por violencia y desnudos, aunque hacer cumplir la medida en la era digital será difícil.",
+          "url": "https://www.infobae.com/cultura/2026/12/20/iran-prohibio-el-gta-vi-violencia-desnudez-y-el-desafio-de-hacer-cumplir-una-restriccion-en-la-era-digital/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un desarrollador indie que llevaba 5 años creando su juego quiere dejar la industria porque alguien lo clonó con ChatGPT en 20 minutos.",
+          "url": "https://www.3djuegos.com/pc/noticias/lleva-5-anos-creando-su-videojuego-alguien-ha-copiado-20-minutos-chatgpt-ahora-quiere-dejar-industria",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Nintendo estudia una forma de que los juegos ocupen menos espacio, una buena noticia para los fans del formato físico en Switch 2.",
+          "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/nintendo-tiene-idea-juegos-ocupen-podria-ser-gran-noticia-para-fans-formato-fisico-switch-2",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El nuevo God of War arrasa en las reservas de PS5 a cinco meses de su estreno.",
+          "url": "https://www.3djuegos.com/juegos/god-of-war-laufey/noticias/a-5-meses-su-estreno-nuevo-god-of-war-arrasa-reservas-ps5-xbox-tambien-tiene-dos-motivos-para-celebrar",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Valve arregló una función de Steam que pedía internet sin sentido, buena noticia para los PC portátiles.",
+          "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles",
+          "medios": 1
+        },
+        {
+          "text": "Primeras impresiones de la demo de EXODUS, un juego en una estación espacial.",
+          "url": "https://www.3djuegos.com/juegos/exodus-2027/noticias/he-pasado-hora-estacion-espacial-dos-desconocidos-no-ha-estado-mal-demo-exodus-echo-a-mi-tripulacion-mass-effect",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 86 años Lance Henriksen, el androide Bishop de Aliens y protagonista de la serie Millennium.",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Avengers: Doomsday superó a Spider-Man: Brand New Day y logró el mejor estreno de la historia en los cines de EE.UU.",
+          "url": "https://www.espinof.com/estrenos/oficial-vengadores-doomsday-supera-a-spider-man-brand-new-day-consigue-mejor-estreno-historia-cines-estados-unidos",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Ray Gunn, la nueva película animada de Brad Bird, ya está en Netflix: un noir de colores brillantes.",
+          "url": "https://hipertextual.com/cine-television/3-razones-para-ver-ray-gunn-de-netflix-la-nueva-pelicula-de-animacion-de-brad-bird/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La actriz y cantante Lady Noriega denunció irregularidades en Sayco con las regalías de Pasión de Gavilanes y pidió una auditoría.",
+          "url": "https://www.semana.com/politica/articulo/la-cantante-y-actriz-lady-noriega-revela-grave-denuncia-contra-sayco-y-pide-a-de-la-espriella-auditar-me-siento-defraudada/202613/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La actuación de Steps en el Royal Variety Performance de la BBC dio de qué hablar en el Reino Unido.",
+          "url": "https://www.mirror.co.uk/tv/tv-news/steps-routine-royal-variety-performance-37997516",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Peter Jackson cambió el final de El señor de los anillos respecto a la novela de Tolkien.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000237895/",
+          "medios": 2
+        },
+        {
+          "text": "Robert De Niro contó su rutina matutina a los 83 años.",
+          "url": "https://www.espinof.com/actores-y-actrices/robert-niro-a-83-anos-me-levanto-a-5-manana-desayuno-cafe-solo-zumo-naranja-huevos-pan-integral",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Carlos Tevez se despidió del fútbol en un partido rodeado de Messi, Buffon y los ídolos de Boca.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/asi-fue-la-despedida-de-leyenda-de-carlos-tevez-dijo-adios-al-futbol-rodeado-por-lionel-messi-buffon-y-los-idolos-de-boca-3610823",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "El Arsenal venció al Manchester United y lo hunde en la Premier League.",
+          "url": "https://www.winsports.co/futbol-internacional/noticias/arsenal-hunde-a-manchester-united-en-la-premier-league-487118",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "La Dimayor anunció la fecha y la hora del sorteo del calendario de la Liga BetPlay 2027.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-anuncia-fecha-y-hora-del-sorteo-del-fixture-de-la-liga-betplay-2027-hinchas-y-equipos-en-expectativa-3610819",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Teófilo Gutiérrez se despidió en el Metropolitano con el Pibe Valderrama y carnaval, y hasta le anularon un gol en su propio homenaje.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/asi-fue-la-despedida-de-teofilo-gutierrez-le-anularon-un-gol-en-su-propio-homenaje-el-pibe-lo-acompano-y-el-carnaval-se-tomo-el-supermetro-3610736",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Se aprieta la Premier: el City presiona al Arsenal y el Liverpool se mete en la pelea.",
+          "url": "https://www.semana.com/deportes/articulo/la-tabla-de-la-premier-league-se-aprieta-city-presiona-al-arsenal-y-liverpool-se-une-a-la-fiesta/202611/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Rafael Santos Borré habló de su futuro en River y no descarta volver al fútbol colombiano.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/rafael-santos-borre-hablo-de-su-futuro-en-river-plate-y-dejo-abierta-la-posibilidad-de-continuar-en-el-club-3610769",
+          "medios": 5
+        },
+        {
+          "text": "Rodrigo Contreras se queda en Millonarios y envió un emotivo mensaje a los hinchas.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/rodrigo-contreras-envio-un-emotivo-mensaje-a-los-hinchas-de-millonarios-487130",
+          "medios": 5
+        },
+        {
+          "text": "David González habría definido su futuro en el América de Cali.",
+          "url": "https://www.semana.com/deportes/articulo/david-gonzalez-habria-definido-su-futuro-en-america-de-cali-reportan-la-decision-del-dt/202616/",
+          "medios": 5
+        },
+        {
+          "text": "El Real Madrid goleó 3-0 al Deportivo con Mbappé como figura.",
+          "url": "https://elpais.com/deportes/futbol/2026-12-20/un-madrid-redondo-festeja-con-mbappe-derrotando-al-deportivo.html",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
