@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-22",
+  "title": "Catherine Pollard, primera mujer al frente de la ONU",
+  "rates": {
+    "dolar": "$3.405,82",
+    "libra": "$4.384,41",
+    "real": "R$ 7,19"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Bus atrapado en combates con disidencias en Cauca"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Acusan a Trump de conspirar para atacar Cuba"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Eisenkot se reúne hoy con Trump"
+    },
+    {
+      "emoji": "💻",
+      "text": "Gmail eliminará funciones de cuentas externas en 2027"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic regala su quinto juego navideño"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Richard Portnow, actor de Los Soprano"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Aston Villa vence al Chelsea con doblete de Alysson"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "El Consejo de Seguridad recomendó a la guyanesa Catherine Pollard como secretaria general interina de la ONU por dos meses, para salir del bloqueo en la sucesión. Sería la primera mujer en dirigir la organización.",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-catherine-pollard-una-guyanesa-recomendada-como-secretaria-general-interina-por-el-consejo-de-seguridad-de-la-onu",
+          "verified": true,
+          "medios": 9,
+          "seccion": "politica"
+        },
+        {
+          "text": "El juez del Supremo de Brasil André Mendonça abrió una investigación contra el presidente de la Cámara de Diputados, Hugo Motta, por el escándalo del Banco Master.",
+          "url": "https://www.cnnbrasil.com.br/politica/mendonca-autoriza-inquerito-contra-hugo-motta-no-caso-master/",
+          "verified": true,
+          "medios": 8,
+          "lang": "pt",
+          "seccion": "latam"
+        },
+        {
+          "text": "SpaceX atrapó en el aire el propulsor de Starship con los brazos de la torre en su vuelo 16, y la nave puso en órbita 24 satélites Starlink.",
+          "url": "https://es.euronews.com/2026/12/22/spacex-captura-en-vuelo-el-booster-de-starship-y-avanza-hacia-la-reutilizacion-total",
+          "verified": true,
+          "medios": 7,
+          "seccion": "tec"
+        },
+        {
+          "text": "El exconcejal británico Philip Young fue condenado a cadena perpetua por drogar y violar a su exmujer, Joanne, y ofrecerla a otros cinco hombres. El caso ya es llamado el \"Pelicot británico\".",
+          "url": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
+          "verified": true,
+          "medios": 4,
+          "seccion": "politica"
+        },
+        {
+          "text": "El español Roberto Martínez, exseleccionador de Portugal, es el nuevo técnico de la selección de Estados Unidos.",
+          "url": "https://www.marca.com/futbol/2026/12/21/roberto-martinez-nuevo-seleccionador-estados-unidos.html",
+          "verified": true,
+          "medios": 7,
+          "seccion": "futbol"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Un bus intermunicipal que iba hacia Páez quedó atrapado en medio de combates entre el Ejército y disidencias de las Farc en Silvia, Cauca. No se reportaron heridos.",
+          "url": "https://www.elcolombiano.com/colombia/bus-atrapado-combates-ejercito-disidencias-farc-cauca-FD45137727",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Congreso aprobó la Ley de Rescate Económico: los carros eléctricos e híbridos pasarán del 5 % al 19 % de IVA desde 2028, mientras las motos y patinetas eléctricas quedan exentas. Falta la sanción presidencial.",
+          "url": "https://www.elcolombiano.com/colombia/carros-electricos-pagaran-iva-y-motos-patinetas-electricas-se-salvan-JD45136834",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Un soldado murió y otro quedó herido por un ataque con explosivos contra una patrulla en la vía Saravena, Arauca.",
+          "url": "https://www.semana.com/nacion/articulo/un-soldado-muerto-y-otro-herido-tras-ataque-con-explosivo-a-patrulla-del-ejercito-en-la-via-arauquita-saravena-en-arauca/202621/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El presidente De La Espriella sacó al contraalmirante John Henry Ruiz de la jefatura de la Casa Militar. Lo reemplaza el contraalmirante Jairo Orobio.",
+          "url": "https://www.semana.com/politica/articulo/cambios-en-la-casa-militar-abelardo-de-la-espriella-ordeno-salida-del-contraalmirante-john-henry-ruiz-ya-tiene-su-reemplazo/202657/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Cancillería estudia pagar el regreso de 85 colombianos, 54 de ellos menores, varados en Foz de Iguazú (Brasil) por una presunta estafa de una agencia de viajes.",
+          "url": "https://www.eltiempo.com/mundo/latinoamerica/cancilleria-evalua-ayuda-economica-para-el-retorno-de-85-colombianos-varados-en-foz-de-iguazu-brasil-por-presunta-estafa-de-una-agencia-de-viajes-3611119",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "De La Espriella dio una semana a la Fuerza Pública para acabar con la minería ilegal en La Mojana.",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-dio-una-orden-contundente-a-la-fuerza-publica-para-enfrentar-la-mineria-ilegal-en-la-mojana-no-repito/202643/",
+          "medios": 4
+        },
+        {
+          "text": "Colombia tendrá arancel cero para 16 líneas de productos industriales en El Salvador.",
+          "url": "https://www.larepublica.co/economia/colombia-tendra-arancel-cero-para-16-lineas-de-productos-industriales-en-el-salvador-4551988",
+          "medios": 4
+        },
+        {
+          "text": "La Fiscalía expidió una nueva orden de captura contra Papá Pitufo y reveló detalles de su red de lavado.",
+          "url": "https://www.elcolombiano.com/colombia/fiscalia-nueva-orden-captura-contra-papa-pitufo-KA45109553",
+          "medios": 5
+        },
+        {
+          "text": "Los tenderos quedan con más impuestos tras la aprobación de la reforma.",
+          "url": "https://www.elcolombiano.com/inicio/ley-rescate-economico-impuestos-comercio-tiendas-barrio-fenalco-ND45137280",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Acusan a Trump de \"conspirar\" para lanzar una operación militar en Cuba, mientras México y China rechazan cualquier intervención.",
+          "url": "https://www.dw.com/es/acusan-a-trump-de-conspirar-para-lanzar-operación-militar-en-cuba/a-80273351?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Brasil: el juez Luiz Fux votó contra la propuesta de Gilmar Mendes para impedir que un ministro del Supremo anule decisiones individuales de un colega, y el juicio quedó suspendido.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/21/fux-voto-decisoes-individuais-stf.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil: el juez Dias Toffoli avaló aplazar la reforma tributaria al 1 de marzo de 2027. La decisión pasa ahora al pleno del Supremo.",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Los indígenas brasileños herederos del cacique Raoni se dicen frustrados con Lula por las promesas incumplidas sobre sus territorios.",
+          "url": "https://elpais.com/america/2026-12-21/los-indigenas-brasilenos-herederos-del-cacique-raoni-frustrados-con-lula.html",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Militares de EE.UU. hacen ejercicios cerca de la base de Guantánamo en medio de la tensión con Cuba.",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/22/militares-dos-eua-realizam-exercicios-perto-da-baia-de-guantanamo-em-cuba.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "México y China condenan las amenazas de Estados Unidos contra Cuba.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mexico-e-china-condenam-ameacas-dos-eua-a-cuba.shtml",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Marco Rubio dice que un cambio en Cuba impulsado por EE.UU. no ocurrirá de la noche a la mañana.",
+          "url": "https://www.lanacion.com.ar/estados-unidos/washington/marco-rubio-sobre-un-posible-cambio-en-cuba-por-parte-de-eeuu-no-va-a-ocurrir-de-la-noche-a-la-nid20122026/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "El primer ministro israelí Gadi Eisenkot se reúne este martes con Trump en Mar-a-Lago, en su primer encuentro tras la salida de Netanyahu. Irán encabeza la agenda.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/22/eisenkot-se-reune-por-primera-vez-con-trump-para-abrir-una-nueva-etapa-en-la-relacion-entre-israel-y-eeuu-tras-la-salida-de-netanyahu/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Congreso de EE.UU. aprobó las restricciones a la exportación de chips de IA tras el escándalo de Nvidia. La ley pasa a la firma del presidente.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Académicos británicos advierten que las nuevas reglas migratorias de Shabana Mahmood amenazan el futuro de la ciencia en el Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "La Universidad de Cambridge pidió a su canciller, Chris Smith, que se aparte de todas sus funciones oficiales mientras se investigan acusaciones de acoso.",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Seis de cada diez personas sin techo en Inglaterra recibieron el mes pasado una salida de la calle con el plan del primer ministro Andy Burnham.",
+          "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Es oficial: desde 2027 Gmail eliminará las funciones para enviar y recibir correo de cuentas externas.",
+          "url": "https://www.xataka.com/aplicaciones/oficial-gmail-cambia-normas-2027-eliminara-funciones-para-enviar-recibir-correos-cuentas-externas",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Singapur nombró un inspector para investigar a Megaspeed y otras tres empresas por desviar chips de Nvidia a China.",
+          "url": "https://www.infobae.com/tecno/2026/12/21/singapur-designo-un-inspector-para-investigar-a-megaspeed-y-otras-tres-empresas-por-el-desvio-de-chips-de-nvidia-a-china/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Satya Nadella, CEO de Microsoft, alerta de que los agentes de IA han abaratado los ciberataques avanzados.",
+          "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Anthropic limita a Claude para que no ayude a crear modelos de IA de la competencia, mientras sus modelos internos sí pueden hacerlo, y la acusan de frenar a sus rivales.",
+          "url": "https://www.xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "La IA, el fenómeno de El Niño y los conflictos globales aparecen entre las claves que moverán la economía en 2027.",
+          "url": "https://www.elcolombiano.com/inicio/economia-2027-ia-el-nino-conflictos-globales-cambio-rumbo-MB45118730",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Musk y SpaceX donan 20.000 millones de dólares a las cuentas de inversión para niños creadas por Trump.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/musk-e-spacex-doam-us-20-bilhoes-a-contas-de-investimento-criadas-por-trump-para-criancas.shtml",
+          "medios": 1,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "La Epic Games Store abre la semana de Navidad con su quinto juego gratis por 24 horas.",
+          "url": "https://generacionxbox.com/la-epic-games-store-estrena-la-semana-de-navidad-con-su-quinto-juego-gratis-por-24-horas/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Steam suma cuatro juegos gratis antes de Navidad, de rol, estrategia y terror.",
+          "url": "https://generacionxbox.com/steam-suma-4-nuevos-juegos-gratis-antes-de-navidad-con-rol-estrategia-y-terror/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Un juez se puso del lado de Sony en una demanda colectiva de jugadores contra PlayStation.",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El port no oficial más avanzado de GTA VI no apunta a Windows, sino a Linux y a las consolas portátiles.",
+          "url": "https://www.xataka.com/videojuegos/port-no-oficial-gta-vi-avanzado-no-esta-hecho-para-windows-apunta-a-linux-a-consolas-portatiles",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Un actor de Avengers: Doomsday contó que es gamer y que jugó GTA 6 meses antes del lanzamiento gracias a PlayStation.",
+          "url": "https://www.levelup.com/en/news/avengers-doomsday-star-reveals-hes-a-gamer-and-that-he-played-gta-6-months-early-thanks-to-playstation/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El robo de cuentas de PlayStation Network continúa y los jugadores sospechan del soporte de Sony.",
+          "url": "https://www.levelup.com/noticias/el-robo-de-cuentas-de-playstation-network-continua-y-los-jugadores-creen-que-el-equipo-de-soporte-de-sony-es-quien-ayuda-a-los-hackers/",
+          "medios": 1
+        },
+        {
+          "text": "El remake de Star Wars: KOTOR hará realidad algunas ideas que los fans imaginaron durante 20 años.",
+          "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 79 años Richard Portnow, el abogado Mel Melvoin de Los Soprano, también recordado por Good Morning, Vietnam y Barton Fink.",
+          "url": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
+          "verified": true,
+          "medios": 12,
+          "lang": "en"
+        },
+        {
+          "text": "La creadora de contenido Pautips ganó MasterChef Celebrity Colombia 2026.",
+          "url": "https://www.elcolombiano.com/inicio/pautips-creadora-contenido-ganadora-masterchef-celebrity-2026-CA45103441",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Vengadores: Doomsday bate el récord histórico de taquilla global en su estreno, pese a las malas críticas.",
+          "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "David Corenswet promete que Man of Tomorrow, la secuela de Superman, será mejor porque James Gunn tendrá menos limitaciones.",
+          "url": "https://www.espinof.com/proyectos/david-corenswet-promete-secuela-superman-mejor-james-gunn-no-tuvo-limitaciones-que-tuvo-primera-man-of-tomorrow",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La nueva película de One Piece, centrada en God Valley, muestra su primer vistazo y llegará a cines el próximo verano.",
+          "url": "https://www.espinof.com/anime/nueva-pelicula-one-piece-desvela-su-primer-vistazo-viene-sorpresas-eiichiro-oda-no-ha-contado-todo-que-ocurrio-god-valley",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los hermanos Russo daban órdenes contradictorias al reparto de Vengadores: Doomsday.",
+          "url": "https://www.vidaextra.com/cine/hermanos-russo-daban-ordenes-contradictorias-al-reparto-vengadores-doomsday-no-le-hagas-caso-hazlo-asi",
+          "medios": 1
+        },
+        {
+          "text": "Los cinco mayores estrenos de la historia del cine ya son todos de Marvel.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000238223/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Aston Villa venció al Chelsea con un doblete de Alysson, en una tarde marcada por el VAR.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/aston-villa-aprovecho-el-doblete-de-alysson-y-dejo-al-chelsea-sin-respuestas-en-una-tarde-marcada-por-el-var-3611091",
+          "verified": true,
+          "medios": 11
+        },
+        {
+          "text": "Ya hay calendario de la Liga BetPlay 2027-I: abrirá con Santa Fe vs. Junior en la primera fecha.",
+          "url": "https://colombia.as.com/futbol/liga-betplay-2027-i-asi-se-jugara-la-primera-fecha-f202612-n/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "La FIFA sancionó al Boyacá Chicó por manipulación de partidos.",
+          "url": "https://colombia.as.com/futbol/fifa-sanciona-a-boyaca-chico-por-manipulacion-de-partidos-f202612-n/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Dayro Moreno, campeón con Once Caldas, reveló que estuvo cerca de fichar por el Real Madrid.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/dayro-moreno-revelo-el-acercamiento-que-tuvo-con-real-madrid-487245",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Neymar renovó con el Santos hasta finales de 2027.",
+          "url": "https://www.marca.com/futbol/2026/12/22/neymar-renueva-santos.html",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Nelson Deossa marcó un golazo con el Betis, que perdió ante el Athletic en Bilbao.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/nelson-deossa-marco-un-golazo-con-betis-ante-athletic-club-pero-el-equipo-de-manuel-pellegrini-termino-perdiendo-en-bilbao-3611063",
+          "medios": 5
+        },
+        {
+          "text": "Luis Díaz compartió con los niños de su fundación en Barranquilla e hizo balance de su año.",
+          "url": "https://www.elcolombiano.com/inicio/luis-diaz-barranquilla-declaraciones-fin-de-ano-bayern-munich-fundacion-AC45122332",
+          "medios": 5
+        },
+        {
+          "text": "Corinthians y Yuri Alberto cerraron un acuerdo para terminar su pelea judicial.",
+          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/20/corinthians-e-yuri-alberto-fecham-acordo-para-encerrar-briga-judicial.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "David González dijo que la rueda de prensa tras perder la final de la Copa BetPlay no debería existir.",
+          "url": "https://www.marca.com/co/2026/12/20/david-gonzalez-explota-perder-final-copa-betplay-2026-rueda-prensa-deberia-exisitir.html",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
