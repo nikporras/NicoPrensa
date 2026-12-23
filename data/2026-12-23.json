@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-23",
+  "title": "Muere Clint Eastwood a los 96 años",
+  "rates": {
+    "dolar": "$3.472,70",
+    "libra": "$4.399,11",
+    "real": "R$ 7,22"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Abatido alias Doble Cero en bombardeo en Guainía"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Policía Federal investiga a Flávio Bolsonaro por lavado"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Trump acusa a Netanyahu de sabotear a Eisenkot"
+    },
+    {
+      "emoji": "💻",
+      "text": "SpaceX recupera completo el Starship por primera vez"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Nintendo estrena el primer tráiler de la película de Zelda"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Jumanji: mundo abierto llega a los cines"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Mackalister Silva se despide de Millonarios"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Murió Clint Eastwood a los 96 años en su casa de Carmel, California. Leyenda de los westerns y de Harry el Sucio, ganó el Óscar a mejor director por Los imperdonables.",
+          "url": "https://www.semana.com/gente/articulo/luto-en-hollywood-murio-clint-eastwood-a-los-96-anos-en-su-casa-de-california/202636/",
+          "verified": true,
+          "medios": 13,
+          "seccion": "cine"
+        },
+        {
+          "text": "La justicia argentina condenó a seis miembros del equipo médico de Diego Maradona por su muerte, con penas de hasta 10 años de prisión.",
+          "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 11,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en cinco días, causados por lluvias intensas ligadas a El Niño.",
+          "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "seccion": "latam"
+        },
+        {
+          "text": "Tras reunirse con el nuevo primer ministro israelí, Gadi Eisenkot, Trump dijo que EE.UU. e Israel no tienen \"planes inmediatos\" de volver a atacar Irán.",
+          "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "El Tribunal Supremo de España confirmó la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso.",
+          "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "futbol"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Murió en un bombardeo en Barrancominas, Guainía, alias Doble Cero, jefe militar de la Segunda Marquetalia de Iván Márquez. Lo señalaban por planear el atentado contra Miguel Uribe Turbay.",
+          "url": "https://www.elcolombiano.com/colombia/abatieron-alias-doble-cero-jefe-militar-disidencias-farc-muere-bombardeo-guainia-golpe-ivan-marquez-GI45180116",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El presidente De La Espriella confirmó la muerte de alias Óscar Barreto, jefe del frente 57 de la Segunda Marquetalia, en el Valle del Cauca.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/presidente-abelardo-de-la-espriella-confirmo-la-muerte-de-alias-oscar-barreto-jefe-del-frente-57-de-la-segunda-marquetalia-en-el-valle-del-cauca-3611374",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El alcalde de Sincelejo, Yahir Acuña, no aceptó los cargos de peculado, fraude procesal y contratación irregular por convenios de más de 6.000 millones con los bomberos.",
+          "url": "https://www.elespectador.com/judicial/yahir-acuna-alcalde-de-sincelejo-no-acepto-los-cargos-que-le-imputo-la-fiscalia/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Centro Democrático expulsó a Abdul Mauricio Harb, \"el Señor de los Anillos\", tras aparecer en una investigación por narcotráfico ligada a alias Papá Pitufo.",
+          "url": "https://www.infobae.com/colombia/2026/12/22/centro-democratico-expulso-a-abdul-mauricio-harb-gomez-tras-aparecer-en-la-investigacion-contra-alias-papa-pitufo/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Petro llamó \"mentirota\" el testimonio de Angie Rodríguez, que dijo que él estaba en mal estado el día del atentado a Miguel Uribe. Asegura que ese día presidió un consejo de seguridad.",
+          "url": "https://www.semana.com/politica/articulo/que-mentirota-petro-respondio-a-angie-rodriguez-y-dijo-que-hacia-el-dia-de-la-muerte-de-miguel-uribe-turbay/202650/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La SuperFinanciera publicó su propuesta de tarifas del SOAT para 2027.",
+          "url": "https://www.elcolombiano.com/colombia/cuanto-subira-soat-2027-asi-quedarian-nuevas-tarifas-publicacion-propuesta-superfinanciera-DI45189039",
+          "medios": 5
+        },
+        {
+          "text": "El vicepresidente José Manuel Restrepo representará a Colombia en el Escudo de las Américas.",
+          "url": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-designa-al-vicepresidente-jose-manuel-restrepo-para-representar-a-colombia-en-el-escudo-de-las-americas-3611290",
+          "medios": 6
+        },
+        {
+          "text": "Tras combates con disidencias en Silvia, Cauca, el Ejército incautó 3,3 toneladas de marihuana.",
+          "url": "https://www.semana.com/nacion/cali/articulo/tras-fuertes-combates-con-las-disidencias-en-silvia-cauca-ejercito-incauta-33-toneladas-de-marihuana-estos-son-los-detalles/202601/",
+          "medios": 5
+        },
+        {
+          "text": "Migración Colombia expulsó a otros 80 venezolanos.",
+          "url": "https://www.elcolombiano.com/colombia/migracion-colombia-expulsa-80-venezolanos-de-colombia-HG45160061",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "La Policía Federal de Brasil allanó y abrió investigación contra el senador Flávio Bolsonaro por presunto lavado de dinero ligado a plataformas de apuestas.",
+          "url": "https://es.euronews.com/2026/12/22/flavio-bolsonaro-investigado-por-la-policia-federal-brasilena",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Brasil y EE.UU. normalizan su relación diplomática: Lula acepta al embajador de Trump y Washington devuelve la visa a la embajadora brasileña.",
+          "url": "https://www.dw.com/es/brasil-anuncia-una-regularización-diplomática-con-estados-unidos/a-80282690?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Chile: la Fiscalía cita a la minera Anglo American por contaminar el río Mapocho, el principal de Santiago.",
+          "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Cuba hizo una exhibición militar ante las amenazas de Estados Unidos, como lo hizo Maduro en su momento.",
+          "url": "https://www.elcolombiano.com/inicio/cuba-muestra-fuerzas-militares-como-maduro-amenazas-estados-unidos-MG45162961",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Trabuco podría anunciar este miércoles el equipo del Ministerio de Hacienda de Brasil.",
+          "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/22/trabuco-deve-anunciar-equipe-do-ministerio-da-fazenda-na-quarta.ghtml",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Goiás confirma su primera muerte por mpox y Brasil llega a seis fallecidos.",
+          "url": "https://www.cnnbrasil.com.br/saude/goias-confirma-a-primeira-morte-por-mpox-e-brasil-ja-chega-a-6-obitos/",
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Marcos Pereira dice que rechazó ser ministro de Lula por respeto al votante de centroderecha.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Antes de recibir a Eisenkot, Trump acusó a Netanyahu de intentar sabotear al nuevo gobierno de Israel.",
+          "url": "https://www.semana.com/mundo/articulo/donald-trump-arremetio-contra-netanyahu-y-lo-acuso-de-intentar-sabotear-al-nuevo-gobierno-de-israel/202626/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "China amenaza con represalias tras la aprobación en el Congreso de EE.UU. de restricciones a la exportación de chips de IA.",
+          "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Serbia elevó a 20 los muertos por las explosiones en la fábrica de municiones de Barič. Hay más de 1.700 heridos.",
+          "url": "https://es.euronews.com/2026/12/22/serbia-eleva-a-20-los-muertos-por-las-explosiones-en-una-fabrica-de-municiones",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Un sismo de 4,7 volvió a sacudir Granada y parte de Málaga. Andalucía activó la fase de preemergencia, sin daños graves por ahora.",
+          "url": "https://www.xataka.com/ecologia-y-naturaleza/fuerte-terremoto-4-5-escala-richter-vuelve-a-sacudir-granada-parte-malaga",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La BBC revela cómo Trump compró por 25 millones de dólares un edificio de la Cruz Roja estadounidense.",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La policía británica busca a un séptimo sospechoso en el caso de Joanne Young.",
+          "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "SpaceX recuperó por primera vez las dos partes del Starship: tras el propulsor, también atrapó la nave en su base de Texas.",
+          "url": "https://es.euronews.com/2026/12/22/spacex-hace-historia-capturar-completo-cohete-orbital-starship-primera-vez-base-texas-eeuu",
+          "verified": true,
+          "medios": 17
+        },
+        {
+          "text": "La NASA programó caminatas espaciales de emergencia en la Estación Espacial por un problema en el sistema térmico.",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Jensen Huang, CEO de Nvidia, pidió perdón a sus empleados tras un escándalo de infidelidad.",
+          "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/jensen-huang-ceo-de-nvidia-busca-el-perdon-de-sus-empleados-tras-escandalo-de-infidelidad-trabajare-incansablemente-para-recuperar-su-confianza-3611147",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "YouTube ya funciona en Android Auto en algunos coches compatibles.",
+          "url": "https://www.xataka.com/aplicaciones/youtube-funciona-android-auto-que-coches-compatibles-como-comprobar-tu-movil-sirve",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Científicos suizos crean madera que brilla en la oscuridad gracias a un hongo bioluminiscente.",
+          "url": "https://www.infobae.com/america/ciencia-america/2026/12/22/asi-es-la-madera-que-brilla-en-la-oscuridad-el-desarrollo-de-cientificos-suizos-con-un-hongo-bioluminiscente/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Revelan una vulnerabilidad crítica en un router de Movistar y O2 tras ignorarse un aviso.",
+          "url": "https://www.3djuegos.com/tecnologia/noticias/fallo-critico-uno-routers-movistar-o2-se-ignoro-aviso-ahora-se-ha-desvelado-vulnerabilidad-importante",
+          "medios": 6
+        },
+        {
+          "text": "Una pasajera en Medellín se asustó con la conducción asistida de un Tesla.",
+          "url": "https://www.elcolombiano.com/inicio/pasajera-medellin-se-asusta-conduccion-asistida-tesla-manejas-vos-PH45172269",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Nintendo publicó el primer tráiler oficial de la película de acción real de The Legend of Zelda.",
+          "url": "https://www.xataka.com/cine-y-tv/nintendo-muestra-primer-trailer-oficial-pelicula-the-legend-of-zelda",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Xbox Live sufrió una caída global que impidió iniciar sesión y jugar en línea.",
+          "url": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La FTC de EE.UU. demandó a Roblox por supuestamente engañar a los padres sobre la seguridad infantil.",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Más de un mes después de su lanzamiento, solo el 11 % de los jugadores ha terminado GTA 6.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/mes-despues-su-lanzamiento-solo-11-jugadores-ha-completado-gta-6-estadisticas-muestran-enorme-escala-mundo-abierto-rockstar",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Epic Games regala Dungeon Clawler como su sexto juego gratis de Navidad, solo por 24 horas.",
+          "url": "https://www.3djuegos.com/pc/noticias/se-te-da-bien-conseguir-premios-maquinas-gancho-nuevo-juego-gratis-epic-games-para-ti-date-prisa-quieres-hacerte-dungeon-clawler",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La PlayStation Store regala tres juegos para PS5 y PS4 sin necesidad de PS Plus.",
+          "url": "https://www.levelup.com/noticias/la-playstation-store-esta-regalando-3-juegos-para-ps5-y-ps4-y-puedes-conseguirlos-gratis-sin-la-necesidad-de-tener-ps-plus/",
+          "medios": 6
+        },
+        {
+          "text": "IO Interactive dice que el Bond de Pattinson no cambia nada en 007 First Light.",
+          "url": "https://www.3djuegos.com/juegos/007-first-light/noticias/robert-pattinson-nuevo-james-bond-eso-no-altera-nada-para-autores-007-first-light-io-interactive-tiene-ideas-muy-claras",
+          "medios": 2
+        },
+        {
+          "text": "Una patente de Sony muestra mandos de PlayStation con latencia casi imperceptible.",
+          "url": "https://www.levelup.com/noticias/patente-de-sony-da-un-vistazo-al-futuro-de-los-controles-de-playstation-y-su-tecnologia-para-hacer-imperceptible-la-latencia/",
+          "medios": 2
+        },
+        {
+          "text": "Sony fijó diciembre de 2027 como último plazo para pedir juegos físicos de PlayStation.",
+          "url": "https://www.infobae.com/tecno/2026/12/22/sony-fijo-diciembre-de-2027-como-ultimo-plazo-para-pedir-juegos-fisicos-de-playstation/",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Jumanji: mundo abierto, con Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan, llega a los cines.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000238372/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El final de Emily en París y la serie de Harry Potter, entre los estrenos de streaming de esta semana de Navidad.",
+          "url": "https://elpais.com/television/series/2026-12-21/el-final-de-emily-en-paris-harry-potter-y-las-series-que-se-estrenan-esta-semana-de-navidad.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Marvel Studios deja ver qué superhéroes estarán en Avengers: Secret Wars con un cambio en todas sus redes sociales.",
+          "url": "https://www.vidaextra.com/cine/marvel-studios-deja-caer-superheroes-que-veremos-secret-wars-cambio-generalizado-redes-sociales-ucm",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Britney Spears salió en defensa de Justin Timberlake y pidió que lo dejen en paz.",
+          "url": "https://www.espinof.com/corazon/britney-spears-sale-defensa-justin-timberlake-pide-que-dejen-paz-que-dejen-odiarle",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un actor de Pasión de Gavilanes que limpiaba casas en EE.UU. volvió a la televisión tras cinco años.",
+          "url": "https://www.infobae.com/colombia/2026/12/22/actor-de-pasion-de-gavilanes-que-se-dedico-a-limpiar-casas-en-estados-unidos-volvio-a-la-television-tras-cinco-anos-de-ausencia-como-volver-a-casa/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La campaña de marketing de Avengers: Doomsday bate récords.",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Piers Morgan dice que John Wayne se disculpó por sus comentarios racistas, pero su biógrafo lo niega.",
+          "url": "https://www.yahoo.com/news/us/articles/piers-morgan-says-john-wayne-221922311.html",
+          "medios": 3,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Millonarios anunció la salida de Mackalister Silva, uno de los ídolos recientes del club.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/adios-a-un-historico-millonarios-anuncio-la-salida-de-mackalister-silva-487473",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El América de Cali se queda sin portero titular: el brasileño Jean Fernandes se va del club.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/america-de-cali-se-quedo-sin-portero-titular-confirmada-la-partida-del-brasileno-jean-fernandes-3611346",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La Lazio de Gattuso venció al Inter en la final y ganó su sexta Supercopa de Italia.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/lazio-vencio-al-inter-de-milan-en-una-emocionante-final-y-conquisto-su-sexta-supercopa-de-italia-3611338",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Bayern Múnich buscaría fichar a un argentino por 100 millones para juntarlo con Luis Díaz.",
+          "url": "https://www.semana.com/deportes/articulo/bayern-munich-juntaria-a-un-argentino-con-luis-diaz-filtran-fichaje-estelar-por-100-millones/202614/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Franco Fagúndez, figura de Santa Fe, entra en el radar de Atlético Nacional.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/franco-fagundez-podria-salir-de-santa-fe-y-llegar-a-atletico-nacional-487515",
+          "verified": true,
+          "medios": 8
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Boyacá Chicó analiza qué viene tras la dura sanción de la FIFA por amaño de partidos.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/que-viene-para-boyaca-chico-tras-dura-sancion-de-fifa-por-amano-de-partidos-3611386",
+          "medios": 7
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
