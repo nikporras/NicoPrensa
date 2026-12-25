@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-25",
+  "title": "Trump rebaja las expectativas de una intervención militar en Cuba",
+  "rates": {
+    "dolar": "$3.386,60",
+    "libra": "$4.365,37",
+    "real": "R$ 7,24"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "De La Espriella sanciona la Ley de Rescate"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Fiscalía pide sacar a Mendonça del caso Master"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "León XIV pide servir a la humanidad herida"
+    },
+    {
+      "emoji": "💻",
+      "text": "Sam Altman pide una agencia federal de IA"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Roblox pagará 75 millones de dólares en Texas"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Hoy se estrena la serie de Harry Potter"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Harold Santiago Mosquera vuelve a Santa Fe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Trump rebajó las expectativas de una operación militar en Cuba y subrayó que la isla \"no tiene petróleo\", aunque dijo que decidirá en las próximas semanas.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo",
+          "verified": true,
+          "medios": 7,
+          "seccion": "latam"
+        },
+        {
+          "text": "Trump aseguró que firmará la ley que restringe la venta de chips de inteligencia artificial a China, pese al riesgo de represalias de Pekín.",
+          "url": "https://elpais.com/us/2026-12-24/trump-asegura-que-firmara-la-ley-que-restringe-el-comercio-de-chips-para-inteligencia-artificial-con-china.html",
+          "verified": true,
+          "medios": 10,
+          "seccion": "tec"
+        },
+        {
+          "text": "Zelenski y líderes europeos piden extender hasta el 7 de enero la tregua navideña de 48 horas con Rusia, mientras ambos bandos se acusan de violarla.",
+          "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "Murió a los 97 años David Manzur, uno de los grandes pintores de Colombia y referente del arte latinoamericano.",
+          "url": "https://elpais.com/america-colombia/2026-12-24/muere-david-manzur-el-colombiano-que-pinto-el-mundo-con-intensidad-y-se-convirtio-en-uno-de-los-grandes-referentes-del-arte.html",
+          "verified": true,
+          "medios": 8,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Un incendio forestal en una zona de reserva de Sopó (Cundinamarca) movilizó a la UNGRD por orden del presidente; el gobernador reporta 95 % de control.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-de-cundinamarca-jorge-emilio-rey-reporto-un-control-del-95-en-el-incendio-forestal-que-afecta-una-zona-de-reserva-del-municipio-de-sopo-3611865",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "De La Espriella sancionó la Ley de Rescate Fiscal: entran en vigencia las facultades extraordinarias, los nuevos impuestos y el recorte de gasto.",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-sanciono-la-ley-de-rescate-fiscal-facultades-extraordinarias-e-impuestos-entran-en-vigencia/202633/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Alias W, cabecilla del Clan del Golfo, habría escapado de un operativo militar en Ituango, Antioquia.",
+          "url": "https://www.elcolombiano.com/colombia/operativo-militar-ituango-clan-del-golfo-alias-w-LG45250568",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Los 79 colombianos estafados que quedaron varados en Brasil lograron regresar al país para Navidad.",
+          "url": "https://www.elcolombiano.com/colombia/79-colombianos-estafados-brasil-regresan-navidad-FG45256113",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Procuraduría pidió al Fondo Milagro evaluar suspender nuevos contratos con su firma asesora en demoliciones.",
+          "url": "https://www.portafolio.co/economia/gobierno/procuraduria-pide-al-fondo-milagro-evaluar-la-suspension-de-nuevos-contratos-con-su-firma-asesora-en-demoliciones-509005",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Avianca desmintió que su vuelo Bogotá-Nueva York tuviera una emergencia por falta de combustible y aseguró que la seguridad nunca estuvo en riesgo.",
+          "url": "https://www.larepublica.co/empresas/avianca-desmintio-afectaciones-a-seguridad-de-su-vuelo-av244-entre-bogota-y-nueva-york-4554144",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La SIC dio un ultimátum a Autos Italianos por los Ferrari que no ha entregado.",
+          "url": "https://www.larepublica.co/empresas/sic-ordeno-a-autos-italianos-dar-respuesta-por-los-ferrari-que-aun-no-ha-entregado-4554162",
+          "medios": 6
+        },
+        {
+          "text": "Se aplaza otra vez la audiencia de Yahir Acuña por presuntas irregularidades en contratos.",
+          "url": "https://www.eltiempo.com/justicia/investigacion/audiencia-de-yahir-acuna-por-presuntas-irregularidades-en-contratos-vuelve-a-aplazarse-esta-es-la-fecha-en-que-seguira-el-proceso-en-sincelejo-3611850",
+          "medios": 5
+        },
+        {
+          "text": "Se registraron nuevos hechos de violencia en tres municipios de Colombia este 24 de diciembre.",
+          "url": "https://www.semana.com/nacion/articulo/nuevos-hechos-de-violencia-en-tres-municipios-de-colombia-este-24-de-diciembre/202610/",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: el fiscal general Paulo Gonet pidió que el caso Banco Master vuelva a manos de Fachin en el Supremo o que se sortee un nuevo relator, para apartar a Mendonça.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "En su mensaje de Navidad, Lula prometió transporte público gratis los fines de semana en 2027 y admitió que el costo de vida sigue alto.",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Perú: sube a 64 el número de muertos por la avalancha de lodo en la carretera Interoceánica; 60 personas siguen desaparecidas.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-asciende-a-64-el-n%C3%BAmero-de-muertos-por-una-avalancha-de-lodo-en-per%C3%BA-60-personas-siguen-desaparecidas",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Río de Janeiro emitió alerta por ola de calor, con temperaturas que podrían llegar a 44 °C, y São Paulo batió su récord del año.",
+          "url": "https://www.larepublica.co/globoeconomia/rio-de-janeiro-emite-alerta-por-ola-de-calor-4554141",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cancelaciones y overbooking provocan caos en el aeropuerto de Guarulhos en Nochebuena.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/natal-no-aeroporto-de-guarulhos-comeca-com-cancelamentos-overbooking-e-revolta-de-passageiros/",
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "São Paulo registra un nuevo récord de calor en la víspera de Navidad.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/novo-recorde-de-calor-sao-paulo-registra-366c-na-estacao-de-interlagos-na-vespera-de-natal/",
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Muere la hija de un reconocido cantante venezolano en un accidente de tránsito con seis víctimas.",
+          "url": "https://www.semana.com/gente/articulo/muere-hija-de-reconocido-cantante-venezolano-en-accidente-de-transito-otras-seis-personas-fallecieron/202624/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "El papa León XIV celebró la misa de Nochebuena y pidió \"servir a la humanidad donde está herida y humillada\".",
+          "url": "https://www.lanacion.com.ar/el-mundo/leon-xiv-en-nochebuena-servir-a-la-humanidad-donde-esta-herida-y-humillada-nid24122026/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Trump arremetió contra Irán, lo comparó con Venezuela y lanzó una advertencia a Cuba de cara a 2027.",
+          "url": "https://www.semana.com/mundo/articulo/donald-trump-arremetio-contra-iran-y-lo-comparo-con-venezuela-advirtio-a-cuba-de-cara-al-2027/202627/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Reino Unido: la tabacalera Imperial Brands se inclina a recomendar la quinta oferta de compra de sus rivales Altria y Japan Tobacco.",
+          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Londres: arrestan a un hombre por el apuñalamiento mortal de un chico de 17 años en el sureste de la ciudad.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Tormentas en Nochebuena causan caos en vuelos y alertas por inundaciones en Estados Unidos.",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cuba lleva décadas preparándose para una operación militar de Estados Unidos.",
+          "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
+          "medios": 5
+        },
+        {
+          "text": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad.",
+          "url": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-rdf",
+          "medios": 4
+        },
+        {
+          "text": "El hijastro de Sir Ranulph Fiennes lo visita por primera vez en dos años tras un fallo judicial.",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+          "medios": 5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Sam Altman, jefe de OpenAI, pidió crear una agencia federal que regule la inteligencia artificial en Estados Unidos.",
+          "url": "https://www.larepublica.co/globoeconomia/sam-altman-pide-crear-una-agencia-federal-para-regular-la-inteligencia-artificial-en-ee-uu-4554001",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Un tribunal de Países Bajos prohibió la venta de las gafas inteligentes de Meta por vulnerar la privacidad.",
+          "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La SIC ordenó a Tesla cambiar sus políticas de garantía y atención al cliente en Colombia.",
+          "url": "https://www.elcolombiano.com/inicio/sic-ordena-tesla-cambio-politicas-garantia-servicio-al-cliente-JG45254094",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "SpaceX compraría chips de Nvidia por 250.000 millones de dólares en 2027, cerca de un tercio de las ventas previstas de la compañía.",
+          "url": "https://www.infobae.com/tecno/2026/12/24/spacex-compraria-chips-de-nvidia-por-usd-250000-millones-en-2027-un-tercio-de-las-ventas-previstas-de-la-empresa/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La NASA compartió una imagen del cúmulo estelar \"Árbol de Navidad\", a 2.500 años luz de la Tierra.",
+          "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "OpenAI explica qué causó la boda virtual entre sus agentes de inteligencia artificial.",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Se filtra el diseño renovado del Moto G88, el próximo superventas de Motorola.",
+          "url": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
+          "medios": 6
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Roblox pagará 75 millones de dólares para cerrar una demanda en Texas y promete cambios para proteger a los niños.",
+          "url": "https://www.levelup.com/noticias/roblox-pagara-75-millones-de-dolares-para-cerrar-demanda-en-texas-la-plataforma-promete-cambios-importantes-para-proteger-a-los-ninos/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Epic Games Store regala su octavo juego de Navidad: Sea of Stars, gratis por 24 horas.",
+          "url": "https://generacionxbox.com/consigue-ahora-el-octavo-juego-gratis-de-navidad-de-la-epic-games-store/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Nintendo anunció la compra de la empresa japonesa de software PUX Corporation.",
+          "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Los creadores del remake de Star Wars KOTOR dicen no saber cómo surgió el rumor de su llegada a Game Pass.",
+          "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/no-tengo-idea-como-ocurrio-creadores-remake-star-wars-kotor-estan-desconcertados-como-tu-sucedido-game-pass",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Un actor de GTA 6 contó que recibió amenazas de muerte de jugadores por cómo su personaje trata a Lucía.",
+          "url": "https://www.levelup.com/noticias/actor-de-gta-6-confiesa-que-recibio-amenazas-de-muerte-de-los-jugadores-por-la-forma-en-que-su-personaje-trata-a-lucia-sentian-que-era-su-chica/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Steam ofrece cuatro juegos gratis hoy: terror, fútbol, rol y disparos.",
+          "url": "https://www.infobae.com/tecno/2026/12/24/terror-futbol-rol-y-shooter-cuatro-juegos-gratis-en-steam-para-descargar-hoy/",
+          "medios": 2
+        },
+        {
+          "text": "Los creadores del remake de KOTOR estarían interesados en hacer un nuevo Mass Effect.",
+          "url": "https://www.vidaextra.com/rpg/hay-esperanza-para-mass-effect-creadores-kotor-remake-estan-interesados-desarrollar-nueva-entrega-su-universo",
+          "medios": 2
+        },
+        {
+          "text": "Un juego de Microsoft lidera los ingresos de Steam en 2026.",
+          "url": "https://generacionxbox.com/xbox-conquista-steam-el-juego-de-microsoft-lidera-los-ingresos-de-2026/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Hoy se estrena en HBO Max el primer capítulo de la serie de Harry Potter, con un Dumbledore detective y rincones nunca vistos de Hogwarts.",
+          "url": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Arnold Schwarzenegger despidió a Clint Eastwood: \"Dicen que nunca debes conocer a tus héroes; es que nunca conocieron a Clint\".",
+          "url": "https://www.3djuegos.com/tv-series/noticias/arnold-schwarzenegger-79-dicen-que-nunca-debes-conocer-a-tus-heroes-eso-que-nunca-conocieron-a-clint-eastwood",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Nanni Moretti vuelve a los cines con \"Sucederá esta noche\", una comedia romántica que divide a la crítica.",
+          "url": "https://elpais.com/cultura/cine/2026-12-24/sucedera-esta-noche-lo-que-mas-me-gusta-de-nanni-moretti-no-esta-aqui.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La escena más triste de \"Vengadores: Doomsday\" desató una teoría de los fans sobre cómo se resolverá en Secret Wars.",
+          "url": "https://www.espinof.com/divulgacion/escena-devastadora-vengadores-doomsday-tambien-nos-ha-dejado-teoria-loca-asi-creen-fans-marvel-que-nos-salvaremos-secret-wars",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Recuperan las palabras de Clint Eastwood sobre la película que cumplió su sueño y que ahora celebra 40 años.",
+          "url": "https://www.espinof.com/actores-y-actrices/me-enorgullece-clint-eastwood-pelicula-que-hizo-realidad-sueno-que-ahora-celebra-su-40-aniversario",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La tercera temporada del thriller británico Vigil llegará en enero de 2027.",
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362124-vigil-season-3-of-the-british-thriller-arrives-on-arte-in-january-2027",
+          "medios": 1,
+          "lang": "en"
+        },
+        {
+          "text": "Un drama policial de la BBC es elogiado como lo mejor de la cadena y ya está disponible.",
+          "url": "https://www.manchestereveningnews.co.uk/news/tv/masterclass-crime-drama-bbc-back-34985974",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Harold Santiago Mosquera regresa a Independiente Santa Fe como regalo de Navidad para la hinchada.",
+          "url": "https://colombia.as.com/futbol/harold-santiago-mosquera-regresa-a-independiente-santa-fe-f202612-n/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Atlético Bucaramanga anunció la salida de Fabián Sambueza, uno de sus referentes.",
+          "url": "https://colombia.as.com/futbol/bucaramanga-anuncia-la-salida-de-fabian-sambueza-f202612-n/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Richarlison deja la Premier League y ficha por el Trabzonspor de Turquía.",
+          "url": "https://www.marca.com/futbol/premier-league/2026/12/24/trabzonspor-ficha-richarlison.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El País analiza el desplome del Manchester United, que vive una de las peores crisis de su historia.",
+          "url": "https://elpais.com/deportes/futbol/2026-12-24/el-desplome-del-manchester-united-un-gigante-del-futbol.html",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Michael Olise, compañero de Luis Díaz en el Bayern, fichará por el Real Madrid según Sky Sport, en una operación que superaría los 222 millones de euros.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/bombazo-en-el-futbol-mundial-aseguran-que-luis-diaz-y-el-bayern-munich-se-quedaran-sin-michael-olise-real-madrid-seria-su-nueva-casa-3611684",
+          "verified": true,
+          "medios": 10
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Al Nassr respondió al Real Madrid por su mensaje sobre Cristiano Ronaldo.",
+          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266675/nassr-responde-real-madrid-cristiano-ronaldo.html",
+          "medios": 5
+        },
+        {
+          "text": "Un club histórico del fútbol colombiano iría por Edwin Cardona si sale de Nacional.",
+          "url": "https://www.semana.com/deportes/articulo/historico-club-del-fpc-iria-por-edwin-cardona-si-sale-de-atletico-nacional-es-opcion/202615/",
+          "medios": 5
+        },
+        {
+          "text": "El Arsenal estaría pensando en fichar a Vinicius en enero.",
+          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266571/arsenal-estaria-pensando-vinicius-enero.html",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
