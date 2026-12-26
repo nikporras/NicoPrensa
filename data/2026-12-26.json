@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-26",
+  "title": "Finlandia derriba un misil ruso y la OTAN refuerza sus defensas",
+  "rates": {
+    "dolar": "$3.386,60",
+    "libra": "$4.365,37",
+    "real": "R$ 7,24"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Golpe al Clan del Golfo en Chocó con drones de EE.UU."
+    },
+    {
+      "emoji": "🌎",
+      "text": "Incendio en asilo de Santa Catarina deja 14 muertos"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Atentado suicida en funeral mata a 27 en Pakistán"
+    },
+    {
+      "emoji": "💻",
+      "text": "Ciberataque afecta a Banco Caja Social y Colmena"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic regala Deathloop en su promo navideña"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Llueven críticas mixtas a la serie de Harry Potter"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Murió Eduardo Dávila, dueño del Unión Magdalena"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Finlandia confirmó que el objeto que derribó en su espacio aéreo era muy probablemente un misil ruso. La OTAN anunció que reforzará sus defensas en el flanco este.",
+          "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Apenas terminó la tregua navideña, Rusia atacó Kiev con misiles balísticos. Hay al menos 11 heridos y buena parte del este de la capital quedó sin agua.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en",
+          "seccion": "politica"
+        },
+        {
+          "text": "Pasajeros de un crucero avistaron un buque de guerra de EE.UU. frente a la costa de Cuba, en medio de las amenazas de Trump de una posible acción militar.",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/buque-de-guerra-de-estados-unidos-fue-avistado-frente-a-las-costas-de-cuba-segun-agencias-internacionales-3611958",
+          "verified": true,
+          "medios": 7,
+          "seccion": "latam"
+        },
+        {
+          "text": "En su mensaje Urbi et Orbi, el papa León XIV denunció las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán. También advirtió sobre los riesgos de la inteligencia artificial.",
+          "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Una estampida durante un reparto de alimentos navideños en Nigeria dejó al menos 19 muertos y 12 heridos.",
+          "url": "https://www.semana.com/mundo/articulo/al-menos-19-muertos-deja-una-estampida-en-nigeria-durante-la-entrega-de-alimentos-navidenos-hay-varios-heridos/202615/",
+          "verified": true,
+          "medios": 3,
+          "seccion": "politica"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El Ejército destruyó un megalaboratorio del Clan del Golfo en Unguía (Chocó) e incautó más de 355 kilos de cocaína. Según De La Espriella, drones de la DEA y del Comando Sur ayudaron a ubicarlo.",
+          "url": "https://www.semana.com/nacion/articulo/operacion-contra-el-clan-del-golfo-en-choco-conto-con-apoyo-de-la-dea-y-el-comando-sur-informo-el-presidente-de-la-espriella/202623/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Según el balance de la Policía, los homicidios bajaron 22 % en Nochebuena frente al año pasado.",
+          "url": "https://www.portafolio.co/economia/regiones/homicidios-en-colombia-disminuyeron-22-durante-nochebuena-segun-el-balance-de-seguridad-de-la-policia-nacional-509024",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Capturaron en Bogotá a alias el Diablo, presunto cabecilla de la banda Centro, tras un ataque con granada en Las Cruces.",
+          "url": "https://www.semana.com/nacion/articulo/cayo-alias-el-diablo-presunto-cabecilla-de-la-banda-criminal-centro-en-bogota-asi-lo-anuncio-de-la-espriella/202624/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Cundinamarca declarará calamidad pública por El Niño. Ya van 962 incendios forestales y 46 municipios en alerta por agua, y el pico se espera en enero.",
+          "url": "https://www.elespectador.com/bogota/cundinamarca-declarara-la-calamidad-publica-por-el-nino-que-viene-en-enero/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un nuevo decreto permite levantar casas prefabricadas sin licencia de construcción en los municipios afectados por el terremoto, para acelerar la reconstrucción.",
+          "url": "https://www.elcolombiano.com/colombia/reglas-construccion-vivienda-terremoto-casas-prefabricadas-sin-licencia-LF45263585",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Llega al Consejo de Estado una demanda para quitarle la curul a la congresista Claudia Romero Nader.",
+          "url": "https://www.semana.com/politica/articulo/al-consejo-de-estado-llego-una-demanda-para-quitarle-la-curul-a-claudia-romero-nader-del-pacto-historico-cual-es-la-razon/202630/",
+          "medios": 4
+        },
+        {
+          "text": "El presidente De La Espriella envió un mensaje de Navidad dedicado a soldados, policías y secuestrados.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-envio-un-mensaje-de-navidad-a-los-colombianos-y-dedico-sus-oraciones-a-soldados-policias-y-secuestrados-3611861",
+          "medios": 4
+        },
+        {
+          "text": "El incendio forestal de Sopó quedó extinguido por completo, confirmó el gobernador.",
+          "url": "https://www.eltiempo.com/colombia/extinguen-por-completo-el-incendio-forestal-en-sopo-confirmo-el-gobernador-jorge-emilio-rey-3611947",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Un incendio en una residencia de ancianos de Porto Belo, en Santa Catarina (Brasil), dejó 14 muertos.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-mortos-em-porto-belo-santa-catarina/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Caso Master en Brasil: la Fiscalía General (PGR) sugirió que el ministro Fachin excluya a Mendonça, Moraes, Kassio y Toffoli de un nuevo sorteo del relator.",
+          "url": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Rosario Murillo leyó un supuesto mensaje firmado por Daniel Ortega, lo que alimenta las dudas sobre la salud del mandatario nicaragüense.",
+          "url": "https://www.semana.com/mundo/articulo/esposa-de-daniel-ortega-leyo-supuesto-mensaje-firmado-por-el-dictador-la-certeza-de-que-vamos-adelante/202613/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Bolivia confirmó el rescate de 26 mineros atrapados en un yacimiento de oro inundado por las lluvias de El Niño.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "São Paulo registró la Navidad más calurosa de su historia, con 36,6 °C.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-tem-natal-mais-quente-da-historia-temperatura-chega-a-366c/",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Un estudio estima que el doble terremoto de Venezuela pudo causar casi 35.000 muertos.",
+          "url": "https://www.semana.com/mundo/articulo/estudio-revela-cual-seria-la-cifra-real-de-muertos-tras-el-doble-terremoto-de-venezuela/202656/",
+          "medios": 3
+        },
+        {
+          "text": "China pide a Estados Unidos que deje de amenazar a Cuba.",
+          "url": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491?maca=spa-rss-sp-all-1122-rdf",
+          "medios": 3
+        },
+        {
+          "text": "Sube a 73 la cifra de muertos por el alud de lodo en el sur de Perú.",
+          "url": "https://www.elcolombiano.com/inicio/73-muertos-60-desaparecidos-en-peru-por-avalancha-de-lodo-lluvias-LF45262898",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Un atacante suicida mató al menos a 27 personas e hirió a decenas durante un funeral en el noroeste de Pakistán, cerca de la frontera con Afganistán.",
+          "url": "https://es.euronews.com/2026/12/24/suicida-mata-menos-27-personas-hiere-otras-37-durante-funeral-noroeste-pakistan",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "EE.UU. restringió durante 24 horas los vuelos internacionales a Miami por \"operaciones especiales\". Algunos lo ven como señal sobre Cuba, mientras que otros lo atribuyen a la presencia de Trump en Mar-a-Lago.",
+          "url": "https://www.semana.com/mundo/articulo/estados-unidos-restringe-el-espacio-aereo-en-la-florida-en-plenas-tensiones-con-cuba-esto-se-sabe/202652/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Después de que Trump dijera que no vetará la ley que restringe la exportación de chips, China advirtió que la medida puede causar un caos económico mundial.",
+          "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Reino Unido tuvo uno de los días de Navidad más templados de los que hay registro. Para hoy, Boxing Day, rige alerta amarilla por lluvias fuertes y posibles inundaciones.",
+          "url": "https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Israel ordenó incautar 53 carteras de criptomonedas, con unos 6 millones de dólares, que según su Gobierno financian a Irán, Hezbolá y Hamás.",
+          "url": "https://www.democrata.es/internacional/israel-ordena-incautar-53-carteras-de-criptomonedas-por-presuntos-vinculos-con-iran-y-hamas/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Crónica de la tregua de Navidad en Ucrania: familias celebran entre la desconfianza.",
+          "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
+          "medios": 4
+        },
+        {
+          "text": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar en Cuba.",
+          "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Banco Caja Social y Colmena Seguros reportaron un incidente de ciberseguridad que afectó algunos de sus servicios.",
+          "url": "https://www.larepublica.co/finanzas/banco-caja-social-y-colmena-seguros-reportaron-un-incidente-de-ciberseguridad-4554549",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Los bancos de Canadá intentan calmar el miedo a una escasez de efectivo después de una advertencia por un ciberataque.",
+          "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Ikea confirmó una filtración de datos de clientes después del hackeo a un proveedor externo de reseñas.",
+          "url": "https://www.semana.com/mundo/articulo/ikea-confirma-una-filtracion-de-datos-tras-el-hackeo-a-su-plataforma-externa-de-resenas/202609/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Rusia espera terminar en dos años el despliegue de su propia red de satélites de internet, parecida a Starlink.",
+          "url": "https://www.eluniverso.com/internacional/europa/rusia-espera-completar-el-despliegue-de-su-analogo-de-starlink-en-dos-anos-nota/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Xbox y Discord están reescribiendo sus apps en el lenguaje Rust para que consuman menos memoria, en plena crisis de precios de la RAM.",
+          "url": "https://xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Epic Games regala Deathloop por tiempo limitado como nuevo juego de su promoción navideña.",
+          "url": "https://www.3djuegos.com/juegos/deathloop/noticias/regalo-navidad-para-todos-jugadores-pc-date-prisa-porque-tienes-poco-tiempo-para-reclamar-deathloop-gratis-via-epic-games",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Un modder convirtió una Xbox Series S en una consola portátil, con batería suficiente para jugar GTA 6.",
+          "url": "https://www.3djuegos.com/xbox-series-xs/noticias/modder-ha-fabricado-xbox-portatil-que-muchos-esperaban-microsoft-series-s-que-se-puede-jugar-a-gta-6",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Jason Schreier aclaró sus palabras sobre The Elder Scrolls 6: Sentinel. Xbox quisiera lanzarlo en 2028, pero lo más probable es que llegue en 2029 o después.",
+          "url": "https://www.xboxygen.com/en/News-en/379737-the-elder-scrolls-6-2028-release-jason-schreier-context",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Jugadores descubrieron que en la Chispa del Mundo de God of War Ragnarök se escucha un latido: es el corazón de un nonato.",
+          "url": "https://www.3djuegos.com/juegos/god-of-war-ragnarok/noticias/al-llegar-a-chispa-mundo-god-of-war-ragnarok-se-escucha-algo-parecido-a-tambor-corazon-nonato",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Análisis: el remake de Zelda: Ocarina of Time demuestra que el ingrediente secreto de los videojuegos sigue siendo el mismo.",
+          "url": "https://www.3djuegos.com/juegos/the-legend-of-zelda-ocarina-of-time-2026/noticias/remake-ocarina-of-time-demuestra-que-futuro-incierto-videojuego-ingrediente-secreto-sigue-siendo",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Epic Games Store celebra la Navidad con 5 juegos gratis y otros 3 regalos.",
+          "url": "https://generacionxbox.com/epic-games-store-celebra-la-navidad-con-5-juegos-gratis-y-otros-3-regalos-con-juegazo-a-la-cabeza/",
+          "medios": 5
+        },
+        {
+          "text": "Un manuscrito falso de 1983 que imitaba a un poeta del siglo XIX terminó convertido en un juego de terror.",
+          "url": "https://www.3djuegos.com/pc/noticias/1983-escritor-intento-hacerse-pasar-poeta-siglo-xix-13-anos-despues-ese-manuscrito-se-convirtio-perturbador-videojuego-asesino",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Llegan las primeras críticas a la serie de Harry Potter de HBO Max. El País la define como elegante, pero innecesaria y poco imaginativa.",
+          "url": "https://elpais.com/television/series/2026-12-25/harry-potter-y-la-piedra-filosofal-tan-elegante-como-innecesaria-y-poco-imaginativa.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Spider-Man: Brand New Day encabeza el top 10 de taquilla mundial de 2026, con Avengers: Doomsday pisándole los talones.",
+          "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Werwulf, la película de hombres lobo de Robert Eggers, se estrenó en Navidad en EE.UU. Las críticas la describen como su terror más brutal y extremo.",
+          "url": "https://avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "Se conoció que Horacio Beamonte, actor de La Rosa de Guadalupe, eligió la ortotanasia antes de morir. Su caso abrió el debate sobre esta práctica médica.",
+          "url": "https://www.semana.com/gente/articulo/que-es-la-ortotanasia-la-practica-medica-que-eligio-horacio-beamonte-actor-de-la-rosa-de-guadalupe-antes-de-morir/202641/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Scott Eastwood agradeció el apoyo de los fans tras la muerte de su padre, Clint Eastwood.",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "J.K. Rowling opinó sobre la nueva serie de Harry Potter tras su estreno en HBO Max.",
+          "url": "https://www.lanacion.com.ar/espectaculos/jk-rowling-opino-sobre-la-nueva-serie-de-harry-potter-que-se-estreno-en-hbo-max-esta-vez-lo-hicimos-nid26122026/",
+          "medios": 13
+        },
+        {
+          "text": "Las películas de Clint Eastwood que hay que ver para entender su legado.",
+          "url": "https://www.elcolombiano.com/inicio/peliculas-de-clint-eastwood-CF45264633",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Murió Eduardo Dávila, máximo accionista del Unión Magdalena. Clubes y figuras del fútbol colombiano lo despidieron.",
+          "url": "https://www.winsports.co/mas-contenido/noticias/fallecio-eduardo-davila-maximo-accionista-de-union-magdalena-487846",
+          "verified": true,
+          "medios": 10
+        },
+        {
+          "text": "Santa Fe rompió el mercado: compró a Franco Fagúndez en el fichaje más caro de su historia.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-rompio-el-mercado-compro-a-franco-fagundez-y-concreto-el-fichaje-mas-caro-de-su-historia-3611847",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Vuelve el Boxing Day a la Premier League, y el Ipswich llega a la jornada sin entrenador.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261224/1004266658/ipswich.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Real Madrid abre la puerta a una cesión de Vinícius, cuyo futuro en el club es incierto.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/vinicius-con-un-pie-afuera-del-real-madrid-el-equipo-abre-la-puerta-para-una-cesion-3611872",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El Sporting de Lisboa frena al Everton y prioriza quedarse con Luis Javier Suárez.",
+          "url": "https://www.elcolombiano.com/inicio/luis-javier-suarez-oferta-everton-sporting-lisboa-PF45260870",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Oxlade-Chamberlain elogió a Camilo Durán y lo comparó con Luis Díaz.",
+          "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/oxlade-chamberlain-se-rinde-a-camilo-duran-y-lo-compara-con-luis-diaz-f202612-n/",
+          "medios": 5
+        },
+        {
+          "text": "Raphinha no descarta igualar el récord de Messi en LaLiga, pero dice que no hay comparación.",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/raphinha-nao-descarta-igualar-recorde-de-messi-em-laliga-mas-adverte-nao-ha-comparacao/",
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Se define qué pasará con Jorman Campuzano y su supuesto fichaje por Millonarios.",
+          "url": "https://www.semana.com/deportes/articulo/definido-lo-de-jorman-campuzano-y-millonarios-ultima-informacion-sobre-supuesto-fichaje/202627/",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
