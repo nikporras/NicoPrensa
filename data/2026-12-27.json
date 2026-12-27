@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-27",
+  "title": "Israel mata al jefe militar de Hezbolá cerca de Beirut",
+  "rates": {
+    "dolar": "$3.386,60",
+    "libra": "$4.365,37",
+    "real": "R$ 7,24"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "De La Espriella y Trump hablan de comercio"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Kassab será ministro de Lula"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Netanyahu llama a tumbar al Gobierno israelí"
+    },
+    {
+      "emoji": "💻",
+      "text": "Amazon negocia con agentes de IA rivales"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic regala su décimo juego navideño"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Doomsday y Jumanji arrasan en Navidad"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Maresca pierde la paciencia con Donnarumma"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Israel mató en un bombardeo cerca de Beirut a Bilal Abu Issa, jefe militar de Hezbolá, y el grupo confirmó su muerte. Es el primer golpe a un alto mando cerca de la capital libanesa desde junio.",
+          "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "politica"
+        },
+        {
+          "text": "EE. UU. trasladó a Florida al menos 19 aviones cisterna y otras aeronaves militares, lo que aviva la especulación sobre una operación contra Cuba. La Habana niega ser una amenaza.",
+          "url": "https://www.dw.com/es/ee-uu-reposiciona-aviones-militares-en-florida-cerca-de-cuba/a-80299511?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "El presidente De La Espriella ordenó reducir un 40 % el costo burocrático del Estado, con fusión o supresión de ministerios y recortes de hasta 70 % en contratos de prestación de servicios.",
+          "url": "https://www.larepublica.co/economia/abelardo-de-la-espriella-ordena-reducir-40-el-costo-burocratico-del-estado-4554755",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Al menos 17 muertos en Esmeraldas, norte de Ecuador, por lluvias intensas ligadas a El Niño. Colombia expresó su solidaridad al país vecino.",
+          "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "seccion": "latam"
+        },
+        {
+          "text": "Zelenski acusó a Rusia de usar misiles balísticos norcoreanos contra una central eléctrica de Kiev y advirtió de un gran ataque antes de Año Nuevo.",
+          "url": "https://www.cnnbrasil.com.br/internacional/zelenskiy-afirma-que-russia-2/",
+          "verified": true,
+          "medios": 9,
+          "lang": "pt",
+          "seccion": "politica"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "De La Espriella y Trump hablaron por teléfono de comercio, seguridad y lucha antidrogas. No se anunciaron nuevos acuerdos.",
+          "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-y-trump-sostuvieron-una-conversacion-telefonica-sobre-la-agenda-comercial-entre-colombia-y-ee-uu-509047",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Vuelve la exención de IVA para que pequeños transportadores de carga y pasajeros renueven sus vehículos, que en Colombia tienen en promedio 21 años.",
+          "url": "https://www.portafolio.co/economia/impuestos/vuelve-la-exencion-del-iva-para-transportadores-asi-podran-renovar-sus-vehiculos-y-reducir-costos-de-operacion-509032",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El Gobierno ofrece hasta $2.000 millones de recompensa por alias Silvana, histórica cabecilla del ELN.",
+          "url": "https://www.elcolombiano.com/colombia/silvana-cabecilla-eln-recompensa-2-000-millones-paradero-DF45266995",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Capturaron en Cértegui, Chocó, a alias Yésica, señalada como jefa de finanzas de una subestructura del Clan del Golfo.",
+          "url": "https://www.semana.com/nacion/articulo/capturan-en-choco-a-alias-yesica-presunta-cabecilla-financiera-del-clan-del-golfo/202615/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Ejército frustró dos ataques del ELN con drones cargados de explosivos en Fortul (Arauca) y Cubará (Boyacá).",
+          "url": "https://www.semana.com/nacion/articulo/ejercito-frustro-dos-ataques-terroristas-del-eln-en-arauca-y-boyaca/202616/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Atacaron con una granada lanzada desde un dron la estación de Policía de Saravena, Arauca, y no explotó.",
+          "url": "https://www.eltiempo.com/colombia/atacaron-con-una-granada-estacion-de-policia-de-saravena-arauca-el-artefacto-fue-lanzado-desde-un-dron-y-no-exploto-3612049",
+          "medios": 2
+        },
+        {
+          "text": "Iván Cepeda dice que la respuesta oficial sobre la supuesta reactivación de Pegasus fue amañada.",
+          "url": "https://www.infobae.com/colombia/2026/12/26/ivan-cepeda-califico-de-amanada-la-respuesta-de-miller-soto-sobre-la-presunta-reactivacion-del-software-de-espionaje-pegasus-oculta/",
+          "medios": 4
+        },
+        {
+          "text": "Frenan la extracción ilegal de 300 gramos de oro al mes en Granada, Antioquia.",
+          "url": "https://www.semana.com/nacion/articulo/frenan-extraccion-de-300-gramos-de-oro-al-mes-en-granada-antioquia-destruyen-maquinaria-de-mineria-ilegal/202639/",
+          "medios": 3
+        },
+        {
+          "text": "Colombia expresa su solidaridad con Ecuador por las lluvias y las inundaciones de El Niño.",
+          "url": "https://www.semana.com/politica/articulo/colombia-expresa-su-solidaridad-y-condolencias-a-ecuador-por-las-afectaciones-de-las-lluvias-y-el-fenomeno-de-el-nino/202659/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Gilberto Kassab, que hace menos de un año era aliado de Tarcísio, será ministro de las Ciudades en el nuevo gobierno de Lula.",
+          "url": "https://www.cnnbrasil.com.br/politica/futuro-ministro-das-cidades-kassab-vai-de-tarcisio-a-lula-em-menos-de-um-ano/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Lula anunció a Fátima Bezerra como ministra de las Mujeres.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "São Paulo marcó 37,2 °C y batió otra vez su récord de calor de 2026, en plena ola de calor ligada a El Niño.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/calor-nao-da-tregua-sao-paulo-registra-372c-e-bate-novo-recorde-em-2026/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "El embajador de EE. UU. describió al régimen cubano como \"inestable\" mientras crece la actividad militar estadounidense cerca de la isla.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Netanyahu, ahora en la oposición, llamó a luchar \"hasta que caiga el Gobierno\" en una protesta en Tel Aviv que terminó con disturbios y una autopista cortada.",
+          "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Serbia elige hoy presidente. El candidato de la Lista de Estudiantes, el químico Radomir Saicic, es el gran favorito tras el boicot del partido de Vucic.",
+          "url": "https://www.swissinfo.ch/spa/los-estudiantes-serbios-buscan-reafirmar-el-giro-pol%c3%adtico-con-un-triunfo-en-presidenciales/92589021",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La policía británica investiga nueve nuevas denuncias contra Simon Levy, violador y asesino ya condenado.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "La ex primera ministra de Bangladés Sheikh Hasina, condenada a muerte en ausencia, planea volver mañana desde la India pese a la amenaza de arresto.",
+          "url": "https://arynews.tv/ousted-bangladeshi-pm-hasina-to-return-on-december-28-party-says",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "La IA, el petróleo, la deuda y las guerras son los grandes riesgos para la economía mundial en 2027, según analistas.",
+          "url": "https://www.larepublica.co/globoeconomia/inteligencia-artificial-petroleo-deuda-y-guerra-riesgos-para-la-economia-global-en-2027-4554705",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "De tomar Cuba a decidir en semanas un ataque: un año de amenazas de Trump a la isla.",
+          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA puedan comprar en su tienda en nombre de los usuarios, según el Financial Times.",
+          "url": "https://infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Elon Musk cambió los planes de Grok 4.8: usará un modelo de 1,8 billones de parámetros y saldrá primero en versión beta.",
+          "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "EE. UU. estrecha el control sobre el puñado de fabricantes de chips que sostienen la industria tecnológica.",
+          "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Guerras híbridas, IA y ciberataques: expertos advierten que lo que viene en 2027 \"no será menor\".",
+          "url": "https://www.semana.com/mundo/articulo/guerras-hibridas-ia-y-ciberataques-en-2027-lo-que-se-viene-no-sera-menor/202613/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "La Epic Games Store regala Unbeatable, su décimo juego gratis de Navidad, disponible solo durante 24 horas.",
+          "url": "https://www.3djuegos.com/juegos/unbeatable/noticias/epic-games-regala-juego-28-euros-sobresaliente-steam-solo-tienes-24-horas-para-conseguirlo-gratis",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Ya es oficial: El Señor de los Anillos llega a Fortnite.",
+          "url": "https://generacionxbox.com/ya-es-oficial-el-senor-de-los-anillos-llega-a-fortnite/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Kim Swift, creadora de Portal, fundó el estudio Larkspur Interactive tras ser despedida de Xbox. Su primer juego se conocerá en 2027.",
+          "url": "https://www.vidaextra.com/industria/disenadora-portal-kim-swift-ser-despedida-xbox-hace-dos-anos-funda-nuevo-estudio",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un exdesarrollador de GTA 5 cree que Rockstar lleva tiempo trabajando en Red Dead Redemption 3.",
+          "url": "https://www.3djuegos.com/juegos/red-dead-redemption-2/noticias/exdesarrollador-gta-5-cree-que-rockstar-lleva-tiempo-trabajando-red-dead-redemption-3-advierte-gran-cambio",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Bungie confía en el futuro de Marathon tras una actualización que logró un récord de satisfacción entre los jugadores.",
+          "url": "https://www.levelup.com/en/news/bungie-confident-in-marathons-future-as-player-satisfaction-hits-an-all-time-high-following-latest-update/",
+          "verified": false,
+          "medios": 1,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Linux es cada vez mejor para jugar, y EA y Epic quieren derribar una de las grandes barreras del PC.",
+          "url": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
+          "medios": 2
+        },
+        {
+          "text": "Alguien logró ejecutar Windows 11 de forma nativa en una PS5.",
+          "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-ps5-pswloader-github-pc-gaming",
+          "medios": 1,
+          "lang": "en"
+        },
+        {
+          "text": "Sonic iba a tener una novia humana, pero SEGA no quiso copiar a Super Mario Bros.",
+          "url": "https://www.vidaextra.com/aventura-plataformas/parezca-mentira-sonic-iba-a-tener-novia-humana-sega-no-queria-copiar-a-super-mario-bros-1",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Avengers: Doomsday lideró un fin de semana navideño casi récord en EE. UU., y Jumanji 3 firmó el mejor día de Navidad de la historia.",
+          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Se hizo viral la historia de Miguel Ángel Robles, actor de telenovelas venezolanas que hoy vive en la calle en Colombia.",
+          "url": "https://www.semana.com/gente/articulo/de-las-telenovelas-venezolanas-a-las-calles-de-colombia-historia-de-actor-es-viral/202658/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "BBC Mundo cuenta por qué un clásico navideño del cine estuvo en el radar del FBI.",
+          "url": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Análisis: por qué hoy sería imposible que surgiera otro Clint Eastwood.",
+          "url": "https://www.lanacion.com.ar/espectaculos/por-que-hoy-seria-imposible-que-surgiera-un-clint-eastwood-nid27122026/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "\"Puedes verlo todo\" y \"Jumanji: Mundo abierto\" encabezan los estrenos de Navidad en los cines de España.",
+          "url": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Maresca pierde la paciencia con Donnarumma y analiza mandarlo al banco, tras otro error del arquero en la victoria del City ante el Newcastle.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/enzo-maresca-pierde-la-paciencia-con-donnarumma-y-analiza-enviarlo-al-banco-en-manchester-city-3612063",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El Hull y el árbitro frustraron al Bournemouth de Andoni Iraola en el Boxing Day.",
+          "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Santiago Arias saldría de Independiente y volvería al fútbol colombiano: Santa Fe, Cali y Medellín lo buscan.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/santiago-arias-saldria-de-independiente-y-regresaria-al-futbol-colombiano-santa-fe-cali-y-medellin-lo-tienen-en-la-mira-3612009",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Atlético Nacional le notificó a James Rodríguez un cambio en su rol dentro del equipo.",
+          "url": "https://www.semana.com/deportes/articulo/cambio-total-en-atletico-nacional-james-rodriguez-fue-notificado-con-nueva-responsabilidad/202626/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Atlético Nacional y Olimpia jugarán en enero un amistoso en El Campín con sabor a la final de la Libertadores de 1989.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/atletico-nacional-vs-olimpia-un-amistoso-con-sabor-a-final-de-libertadores-de-1989-en-bogota-3612033",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La esposa de Erling Haaland reveló que su papá es colombiano, de Cali.",
+          "url": "https://www.elcolombiano.com/inicio/esposa-erling-haaland-revela-es-colombiana-cuenta-donde-son-sus-raices-mi-papa-es-colombiano-IL45280549",
+          "medios": 5
+        },
+        {
+          "text": "La renovación de Marlos Moreno con Atlético Nacional entra en horas críticas.",
+          "url": "https://www.semana.com/deportes/articulo/horas-criticas-en-negociacion-de-marlos-moreno-y-atletico-nacional-asi-va-la-renovacion/202648/",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
