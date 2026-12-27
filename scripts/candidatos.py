@@ -15,6 +15,7 @@ No usa IA ni claves. Única dependencia externa: feedparser.
 Uso: python scripts/candidatos.py
 """
 import calendar
+import gzip
 import html
 import json
 import math
@@ -289,7 +290,11 @@ def descargar(url, intentos=1):
     for intento in range(intentos):
         try:
             with urllib.request.urlopen(pedido, timeout=ESPERA) as r:
-                return r.read()
+                datos = r.read()
+            # Algunos servidores mandan el feed comprimido aunque no se pida.
+            if datos[:2] == b"\x1f\x8b":
+                datos = gzip.decompress(datos)
+            return datos
         except Exception:
             if intento == intentos - 1:
                 raise
@@ -320,11 +325,26 @@ def es_ruido(titular, ruido):
     return any(d in t for d in ruido)
 
 
+# Caracteres de control que no pueden ir en un XML y rompen la lectura del feed.
+CONTROL = re.compile(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
 def leer_rss(feed, ahora, estado, ruido):
     noticias = []
-    datos = feedparser.parse(descargar(feed["url"]))
+    crudo = descargar(feed["url"])
+    datos = feedparser.parse(crudo)
     if not datos.entries:
-        raise ValueError("el feed no trae noticias" + (f" ({datos.bozo_exception})" if datos.bozo else ""))
+        # A veces el feed llega con caracteres inválidos o a medias: se limpia y, si no basta,
+        # se baja una vez más antes de darlo por caído.
+        datos = feedparser.parse(CONTROL.sub(b"", crudo))
+    if not datos.entries:
+        time.sleep(3)
+        crudo = descargar(feed["url"])
+        datos = feedparser.parse(CONTROL.sub(b"", crudo))
+    if not datos.entries:
+        raise ValueError("el feed no trae noticias"
+                         + (f" ({datos.bozo_exception})" if datos.bozo else "")
+                         + f"; empieza por {crudo[:80]!r}")
     for e in datos.entries:
         titular = texto_plano(e.get("title"), 400)
         link = str(e.get("link") or "").strip()
