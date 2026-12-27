@@ -30,8 +30,34 @@ async function lanzar(env) {
   });
   // 204 = GitHub aceptó y el workflow arranca.
   const detalle = r.status === 204 ? "" : (await r.text()).slice(0, 300);
-  return { ok: r.status === 204, status: r.status, detalle };
+  return { ok: r.status === 204, status: r.status, detalle, vence: vencimiento(r) };
 }
+
+// GitHub dice en cada respuesta cuándo caduca el token. Devuelve { fecha, dias } o null.
+function vencimiento(respuesta) {
+  const crudo = respuesta.headers.get("github-authentication-token-expiration");
+  if (!crudo) return null;
+  // Llega como "2027-02-27 07:00:00 UTC" o "2027-02-27 07:00:00 +0000".
+  const t = Date.parse(crudo.replace(" UTC", "Z").replace(/ ([+-]\d{4})$/, "$1").replace(" ", "T"));
+  if (isNaN(t)) return null;
+  return { fecha: new Date(t).toISOString().slice(0, 10), dias: Math.floor((t - Date.now()) / 86400000) };
+}
+
+// Consulta sin efectos (no lanza nada) para saber cuándo caduca el token.
+async function consultarToken(env) {
+  const r = await fetch("https://api.github.com/repos/nikporras/NicoPrensa/actions/workflows", {
+    headers: {
+      Authorization: `Bearer ${env.GH_TOKEN}`,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      "User-Agent": "nicoprensa-disparador",
+    },
+  });
+  return { status: r.status, vence: vencimiento(r) };
+}
+
+// Días antes del vencimiento en los que se avisa por Telegram.
+const AVISAR_FALTANDO = [14, 7, 3, 2, 1, 0];
 
 async function avisar(env, texto) {
   // Se quitan espacios y saltos de línea que se cuelan al pegar los secretos.
@@ -105,9 +131,15 @@ export default {
       await avisar(env, `⚠️ NicoPrensa: no se pudo lanzar el mensajero. GitHub respondió ${res.status} ${res.detalle}`);
       throw new Error(`No se pudo lanzar el workflow (${res.status})`);
     }
+    if (res.vence) {
+      console.log(`El token de GitHub caduca el ${res.vence.fecha} (faltan ${res.vence.dias} días)`);
+      if (AVISAR_FALTANDO.includes(res.vence.dias)) {
+        await avisar(env, `⏳ NicoPrensa: el token de GitHub del disparador caduca el ${res.vence.fecha} (faltan ${res.vence.dias} días). Crea uno nuevo en GitHub (Actions: lectura y escritura, solo NicoPrensa) y reemplaza GH_TOKEN en Cloudflare.`);
+      }
+    }
   },
 
-  // Solo para pruebas: /?clave=...  (añade &probar=telegram o &probar=revision para esas pruebas)
+  // Solo para pruebas: /?clave=...  (añade &probar=telegram, &probar=revision o &probar=token para esas pruebas)
   async fetch(peticion, env) {
     const datos = new URL(peticion.url).searchParams;
     if (!env.CLAVE || datos.get("clave") !== env.CLAVE) {
@@ -116,6 +148,12 @@ export default {
     if (datos.get("probar") === "telegram") {
       const tg = await avisar(env, "✅ NicoPrensa: prueba de aviso desde el disparador.");
       return new Response(`Telegram respondió: ${tg}`);
+    }
+    if (datos.get("probar") === "token") {
+      const t = await consultarToken(env);
+      return new Response(t.vence
+        ? `El token caduca el ${t.vence.fecha} (faltan ${t.vence.dias} días). GitHub respondió ${t.status}`
+        : `GitHub respondió ${t.status} y no dijo fecha de caducidad (el token no caduca o no es válido)`);
     }
     if (datos.get("probar") === "revision") {
       await revisar(env);
