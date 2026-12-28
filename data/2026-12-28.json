@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-28",
+  "title": "Caricom se ofrece a mediar entre Cuba y EE.UU.",
+  "rates": {
+    "dolar": "$3.386,60",
+    "libra": "$4.365,37",
+    "real": "R$ 7,22"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "De La Espriella bombardea carretera ilegal en el Naya"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Atleta brasileña Lelê Villar, liberada en Rusia"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Sheikh Hasina prepara su regreso a Bangladés"
+    },
+    {
+      "emoji": "💻",
+      "text": "Singapur acusa a Megaspeed por chips de Nvidia"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic cierra el año con 7 juegos gratis"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Emma Watson se gradúa en Oxford"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Johan Rojas, cerca de Atlético Nacional"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Los países del Caribe (Caricom) se ofrecen como mediadores entre Cuba y Estados Unidos ante el riesgo de un choque militar en la región.",
+          "url": "https://www.dw.com/es/caricom-se-ofrece-como-mediador-entre-cuba-y-ee-uu/a-80301720?maca=spa-rss-sp-inter-1008-rdf",
+          "verified": true,
+          "medios": 10,
+          "seccion": "latam"
+        },
+        {
+          "text": "Trump dice que EE.UU. tiene \"la oportunidad de liberar Cuba\"; Díaz-Canel responde que no quieren la guerra, pero no la temen.",
+          "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+          "verified": true,
+          "medios": 6,
+          "seccion": "latam"
+        },
+        {
+          "text": "Al menos 21 muertos en una estampida a las puertas de un concierto del rapero Tiakola en un estadio de Yaundé, Camerún.",
+          "url": "https://www.lanacion.com.ar/el-mundo/tragedia-en-camerun-estaban-por-entrar-a-un-concierto-hubo-una-estampida-y-al-menos-21-personas-nid27122026/",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "El ébola ya deja más de 7.000 muertos en la República Democrática del Congo, el peor brote de su historia, y no hay vacuna para esta variante.",
+          "url": "https://es.euronews.com/2026/12/27/la-epidemia-de-ebola-en-la-republica-democratica-del-congo-ya-deja-mas-de-7000-muertos",
+          "verified": true,
+          "medios": 6,
+          "seccion": "politica"
+        },
+        {
+          "text": "Trump dice que no firmará la ley que limita la venta de chips de IA a China, pero dejará que entre en vigor sin su firma.",
+          "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+          "verified": true,
+          "medios": 6,
+          "seccion": "tec"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El presidente De La Espriella ordenó bombardear una carretera ilegal de 14 km que construyeron las disidencias de las FARC en el Naya, Cauca. Indígenas y congresistas cuestionan la acción.",
+          "url": "https://www.elcolombiano.com/colombia/bombardeo-carretera-ilegal-disidencias-farc-naya-cauca-FL45283006",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Emergencia por humo en la zona de salidas internacionales del aeropuerto El Dorado de Bogotá; los vuelos siguieron operando con normalidad.",
+          "url": "https://www.portafolio.co/economia/regiones/emergencia-por-humo-en-el-aeropuerto-el-dorado-de-bogota-esto-se-sabe-del-incidente-y-del-estado-de-los-vuelos-509073",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La mecha encendida de un globo provocó un incendio en El Poblado, Medellín; la emergencia fue controlada sin heridos.",
+          "url": "https://www.eltiempo.com/colombia/medellin/una-mecha-encendida-de-un-globo-provoco-un-incendio-en-el-poblado-medellin-emergencia-fue-controlada-3612188",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El exministro Rodolfo Zea es el nuevo gerente de la Sociedad Hidroituango, el tercer relevo en menos de seis meses.",
+          "url": "https://www.larepublica.co/empresas/el-exministro-rodolfo-enrique-zea-navarro-es-el-nuevo-gerente-de-hidroituango-4554827",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Apareció en zona rural de Río de Oro, Cesar, Thomas Angarita, el adolescente secuestrado en Ocaña.",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/thomas-angarita-recupero-su-libertad-adolescente-secuestrado-en-ocana-aparecio-en-zona-rural-del-cesar-3612177",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Sube a 5.000 millones de pesos la recompensa por alias Silvana Guerrero, cabecilla del ELN.",
+          "url": "https://www.semana.com/nacion/articulo/el-gobierno-de-abelardo-de-la-espriella-aumento-hasta-5000-millones-de-pesos-la-recompensa-por-alias-silvana-del-eln/202651/",
+          "medios": 5
+        },
+        {
+          "text": "De La Espriella da 10 días para crear un plan de empleo privado para los funcionarios que salgan por el recorte del Estado.",
+          "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-da-plazo-de-10-dias-para-crear-plan-de-empleo-privado-tras-recorte-estatal/202650/",
+          "medios": 2
+        },
+        {
+          "text": "Qué son y cómo funcionan las 33 CAR que el Gobierno busca eliminar.",
+          "url": "https://www.larepublica.co/economia/que-son-y-como-funcionan-las-33-car-que-el-gobierno-de-de-la-espriella-busca-eliminar-4554822",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "La atleta brasileña Lelê Villar fue liberada de una prisión en Rusia y volvió a Vitória, Brasil.",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Dos bomberos murieron en un incendio provocado en una tienda de Río de Janeiro; un video muestra a un hombre con un papel en llamas.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/bombeiro-morre-em-combate-a-incendio-em-loja-na-zona-norte-do-rio-de-janeiro/",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Brasil cierra el año con alerta roja por ola de calor en 10 estados y el Distrito Federal, con temperaturas hasta 7 °C por encima de lo normal.",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil-chega-a-ultima-semana-de-2026-com-calor-ate-7c-acima-da-media-e-alerta-vermelho-em-10-estados/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Milei respalda la postura de Trump sobre Cuba y ofrece la ayuda de Argentina.",
+          "url": "https://www.larepublica.co/globoeconomia/milei-respaldo-la-postura-de-trump-sobre-cuba-y-ofrecio-ayuda-de-argentina-4554914",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Policía Federal de Brasil detiene a un abogado investigado por incitar un atentado contra Lula.",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.shtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El vuelo inaugural de Azul al aeropuerto Campo de Marte terminó en Jundiaí por el mal tiempo en São Paulo.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/voo-inaugural-da-azul-no-campo-de-marte-termina-em-jundiai-devido-ao-mau-tempo-em-sao-paulo.shtml",
+          "medios": 6,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "La ex primera ministra de Bangladés Sheikh Hasina avanza en su regreso desde India pese a su condena a muerte; Daca promete detenerla y refuerza la frontera.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/28/la-ex-primera-ministra-de-bangladesh-sheikh-hasina-desafia-la-condena-a-muerte-y-prepara-su-regreso-al-pais-tras-el-exilio-en-india/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Trump dice que la Reserva Federal es el \"mayor\" enemigo de Estados Unidos, por delante de China y Rusia.",
+          "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Ucrania atacó Rusia por primera vez solo con misiles fabricados en el país, según Zelenski.",
+          "url": "https://www.cnnbrasil.com.br/internacional/ucrania-faz-ataque-contra-russia-apenas-com-misseis-de-fabricacao-nacional-pela-1a-vez-diz-zelensky/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "El movimiento estudiantil de Serbia se proclama ganador de las presidenciales con Radomir Saičić.",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Israel lanzó nuevos bombardeos en el valle de la Becá y el sur del Líbano, un día después de matar al jefe militar de Hezbolá.",
+          "url": "https://www.lanacion.com.ar/el-mundo/israel-bombardea-el-libano-tras-matar-a-un-jefe-militar-de-hezbollah-nid27122026/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Singapur acusa a la empresa Megaspeed de dos delitos financieros en la investigación por contrabando de chips de Nvidia hacia China.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/28/singapur-acuso-a-megaspeed-por-dos-delitos-financieros-en-una-investigacion-sobre-el-contrabando-de-chips-de-nvidia-al-regimen-chino/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Vodafone confirma un ciberataque con acceso a datos de casi 25.000 clientes en el Reino Unido.",
+          "url": "https://www.xataka.com/telecomunicaciones/vodafone-confirma-ciberataque-acceso-no-autorizado-a-datos-casi-25-000-clientes-reino-unido",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La DIAN activó protocolos de ciberseguridad tras una nueva alerta en su portal de Certificados de Origen, que quedó caído.",
+          "url": "https://www.eltiempo.com/economia/finanzas-personales/dian-activo-protocolos-de-ciberseguridad-tras-alerta-en-el-portal-de-certificados-de-origen-3612118",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "El llamado \"padrino de la IA\" advierte de un futuro sombrío, e incluso de la extinción humana, si la inteligencia artificial no se controla.",
+          "url": "https://www.eltiempo.com/tecnosfera/novedades-tecnologia/el-padrino-de-la-ia-advierte-que-el-mundo-se-enfrenta-a-un-futuro-sombrio-si-la-ia-no-se-controla-adecuadamente-la-humanidad-podria-extinguirse-3612117",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Dos astronautas completaron una segunda caminata espacial de seis horas para reparar una bomba del sistema de refrigeración de la Estación Espacial Internacional.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/astronautas-fazem-segunda-caminhada-espacial-para-reparos-na-estacao-espacial.shtml",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un escultor antioqueño crea pesebres que se pueden escuchar con relatos hechos con IA y códigos QR.",
+          "url": "https://www.elcolombiano.com/inicio/pesebres-en-antioquia-que-se-escuchan-con-codigos-qr-FK45290489",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "La Epic Games Store despide el último domingo de 2026 con 7 juegos gratis y otros 3 regalos.",
+          "url": "https://generacionxbox.com/la-epic-games-store-despide-el-ultimo-domingo-de-2026-con-7-juegos-gratis-y-otros-3-regalazos/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Un nuevo registro de marca de Rockstar apunta a que GTA 6 podría recuperar uno de los grandes atractivos de GTA 5.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Más allá de GTA 6: estos son los 10 videojuegos más vendidos de 2026.",
+          "url": "https://www.infobae.com/tecno/2026/12/27/mas-alla-de-gta-6-estos-son-los-10-videojuegos-mas-vendidos-de-2026/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El año de GTA 6 también ha sido uno de los peores para la industria, con despidos y cierres de estudios.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Shinji Mikami, creador de Resident Evil, era tan fan de GTA que pidió a Capcom traducir GTA 3 al japonés.",
+          "url": "https://www.vidaextra.com/accion/shinji-mikami-creador-resident-evil-era-fan-grand-theft-auto-que-pidio-a-capcom-traducir-gta-3-al-japones",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Steam arranca la última semana de 2026 con 4 juegos gratis.",
+          "url": "https://generacionxbox.com/comienza-la-ultima-semana-de-2026-con-4-juegos-gratis-de-steam-zombis-accion-y-estrategia/",
+          "medios": 2
+        },
+        {
+          "text": "El primer videojuego de Toy Story escondía una fase en 3D nacida de una parodia de Doom.",
+          "url": "https://www.3djuegos.com/retro-gaming/noticias/primer-videojuego-toy-story-escondia-fase-3d-que-nacio-parodia-doom-protagonizada-mickey-mouse",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Emma Watson obtuvo un máster en escritura creativa en Oxford y lanzó un Substack de poesía.",
+          "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "El anime Black Clover anuncia su temporada final.",
+          "url": "https://www.levelup.com/noticias/black-clover-anuncia-su-temporada-final-y-prepara-el-ultimo-destino-de-asta/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Murió a los 84 años Norbert Putnam, bajista de Elvis Presley y productor de Jimmy Buffett.",
+          "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Hilary Swank fue mamá por tercera vez a los 52 años.",
+          "url": "https://www.elcolombiano.com/inicio/de-nuevo-mama-hilary-swank-tuvo-a-su-tercer-hijo-a-los-52-anos-DL45286489",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "David Krumholtz aclara que no piensa dejar la actuación, aunque estudia ser terapeuta.",
+          "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La serie de Harry Potter de HBO le da a la saga una trama nueva.",
+          "url": "https://www.sensacine.com/noticias/series/noticia-1000238955/",
+          "medios": 4
+        },
+        {
+          "text": "La historia detrás de las novelas de Frank Herbert que inspiraron Dune de Villeneuve.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000238668/",
+          "medios": 2
+        },
+        {
+          "text": "La crítica de The Guardian considera decepcionante Call the Midwife: Sisters in Arms.",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+          "medios": 3,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Johan Rojas, premundialista con la Selección, confirma que está avanzada su llegada a Atlético Nacional.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/johan-rojas-acerca-su-llegada-a-atletico-nacional-el-volante-confirmo-contactos-con-monterrey-3612179",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Toma fuerza el regreso de Stefan Medina a Atlético Nacional desde Monterrey.",
+          "url": "https://www.elcolombiano.com/inicio/stefan-medina-atletico-nacional-monterrey-mercado-de-pases-futbol-colombiano-AL45284545",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Crystal Palace empató 1-1 con el Arsenal (goles de Havertz y Disasi); Jefferson Lerma entró al final.",
+          "url": "https://www.semana.com/deportes/articulo/la-tabla-de-la-premier-league-tras-la-sorpresa-del-crystal-palace-ante-arsenal-celebra-manchester-united/202610/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "El Manchester United venció 2-0 al Nottingham Forest con goles de Tielemans y Rashford y sale del descenso.",
+          "url": "https://www.lanacion.com.ar/deportes/futbol/manchester-united-respira-vencio-a-nottingham-forest-salio-del-descenso-y-le-dio-un-alivio-a-nid27122026/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "El colombiano Camilo Durán es pretendido por cinco clubes de la Premier League.",
+          "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/camilo-duran-el-deseo-de-cinco-clubes-de-premier-league-f202612-n/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Luis Díaz no contuvo las lágrimas en la boda de su hermana Anni.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/video-se-caso-anni-la-hermana-de-luis-diaz-y-el-se-emociono-hasta-las-lagrimas-3612122",
+          "medios": 4
+        },
+        {
+          "text": "Fabián Sambueza estaría cerca de fichar por un equipo antioqueño.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/fabian-sambueza-estaria-cerca-de-fichar-por-un-equipo-antioqueno-488147",
+          "medios": 5
+        },
+        {
+          "text": "Una gran atajada del Dibu Martínez salvó al Chelsea ante el Coventry City.",
+          "url": "https://www.lanacion.com.ar/deportes/futbol/dibu-martinez-y-un-manotazo-salvador-para-chelsea-frente-a-coventry-city-en-la-premier-league-nid27122026/",
+          "medios": 4
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
