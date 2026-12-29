@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-29",
+  "title": "Cuba rompe relaciones con EE.UU. tras el ataque",
+  "rates": {
+    "dolar": "$3.406,91",
+    "libra": "$4.334,75",
+    "real": "R$ 7,26"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Investigan si drones de grupos armados vienen de Cuba"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Miles protestan en La Habana contra el ataque"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Putin promete que no se repetirá lo de Finlandia"
+    },
+    {
+      "emoji": "💻",
+      "text": "Google limita a Gemini con mensajes cifrados"
+    },
+    {
+      "emoji": "🎮",
+      "text": "38.000 médicos piden a Rockstar cambiar misión de GTA 6"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Harry Potter logra el mejor estreno de HBO Max"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Gol de Linda Caicedo, el mejor de la Liga F"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Cuba rompió relaciones diplomáticas con Estados Unidos tras los bombardeos sobre una instalación militar y el astillero del puerto de La Habana. Trump dijo que fue una \"primera fase\" y advirtió de una respuesta abrumadora si Cuba contraataca.",
+          "url": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
+          "verified": true,
+          "medios": 9,
+          "seccion": "latam"
+        },
+        {
+          "text": "Cuba pidió una reunión de emergencia del Consejo de Seguridad de la ONU, que se convocó a petición de China y Rusia. Guterres condenó los ataques y la UE pidió a sus aerolíneas no sobrevolar la isla.",
+          "url": "https://www.larepublica.co/globoeconomia/cuba-solicita-reunion-de-emergencia-del-consejo-de-seguridad-de-la-onu-tras-ataques-4555400",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "El ataque divide al mundo: Rusia y China lo condenan, Brasil y México lo rechazan y gobiernos como el argentino lo respaldan. Hubo protestas en Roma y Berlín.",
+          "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "Murió Ana Gabriela Amato, esposa del delantero colombiano nacionalizado mexicano Julián Quiñones. El fútbol de México y Colombia le envía mensajes de apoyo.",
+          "url": "https://www.elcolombiano.com/inicio/quien-era-ana-gabriela-amato-esposa-julian-quinones-BA45325172",
+          "verified": true,
+          "medios": 13,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Los demócratas prometen frenar el poder militar de Trump en el exterior y el nuevo Congreso prepara una resolución de poderes de guerra para impedir más ataques a Cuba.",
+          "url": "https://cnnespanol.cnn.com/2026/12/28/eeuu/democratas-poder-militar-trump-exterior-cuba-trax",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El presidente De La Espriella pidió investigar si los drones que usan los grupos armados en Colombia tienen origen cubano. Las autoridades revisan varias pistas.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/las-pistas-que-investigan-las-autoridades-sobre-el-posible-origen-cubano-de-los-drones-usados-en-ataques-en-colombia-3612403",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Supersociedades negó a Canacol el permiso para terminar sus contratos de gas con Corex y Petromil, aunque la empresa ya renegoció el 80 % del gas contratado.",
+          "url": "https://www.eltiempo.com/economia/canacol-no-logra-aval-de-la-supersociedades-para-terminar-contratos-de-gas-con-corex-y-petromil-3612373",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "La exguerrillera y excongresista Sandra Ramírez no apeló y su caso por reclutamiento forzado de menores en las Farc pasa a la Fiscalía de la JEP, rumbo a juicio.",
+          "url": "https://www.eltiempo.com/justicia/jep-colombia/sandra-ramirez-no-presento-recurso-y-su-caso-por-reclutamiento-forzado-de-menores-pasa-a-la-fiscalia-de-la-jep-3612299",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Hallaron sin vida a Angie Paola López, la niña de 10 años desaparecida en Sesquilé (Cundinamarca) tras 16 días de búsqueda.",
+          "url": "https://www.semana.com/nacion/articulo/hallan-sin-vida-a-angie-paola-lopez-nina-de-10-anos-desaparecida-en-sesquile-tras-16-dias-de-busqueda/202646/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La Fiscalía imputó a alias Computador, exparamilitar, por un presunto falso testimonio para favorecer al alcalde de Sincelejo, Yahir Acuña, en la Corte Suprema.",
+          "url": "https://www.semana.com/nacion/articulo/fiscalia-imputo-a-alias-computador-por-presunta-mentira-a-favor-de-yahir-acuna-en-la-corte/202617/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "EPM advierte que Medellín podría volver al racionamiento de agua por el estado crítico de los embalses.",
+          "url": "https://www.elcolombiano.com/inicio/medellin-racionamiento-agua-afluentes-embalses-epm-PC45303509",
+          "medios": 5
+        },
+        {
+          "text": "Dispersan una protesta en apoyo a Cuba frente a la embajada de Estados Unidos en Bogotá.",
+          "url": "https://www.semana.com/nacion/bogota/articulo/ciudadanos-se-manifiestan-frente-a-la-embajada-de-estados-unidos-en-bogota-tras-operacion-en-cuba/202646/",
+          "medios": 2
+        },
+        {
+          "text": "Cae una red de créditos fraudulentos por más de 2.700 millones en Medellín y Barranquilla, con un policía involucrado.",
+          "url": "https://www.elcolombiano.com/inicio/capturados-fraude-medellin-creditos-CA45324017",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Miles de personas marcharon en La Habana contra el ataque de Estados Unidos, con protestas similares en Nueva York y Turquía.",
+          "url": "https://elpais.com/america/2026-12-29/miles-de-personas-en-la-habana-se-manifiestan-en-contra-del-ataque-de-ee-uu-este-suceso-confirma-que-no-desean-ningun-bien-a-la-nacion-cubana.html",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El juez Alexandre de Moraes vetó la visita del pastor Silas Malafaia a Jair Bolsonaro por considerar que tenía fines políticos.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/28/moraes-ve-finalidade-politica-e-veta-visita-de-silas-malafaia-a-jair-bolsonaro.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "La aerolínea que conecta Brasil con Cuba canceló todos sus vuelos a la isla tras las restricciones aéreas de EE.UU. Otras compañías también suspendieron rutas a La Habana.",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/companhia-aerea-que-conecta-brasil-a-cuba-cancela-todos-os-voos-para-ilha-apos-restricoes-dos-eua/",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Alina Fernández, hija exiliada de Fidel Castro, dijo que las víctimas de la crisis son los cubanos y su régimen autoritario, y envió un duro mensaje a su familia en la isla.",
+          "url": "https://www.semana.com/gente/articulo/la-hija-exiliada-de-fidel-castro-envia-duro-mensaje-a-su-familia-que-permanece-en-cuba-dense-cuenta/202658/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El Banco Central de Brasil abre concurso con 150 vacantes y salarios de hasta 20.000 reales.",
+          "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabajo/bc-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil-em-brasilia-sp-e-rj/",
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Así está el panorama económico y comercial de Cuba en medio de las tensiones con Estados Unidos.",
+          "url": "https://www.larepublica.co/globoeconomia/cual-es-el-panorama-economico-de-cuba-en-medio-de-las-tensiones-con-ee-uu-4555127",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Putin prometió que no se repetirá un incidente como el del misil ruso derribado en Finlandia. Helsinki asegura que el Kremlin admitió la gravedad del caso.",
+          "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Macron criticó la intervención de EE.UU. en Cuba y Trump le respondió que se concentre en la Revolución Francesa.",
+          "url": "https://www.semana.com/mundo/articulo/trump-arremete-contra-macron-por-condenar-el-ataque-a-cuba-que-se-concentre-en-la-revolucion-francesa/202616/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "El primer ministro israelí Eisenkot ordenó crear un equipo interministerial contra la violencia tras los disturbios en las protestas contra su gobierno.",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "La ex primera ministra de Bangladés Sheikh Hasina llegó a la frontera con India y promete volver a su país, donde el gobierno amenaza con detenerla.",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Vuelve el aire frío al Reino Unido antes de Nochevieja, con posibilidad de nieve en algunas zonas.",
+          "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El papa León XIV adopta a Max, un perro que rompe una tradición en el Vaticano.",
+          "url": "https://www.semana.com/4patas/articulo/la-inesperada-decision-del-papa-leon-xiv-que-involucra-a-un-perro-rompio-una-tradicion/202631/",
+          "medios": 10
+        },
+        {
+          "text": "Así será el tiempo en el Reino Unido en los días previos a Nochevieja.",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Google desactivó la capacidad de Gemini para descifrar mensajes cifrados, para evitar que se use en hackeos.",
+          "url": "https://www.infobae.com/tecno/2026/12/28/google-desactiva-la-capacidad-de-gemini-para-descifrar-mensajes-cifrados-y-evitar-hackeos/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Guía para mantener contacto con familiares en Cuba si se caen los servicios de telefonía móvil tras el ataque.",
+          "url": "https://www.semana.com/tecnologia/articulo/como-mantenerse-en-contacto-con-familiares-en-cuba-si-se-interrumpen-los-servicios-de-telefonia-movil/202613/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Autoridades alertan de estafas digitales disfrazadas de bromas por el Día de los Inocentes.",
+          "url": "https://www.semana.com/tecnologia/articulo/no-todo-es-broma-asi-podrian-estafarlo-ciberdelincuentes-este-28-de-diciembre-dia-de-los-inocentes/202657/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Crece la conversación sobre si Sam Altman, jefe de OpenAI, tiene un búnker ante un posible apocalipsis por la IA.",
+          "url": "https://www.elcolombiano.com/inicio/sam-altman-bunker-apocalipsis-ia-BA45321734",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La función de Google Maps que conviene activar antes de viajar en estas fiestas.",
+          "url": "https://www.semana.com/tecnologia/articulo/la-practica-funcion-de-google-maps-que-puede-activar-si-va-a-viajar-en-los-proximos-dias/202611/",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Más de 38.000 personas, muchas de ellas médicos, exigen a Rockstar cambiar una misión de GTA 6 y pedir disculpas por trivializar la violencia.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hay-38-000-personas-cabreadas-gta-6-exigen-a-rockstar-cambiar-mision-pedir-disculpas-trivializar-violencia",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Epic Games Store abre la última semana de 2026 regalando Alien: Isolation, su duodécimo juego gratis de Navidad.",
+          "url": "https://www.3djuegos.com/juegos/alien-isolation/noticias/buen-regalo-para-pc-te-gusta-terror-date-prisa-reclama-nuevo-juego-gratis-epic-games-porque-pasaras-grande-alien-isolation",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un actor que trabajó más de tres años en GTA 6 dijo que jugar videojuegos de adulto es \"una pérdida de tiempo\" y enfureció a la comunidad.",
+          "url": "https://www.levelup.com/noticias/actor-que-trabajo-durante-anos-en-gta-6-y-otros-titulos-dice-que-los-videojuegos-son-una-perdida-de-tiempo-y-hace-enfurecer-a-la-comunidad/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Doja Cat llamó \"patética\" a Square Enix por una estafa a jugadores de Final Fantasy XIV, pero la compañía no tenía nada que ver con el timo.",
+          "url": "https://www.3djuegos.com/juegos/final-fantasy-xiv-online-a-realm-reborn/noticias/doja-cat-describe-a-square-enix-como-patetica-acusa-estafar-a-jugadores-timo-era-real-compania-final-fantasy-no-tenia-nada-que-ver",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Game Freak salió al paso de las últimas filtraciones de Pokémon Viento y Oleaje y defendió el desarrollo del juego.",
+          "url": "https://www.vidaextra.com/rpg/game-freak-sale-al-paso-ultimas-filtraciones-pokemon-viento-oleaje-defendiendo-desarrollo",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "One Piece se prepara para su 30 aniversario con una apuesta en videojuegos muy distinta al anime.",
+          "url": "https://www.3djuegos.com/manga-anime/noticias/one-piece-se-prepara-para-celebrar-su-30-aniversario-su-apuesta-videojuegos-va-direccion-muy-diferente-al-anime",
+          "medios": 4
+        },
+        {
+          "text": "Xbox Game Pass despide 2026 con una selección de los mejores juegos del año esta semana.",
+          "url": "https://generacionxbox.com/xbox-game-pass-despedimos-2026-con-una-seleccion-de-los-mejores-juegos-del-ano-durante-esta-semana/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "La serie de Harry Potter logró el mejor estreno de la historia de HBO Max, con 46 millones de visualizaciones, por encima de La casa del dragón.",
+          "url": "https://www.espinof.com/estrenos/oficial-harry-potter-supera-a-casa-dragon-consigue-mejor-estreno-historia-hbo-max-46-millones-visualizaciones",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Murió a los 101 años Eve Brenner, actriz de voz de la película de Disney Basil, el ratón superdetective.",
+          "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Un fan de Demon Slayer gastó 2.000 dólares en animar con IA el final del manga y Sony ya tomó medidas.",
+          "url": "https://www.levelup.com/noticias/fan-de-demon-slayer-gasto-2000-usd-para-animar-el-final-del-manga-con-ia-antes-del-estreno-de-castillo-infinito-2-y-3-pero-sony-ya-tomo-medidas/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Samantha Morton dice que actuar en The Odyssey, de Christopher Nolan, le cambió la vida.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Jeff Deutchman, presidente de adquisiciones de Neon (el estudio de Parásitos y Anora), deja la compañía tras casi una década.",
+          "url": "https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Dragon Ball Super prepara el torneo entre los universos 6 y 7 y presenta a Champa, hermano de Bills.",
+          "url": "https://www.levelup.com/noticias/dragon-ball-super-beerus-prepara-el-torneo-de-los-universos-6-y-7-y-presenta-al-hermano-de-bills-con-varios-cambios/",
+          "medios": 4
+        },
+        {
+          "text": "Jim Velásquez le pidió entre lágrimas a Alina Lozano dejar su trabajo en México y volver.",
+          "url": "https://www.semana.com/gente/articulo/entre-lagrimas-jim-velasquez-le-propuso-a-alina-lozano-dejar-su-trabajo-en-mexico-para-volver-tu-tomaste-la-decision-de-irte/202645/",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El gol de Linda Caicedo con el Real Madrid fue elegido el mejor de la Liga F española 2025/26.",
+          "url": "https://www.elcolombiano.com/inicio/linda-caicedo-premio-marca-mejor-gol-del-ano-real-madrid-GD45312370",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "James Rodríguez fue elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de una plataforma especializada.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-elegido-mejor-jugador-de-la-liga-betplay-2026-por-los-usuarios-de-plataforma-especializada-en-futbol-3612227",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Un equipo de la Liga BetPlay descartó fichar a Santiago Arias, que está en conflicto con Independiente.",
+          "url": "https://www.semana.com/deportes/articulo/primer-equipo-de-la-liga-betplay-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes/202630/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Guardiola contempla dar descanso a Haaland y Donnarumma en la maratón de partidos del Manchester City.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261228/1004267630/city-haaland.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Marlos Moreno tendría salida en un histórico club argentino si no sigue en Atlético Nacional.",
+          "url": "https://www.semana.com/deportes/articulo/marlos-moreno-caeria-parado-si-sale-de-atletico-nacional-historico-club-argentino-lo-ficharia/202616/",
+          "verified": true,
+          "medios": 6
+        }
+      ],
+      "tambien": []
+    }
+  ],
+  "omitidas": []
+}
