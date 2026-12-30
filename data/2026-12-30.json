@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-30",
+  "title": "En la ONU, solo Colombia respalda el ataque de EE.UU. a Cuba",
+  "rates": {
+    "dolar": "$3.419,64",
+    "libra": "$4.373,75",
+    "real": "R$ 7,22"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "De La Espriella pide a Rubio ayuda contra el ELN"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Trump reúne al Escudo de las Américas por Cuba"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Eslovaquia bloquea la declaración de la UE sobre Cuba"
+    },
+    {
+      "emoji": "💻",
+      "text": "Hackers roban código de modelos Gemini de Google"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Polémica por PlayStation y el uso de datos para IA"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Philomena Lee, la mujer que inspiró la película"
+    },
+    {
+      "emoji": "⚽",
+      "text": "El City cierra el año empatando con el Everton"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "En la reunión de emergencia del Consejo de Seguridad de la ONU, Rusia y China condenaron el ataque de EE.UU. contra Cuba, y Colombia quedó como el único país que lo respaldó sin reservas.",
+          "url": "https://elpais.com/america-colombia/2026-12-29/colombia-queda-como-el-unico-apoyo-de-estados-unidos-en-el-consejo-de-seguridad-tras-el-ataque-a-cuba.html",
+          "verified": true,
+          "medios": 4,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Finlandia y la OTAN refuerzan la vigilancia tras la entrada del tercer misil ruso en suelo europeo en apenas un mes. Finlandia comprará un radar antidrones de 80 millones de euros.",
+          "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+          "verified": true,
+          "medios": 11,
+          "seccion": "politica"
+        },
+        {
+          "text": "Un escolta murió en un atentado contra el periodista José Antonio Hurtado en Arauca, que quedó herido. La ONU condenó el ataque y pidió más protección para él.",
+          "url": "https://www.elcolombiano.com/colombia/periodista-jose-antonio-hurtado-herido-atentado-arauca-escolta-muerto-GA45327652",
+          "verified": true,
+          "medios": 6,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Un choque de lanchas en Búzios (Río de Janeiro) dejó tres muertos, y Diógenes Vinícius, arquero del Santos, sigue desaparecido en el mar.",
+          "url": "https://www.elespectador.com/deportes/futbol-mundial/diogenes-vinicius-desaparecio-en-el-mar/",
+          "verified": true,
+          "medios": 6,
+          "seccion": "futbol"
+        },
+        {
+          "text": "Brasil activó su ley de reciprocidad para responder al veto de la Unión Europea a sus carnes.",
+          "url": "https://www.infobae.com/america/mundo/2026/12/30/brasil-puso-en-marcha-un-proceso-para-imponer-medidas-reciprocas-al-veto-de-la-ue-a-sus-carnes/",
+          "verified": true,
+          "medios": 8,
+          "seccion": "latam"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "El presidente De La Espriella habló por teléfono con Marco Rubio: le reiteró su apoyo al ataque contra Cuba y le pidió ayuda para capturar a cinco cabecillas del ELN.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-hablo-en-llamada-con-el-secretario-de-estado-de-ee-uu-marco-rubio-y-reitero-su-apoyo-al-ataque-contra-cuba-prioridad-3612637",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Destruyen en San José del Palmar (Chocó) una fábrica del ELN que podía hacer hasta 800 explosivos, algunos para drones. La dirigía alias Kiko.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/asi-quedo-al-descubierto-la-red-de-fabricacion-de-explosivos-para-drones-del-eln-en-choco-3612551",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "La Presidencia firmó con Indumil un contrato por 33.471 millones de pesos para un sistema antidrones, fijo y portátil, que protegerá al presidente y su familia.",
+          "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/dapre-contrato-con-indumil-un-sistema-antidrones-para-reforzar-la-seguridad-del-presidente-abelardo-de-la-espriella-y-su-familia-sera-fijo-y-portatil-3612616",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Empezó a operar el TransMiCable de San Cristóbal, en Bogotá, que conectará a unos 400.000 habitantes.",
+          "url": "https://www.larepublica.co/economia/transmicable-de-san-cristobal-inicia-operaciones-y-conectara-a-400-000-habitantes-4555913",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La DIAN fijó la UVT de 2027 en $55.673, valor que define quién debe declarar renta y otros cobros.",
+          "url": "https://www.portafolio.co/economia/con-la-nueva-uvt-de-55-673-se-actualizan-los-valores-que-definen-quien-debe-declarar-renta-en-colombia-509232",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La tasa de usura para tarjetas de crédito baja a 28,40 % en enero.",
+          "url": "https://www.larepublica.co/finanzas/las-compras-con-tarjetas-de-credito-inician-2027-con-una-tasa-de-usura-de-28-40-en-enero-4556207",
+          "medios": 5
+        },
+        {
+          "text": "Epa Colombia sería trasladada a la cárcel de Armenia tras una huelga de hambre.",
+          "url": "https://www.semana.com/nacion/articulo/epa-colombia-seria-trasladada-a-la-carcel-de-armenia-hizo-huelga-de-hambre-por-supuestos-malos-tratos/202615/",
+          "medios": 5
+        },
+        {
+          "text": "El embajador Mauricio Gaona dijo ante la ONU que Colombia ha sido víctima del régimen cubano.",
+          "url": "https://www.elcolombiano.com/colombia/mauricio-gaona-habla-ante-onu-sobre-cuba-HG45343466",
+          "medios": 4
+        },
+        {
+          "text": "El vicepresidente Restrepo agradeció a Trump el ataque a Cuba en la reunión del Escudo de las Américas.",
+          "url": "https://www.eltiempo.com/politica/gobierno/la-intervencion-del-vicepresidente-de-colombia-jose-manuel-restrepo-en-reunion-del-escudo-de-las-americas-agradecio-a-trump-por-ataque-en-cuba-3612667",
+          "medios": 5
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Trump reunió en Florida a los líderes del Escudo de las Américas, entre ellos Bukele, Abinader y Mulino, que hablaron sobre Cuba. Trump dijo que hay conversaciones con La Habana.",
+          "url": "https://www.infobae.com/cuba/2026/12/30/que-expresaron-bukele-abinader-y-mulino-sobre-cuba-en-la-reunion-con-trump-por-el-escudo-de-las-americas/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Investigan 61 cuentas de Polymarket por apuestas sospechosas hechas justo antes del ataque de EE.UU. a Cuba.",
+          "url": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Lula eligió al abogado Marco Aurélio Carvalho como nuevo ministro de Justicia de Brasil.",
+          "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "El Banco do Brasil confirmó que Rossano Maranhão fue propuesto para presidir el banco, y su acción subió más de 2 %.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El PT abre un proceso disciplinario contra el diputado electo Pedro Rousseff por sus declaraciones.",
+          "url": "https://www.cnnbrasil.com.br/politica/pt-leva-pedro-rousseff-para-conselho-de-etica-por-falas-sobre-maioridade-penal-deputado-eleito-diz-para-tambem-intimarem-lula/",
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Kassab elige a exalcaldes del interior de São Paulo para el Ministerio de las Ciudades.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El exilio cubano en Miami celebra el ataque de EE.UU. contra Cuba.",
+          "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
+          "medios": 5
+        },
+        {
+          "text": "EE.UU. emite una alerta de seguridad para el Réveillon de Copacabana.",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/governo-dos-eua-emite-alerta-de-seguranca-para-o-reveillon-de-copacabana.ghtml",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Eslovaquia bloqueó la declaración conjunta de la UE sobre el ataque a Cuba. Los otros 26 países pidieron moderación por su cuenta.",
+          "url": "https://euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Al menos 41 muertos en Bangladés en una ola de violencia antes del fallido regreso de la ex primera ministra Sheikh Hasina, a quien no dejaron entrar al país.",
+          "url": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Archivos del Gobierno británico revelan quejas internas por el dinero público usado en el funeral del futbolista George Best.",
+          "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Alerta por el virus MERS: China reporta tres casos y países como Panamá refuerzan la vigilancia.",
+          "url": "https://www.infobae.com/panama/2026/12/29/panama-mantiene-vigilancia-por-mers-luego-de-tres-casos-en-china/",
+          "verified": true,
+          "medios": 7
+        },
+        {
+          "text": "Análisis de BBC Mundo: por qué a Trump le será difícil repetir en Cuba lo que hizo en Venezuela.",
+          "url": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cuáles podrían ser las respuestas de Cuba al ataque de EE.UU.",
+          "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
+          "medios": 6
+        },
+        {
+          "text": "El origen de la histórica rivalidad entre EE.UU. y Cuba.",
+          "url": "https://www.bbc.com/mundo/articles/cq6q15rdrqeo?at_medium=RSS&at_campaign=rss",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Google confirmó que un atacante le robó en Navidad el código de dos de sus modelos de IA Gemini más recientes.",
+          "url": "https://www.larepublica.co/globoeconomia/google-dice-que-un-atacante-robo-el-codigo-de-dos-modelos-de-ia-de-gemini-4556082",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Anthropic retiró de Claude una herramienta oculta que inspeccionaba los computadores de los usuarios y admitió que podía acceder a datos.",
+          "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Dos astronautas terminaron la reparación de emergencia del sistema de refrigeración de la Estación Espacial Internacional tras tres caminatas espaciales.",
+          "url": "https://elpais.com/ciencia/2026-12-29/dos-astronautas-de-la-estacion-internacional-culminan-su-reparacion-de-emergencia-tras-tres-paseos-espaciales.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Starlink tendría más presencia en Colombia: la empresa de Elon Musk obtendría permiso para probar nuevas antenas.",
+          "url": "https://www.infobae.com/colombia/2026/12/29/starlink-tendria-mayor-presencia-en-colombia-empresa-de-elon-musk-obtendria-permiso-para-probar-nuevas-antenas/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "WhatsApp dejará de funcionar en algunos celulares viejos en 2027: así puede saber si el suyo seguirá siendo compatible.",
+          "url": "https://www.infobae.com/tecno/2026/12/29/como-saber-si-tu-celular-podra-seguir-usando-whatsapp-en-2027-sin-tener-que-comprar-uno-nuevo/",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Los multimillonarios que más ganaron en 2026, de Elon Musk a los creadores de Claude.",
+          "url": "https://www.elcolombiano.com/inicio/quienes-son-los-multimillonarios-con-mayores-ganancias-2026-elon-musk-jeff-bezos-IB45331494",
+          "medios": 3
+        },
+        {
+          "text": "Repaso de 2026: el escándalo de Nvidia, la locura por GTA 6 y el iPhone Duo de Apple.",
+          "url": "https://www.infobae.com/tecno/2026/12/28/el-ano-en-que-la-tecnologia-se-salio-de-control-escandalo-de-nvidia-locura-por-gta-6-y-la-apuesta-de-apple-con-iphone-duo/",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Nueva polémica con PlayStation: su letra pequeña le permite entrenar IA con los datos de los jugadores, sin opción para negarse.",
+          "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Steam reveló lo mejor de 2026: la mitad de los 12 juegos que más dinero generaron son gratis.",
+          "url": "https://www.3djuegos.com/pc/noticias/steam-revela-mejor-2026-mitad-12-juegos-que-dinero-han-generado-gratis",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El RPG Warhammer 40.000: Dark Heresy se retrasa hasta finales de febrero.",
+          "url": "https://www.eurogamer.es/warhammer-40000-dark-heresy-se-retrasa-hasta-finales-de-febrero",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "El catálogo de PlayStation Plus perderá varios juegos AAA a comienzos de enero.",
+          "url": "https://www.levelup.com/noticias/el-catalogo-de-playstation-plus-empeorara-a-principios-de-2027-pues-varios-juegos-aaa-y-mas-titulos-desapareceran-en-enero/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Stranger Than Heaven, el juego de los creadores de Yakuza, celebra un logro pese a las críticas que recibió hace menos de dos semanas.",
+          "url": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/recibio-decenas-criticas-hace-12-dias-sus-autores-ahora-estan-descorchando-champan-stranger-than-heaven-tiene-logro-que-celebrar",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Jugadores de Resident Evil 4 Remake vencen a dos jefes en un segundo con una bombilla.",
+          "url": "https://www.vidaextra.com/accion/bombilla-fue-todo-que-necesitaron-jugadores-resident-evil-4-remake-para-matar-a-dos-jefes-segundo",
+          "medios": 2
+        },
+        {
+          "text": "Los juegos de 2027 que hay que seguir, como Resident Evil y Fable.",
+          "url": "https://www.bbc.co.uk/news/articles/c920x27re746o",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Los 10 videojuegos más esperados de 2027.",
+          "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 93 años Philomena Lee, cuya búsqueda de su hijo inspiró la película Philomena, nominada al Óscar.",
+          "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Murió a los 80 años Marlin \"Boots\" Southerland, el Wade Morrow de la serie Yellowstone.",
+          "url": "https://www.sensacine.com/noticias/series/noticia-1000239154/",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Francesca, hija de Clint Eastwood, compartió la última foto que le tomó a su padre antes de morir.",
+          "url": "https://elpais.com/gente/2026-12-29/francesca-hija-de-clint-eastwood-comparte-la-ultima-foto-que-le-hizo-a-su-padre-antes-de-morir-al-final-aun-le-brillaban-los-ojos.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Emily in Paris se despide tras seis temporadas en Netflix.",
+          "url": "https://es.euronews.com/2026/12/29/emily-in-paris-se-despide-tras-6-temporadas-rutas-por-sus-escenarios-europeos",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un director de Vengadores: Doomsday advierte que podría ser un error creerle al Doctor Doom de Robert Downey Jr.",
+          "url": "https://www.espinof.com/directores-y-guionistas/vengadores-doomsday-podria-esconder-gran-mentira-doctor-doom-origen-su-venganza",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Murió una actriz de La rosa de Guadalupe y Como dice el dicho.",
+          "url": "https://www.semana.com/gente/articulo/luto-en-la-television-murio-actriz-de-la-rosa-de-guadalupe-y-como-dice-el-dicho-la-familia-mantiene-reserva-sobre-la-causa/202616/",
+          "medios": 4
+        },
+        {
+          "text": "Murió a los 79 años Donnie Walsh, el músico que inspiró a los Blues Brothers.",
+          "url": "https://www.cbc.ca/news/entertainment/donnie-walsh-dies-at-79-9.7475603",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "EastEnders lanza un tráiler dramático para su episodio de Año Nuevo.",
+          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-new-years-day-2027-episode-trailer-newsupdate/",
+          "medios": 2,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "El Manchester City cerró el año con un amargo empate ante el Everton en la Premier League.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-city-cierra-el-ano-con-amargo-empate-contra-everton-en-la-premier-league-3612621",
+          "verified": true,
+          "medios": 13
+        },
+        {
+          "text": "América de Cali anunció que David González ya no es su técnico.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-anuncio-que-david-gonzalez-ya-no-es-mas-su-tecnico-488605",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Atlético Nacional anunció sus dos primeros refuerzos para 2027.",
+          "url": "https://www.semana.com/deportes/articulo/atletico-nacional-anuncia-sus-primeros-dos-refuerzos-para-2027-nuevas-caras-para-lucas-gonzalez/202630/",
+          "verified": true,
+          "medios": 8
+        },
+        {
+          "text": "Donnarumma, criticado en el Manchester City, le dio el sí al Inter.",
+          "url": "https://www.mundodeportivo.com/futbol/fichajes/20261229/1004268023/donnarumma.html",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Cristiano Ronaldo envió un mensaje al mundo pidiendo detener las guerras.",
+          "url": "https://www.elcolombiano.com/inicio/cristiano-ronaldo-mensaje-pide-paz-mundial-detengan-las-guerras-CA45326466",
+          "verified": true,
+          "medios": 9
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Jorman Campuzano contó que casi se va a los puños con el técnico de Nacional.",
+          "url": "https://www.semana.com/deportes/articulo/jorman-campuzano-revela-la-pelea-que-tuvo-con-tecnico-de-atletico-nacional-casi-nos-vamos-a-puno/202656/",
+          "medios": 8
+        },
+        {
+          "text": "Daniel Ossa renunció a la presidencia del Independiente Medellín.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
+          "medios": 5
+        },
+        {
+          "text": "La primera decisión de Julián Quiñones tras la muerte de su esposa.",
+          "url": "https://www.semana.com/deportes/articulo/la-primera-decision-que-tomo-julian-quinones-tras-la-muerte-de-su-esposa-ana-gabriela-amato/202608/",
+          "medios": 9
+        },
+        {
+          "text": "Así fue el primer día de Thiago Pitarch como jugador del Racing.",
+          "url": "https://www.marca.com/futbol/racing-santander/2026/12/29/asi-sido-primer-dia-thiago-pitarch-jugador-racing-video.html",
+          "medios": 6
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
