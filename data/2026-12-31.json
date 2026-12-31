@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-31",
+  "title": "Martinelli, condenado a 10 años de cárcel por el caso Odebrecht",
+  "rates": {
+    "dolar": "$3.466,66",
+    "libra": "$4.344,88",
+    "real": "R$ 7,25"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Colombia cierra 2026 con alerta energética"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Díaz-Canel: Cuba no se arrodillará ante EE.UU."
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Jefe de Gucci se disculpa por ofender a clientes"
+    },
+    {
+      "emoji": "💻",
+      "text": "Snapchat pagará 500 millones de dólares por daños"
+    },
+    {
+      "emoji": "🎮",
+      "text": "PS Plus revela sus juegos de enero"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Marvel crea un \"mapa del canon\" contra errores"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Campuzano desmiente pelea en Nacional"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "El expresidente panameño Ricardo Martinelli, asilado en Colombia, fue condenado a 10 años de cárcel por lavado de dinero en el caso Odebrecht. La decisión se puede apelar.",
+          "url": "https://www.elespectador.com/mundo/expresidente-martinelli-condenado-caso-odebrecht/",
+          "verified": true,
+          "medios": 12,
+          "seccion": "latam"
+        },
+        {
+          "text": "Rusia y Ucrania intercambiaron 700 prisioneros de guerra antes de la tregua de Año Nuevo. Hasta el último momento siguieron los ataques entre ambos.",
+          "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "Hallaron sin vida a Diógenes Vinícius, arquero del Santos, tras el choque de lanchas en Río de Janeiro. En el accidente también murieron su hijo, su madre y la niñera.",
+          "url": "https://elpais.com/deportes/2026-12-30/muere-diogenes-vinicius-portero-del-club-santos-en-un-accidente-maritimo-en-rio-de-janeiro.html",
+          "verified": true,
+          "medios": 9,
+          "seccion": "futbol"
+        },
+        {
+          "text": "El Supremo de Brasil mantuvo la pena de 27 años de cárcel para Jair Bolsonaro por la trama golpista y rechazó su pedido de rebaja.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro",
+          "verified": true,
+          "medios": 6,
+          "seccion": "latam"
+        },
+        {
+          "text": "Según The New York Times, ingenieros de SpaceX usaron en secreto los modelos de Anthropic (Claude) para entrenar a Grok, algo que prohíben sus términos. Anthropic les cortó el acceso en noviembre.",
+          "url": "https://www.larepublica.co/globoeconomia/spacex-utilizo-en-secreto-la-inteligencia-artificial-de-anthropic-para-entrenar-a-grok-4556796",
+          "verified": true,
+          "medios": 9,
+          "seccion": "tec"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Colombia cierra 2026 con el sistema eléctrico bajo presión por la sequía y deudas de unos 2,7 billones con los generadores. De febrero a abril sería el periodo más crítico.",
+          "url": "https://www.semana.com/nacion/articulo/colombia-cierra-2026-bajo-presion-energetica-sequia-deudas-millonarias-y-alerta-por-el-suministro-electrico-el-proximo-ano/202622/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Polémica por la Ley de Rescate: los CDT, cheques y dividendos sin reclamar por más de tres años pasarán a un fondo de la Rama Judicial, y no está claro cómo recuperarlos.",
+          "url": "https://www.elcolombiano.com/colombia/ley-rescate-economico-cambios-cdt-dinero-no-reclamado-EG45343986",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Un juez de Sincelejo aplazó para este 31 de diciembre la audiencia que definirá si el alcalde Yahir Acuña y otros cuatro funcionarios van a la cárcel.",
+          "url": "https://www.semana.com/nacion/cartagena/articulo/por-peticion-de-un-abogado-suspenden-audiencia-que-debe-definir-si-envian-o-no-a-prision-a-yahir-acuna/202621/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Andrés Carne de Res abrió su primera sede en Cali, en el centro comercial Cenco Limonar, con más de 1.000 metros cuadrados.",
+          "url": "https://www.larepublica.co/empresas/andres-carne-de-res-abre-sede-en-cenco-limonar-la-primera-ubicada-en-cali-4556731",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "La mamá de Camilo Andrés Perdomo, un colombiano que murió en el frente de guerra en Rusia, pide ayuda al Gobierno para repatriar su cuerpo.",
+          "url": "https://www.semana.com/nacion/medellin/articulo/solo-quiero-traer-el-cuerpo-de-mi-hijo-mama-de-colombiano-muerto-en-frente-de-guerra-en-rusia-pide-ayuda-al-gobierno/202617/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Pipe Bueno rompió el silencio tras el video en el que lanza insultos en la Feria de Cali.",
+          "url": "https://www.semana.com/gente/articulo/se-me-chispoteo-pipe-bueno-rompe-el-silencio-tras-el-video-en-el-que-lanza-insultos-en-la-feria-de-cali/202649/",
+          "medios": 6
+        },
+        {
+          "text": "El embajador Mauricio Gaona agradeció a De La Espriella el elogio por su discurso contra Cuba en la ONU.",
+          "url": "https://www.semana.com/nacion/articulo/mauricio-gaona-le-respondio-a-de-la-espriella-quien-destaco-su-discurso-contra-cuba-en-la-onu/202618/",
+          "medios": 5
+        },
+        {
+          "text": "Revelan imágenes del último adiós a Ana Gabriela Amato, esposa del futbolista Julián Quiñones.",
+          "url": "https://www.elcolombiano.com/inicio/ana-gabriela-amato-revelan-imagenes-funeral-esposa-julian-quinones-LE45365970",
+          "medios": 7
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Díaz-Canel aseguró que Cuba no se rendirá ni se arrodillará ante Estados Unidos tras los ataques sobre la isla.",
+          "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Lula anunció los 41 ministros de su nuevo gobierno, entre ellos el gobernador de Piauí, Rafael Fonteles, en Educación.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/30/veja-quem-sao-os-41-ministros-anunciados-por-lula.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Marina Silva le respondió a Lula tras quedar fuera del nuevo gobierno y negó estar cansada.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Protestas en Chile contra la minera británica Anglo American por un vertido tóxico que contaminó el río Mapocho.",
+          "url": "https://es.euronews.com/2026/12/30/el-vertido-toxico-que-ha-puesto-a-una-multinacional-britanica-en-el-punto-de-mira-en-chile",
+          "verified": true,
+          "medios": 5
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Lula se quejó de que la lista de ministros se filtró antes de su anuncio.",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-reclama-de-lista-de-ministros-divulgada-antes-de-anuncio-em-live-nao-vou-falar-mais/",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Cómo América Latina vuelve a dividirse por Estados Unidos y Cuba.",
+          "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+          "medios": 4
+        },
+        {
+          "text": "Análisis: ¿podrá Estados Unidos imponer un tutelaje en Cuba como hizo en Venezuela?",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
+          "medios": 4
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Un directivo de Kering, dueña de Gucci, pidió disculpas por decir en un video filtrado que \"ordeñan\" como vacas a sus clientes más ricos. La empresa cayó en bolsa.",
+          "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Mongolia entronizó a un niño de 11 años como su máximo líder budista, lo que provocó la ira de China.",
+          "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Nick Park (Wallace y Gromit), Shirley Ballas y el piloto de F1 Lando Norris encabezan la lista de honores de Año Nuevo del Rey en Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        },
+        {
+          "text": "Alerta sanitaria por frío en Reino Unido: la tormenta Eric podría traer nieve a algunas zonas el día de Año Nuevo.",
+          "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Empiezan las cuentas regresivas: las islas del Pacífico son las primeras en recibir 2027.",
+          "url": "https://www.yahoo.com/news/world/articles/years-eve-countdowns-begin-pacific-060334827.html",
+          "verified": true,
+          "medios": 7,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Quince personas fueron llevadas al hospital tras un incendio en un edificio de viviendas en Reino Unido.",
+          "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "El Desfile de las Rosas de California se aplaza por primera vez en su historia por una fuerte tormenta.",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Snap, dueña de Snapchat, llegó a un acuerdo de 500 millones de dólares con varios estados de EE.UU. por daños causados a menores.",
+          "url": "https://www.larepublica.co/globoeconomia/snap-llega-a-un-acuerdo-de-us-500-millones-con-los-estados-por-danos-causados-a-menores-4556834",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Alexandr Wang, jefe de IA de Meta, pidió disculpas tras llamar \"retrasados\" a los humanos en comentarios filtrados y decir que la IA los superará.",
+          "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/alexandr-wang-jefe-de-ia-de-meta-se-disculpa-tras-llamar-retrasados-a-los-humanos-y-asegurar-que-la-inteligencia-artificial-los-superara-3612716",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Se filtró la fecha del primer Samsung Unpacked de 2027, donde se presentarían los Galaxy S27.",
+          "url": "https://hipertextual.com/mobile/samsung-galaxy-s27-filtrada-fecha-presentacion/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Apple anunció un nuevo requisito obligatorio para crear una cuenta.",
+          "url": "https://www.semana.com/tecnologia/articulo/apple-anuncia-un-cambio-para-sus-usuarios-este-requisito-sera-obligatorio-al-crear-una-cuenta/202631/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "El telescopio James Webb descubrió unos \"ojos rojos\" en una galaxia lejana.",
+          "url": "https://www.elespectador.com/ciencia/los-ojos-rojos-que-descubrio-el-telescopio-james-webb-en-una-galaxia-lejana/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "PlayStation confirmó los cuatro juegos de PS Plus para enero de 2027 en PS5 y PS4, entre ellos el modo multijugador de Ghost of Yotei.",
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-4-juegos-ps4-ps5-enero-2027-para-miembros-ps-plus",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un actor demandó a Rockstar porque dice que usaron su cara para un personaje de GTA 6. El estudio ya respondió.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/actor-gta-6-demanda-a-rockstar-contrataron-para-ser-extra-asegura-haber-visto-su-cara-donde-no-debia",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Konami avisa que el regreso de Silent Hill no termina con el remake del primer juego: tiene más planes para la saga.",
+          "url": "https://www.vidaextra.com/accion/konami-avisa-solo-hemos-lanzado-primera-tanda-juegos-silent-hill",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Xbox despide 2026 con su primer hardware de 2027: un mando de edición especial.",
+          "url": "https://www.levelup.com/noticias/xbox-sorprende-a-sus-jugadores-y-revela-su-primer-nuevo-hardware-para-2027-y-sera-uno-edicion-especial/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Una editora hace campaña para que los estudios no usen las tarjetas llave en Nintendo Switch 2.",
+          "url": "https://www.vidaextra.com/nintendo-switch-2/editora-quiere-convencer-a-todos-que-no-usen-tarjetas-llave-nintendo-switch-2",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Este juego superó a Zelda como el más descargado de Nintendo Switch 2 en 2026.",
+          "url": "https://www.infobae.com/tecno/2026/12/30/este-juego-supero-a-zelda-como-el-mas-descargado-de-nintendo-switch-2-en-2026/",
+          "medios": 1
+        },
+        {
+          "text": "Nintendo quería que The Legend of Zelda empezara con un emblema español, pero una crisis lo impidió hace 40 años.",
+          "url": "https://www.3djuegos.com/juegos/the-legend-of-zelda/noticias/nintendo-queria-que-the-legend-of-zelda-empezase-emblema-espanol-hace-40-anos-crisis-inesperada-impidio",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Kevin Feige confirmó que Marvel Studios desarrolla el \"Canon Map\", una herramienta para evitar errores de guion en el UCM.",
+          "url": "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Damián Szifron despidió a Clint Eastwood y reveló que el actor quiso dirigir una nueva versión de Relatos salvajes.",
+          "url": "https://www.lanacion.com.ar/espectaculos/cine/damian-szifron-revelo-que-clint-eastwood-quiso-dirigir-una-remake-de-relatos-salvajes-nid30122026/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Los hermanos Russo hablan de la aparición de Spider-Man en Vengadores: Doomsday y dicen que hay pistas escondidas.",
+          "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "\"Puedes verlo todo\", el documental sobre Elizabeth Holmes, se volvió un fenómeno y genera teorías entre el público.",
+          "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Kit Harington contó que fue al casting de Juego de Tronos con un ojo morado tras una pelea en un McDonald's.",
+          "url": "https://www.vidaextra.com/series/kit-harington-actor-fui-al-casting-juego-tronos-ojo-morado-me-dieron-paliza-mcdonald-s",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El estilista Law Roach dice que no le cobra a Zendaya desde hace 10 años y que los estudios deberían pagarle.",
+          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/",
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Disney tuvo una isla para adultos donde cada noche era Nochevieja, y terminó mal.",
+          "url": "https://www.3djuegos.com/tv-series/noticias/disney-tuvo-isla-discotecas-bares-para-adultos-que-cada-noche-era-nochevieja-termino-fatal",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Jorman Campuzano desmintió la pelea interna con el técnico de Atlético Nacional y dejó en duda su futuro en el club.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-desmintio-pelea-interna-en-atletico-nacional-y-se-refirio-a-su-futuro-3612798",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Yilmar Velásquez deja a Santa Fe y firma con el DC United de la MLS.",
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/yilmar-velasquez-de-estar-borrado-en-el-santa-fe-campeon-a-fichar-en-la-mls-es-nuevo-jugador-del-dc-united-3612911",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Arsenal le ganó 1-2 al Fulham y Manchester United también ganó: así queda la tabla de la Premier League.",
+          "url": "https://www.semana.com/deportes/articulo/posiciones-en-premier-league-tras-las-victorias-de-manchester-united-y-arsenal-hay-movimiento/202609/",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Camilo Durán cerró 2026 con un doblete con el Celtic.",
+          "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/camilo-duran-vuela-y-despide-el-ano-con-doblete-en-celtic-f202612-n/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Botafogo anunció la salida de cinco jugadores con contrato vencido, entre ellos Tiquinho Soares.",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Es oficial: David González deja de ser el entrenador del América de Cali.",
+          "url": "https://colombia.as.com/futbol/david-gonzalez-no-seria-mas-entrenador-del-america-de-cali-f202612-n/",
+          "medios": 7
+        },
+        {
+          "text": "La Dimayor publicó la lista de jugadores que arrancan suspendidos la Liga BetPlay 2027-I.",
+          "url": "https://www.semana.com/deportes/articulo/oficial-dimayor-anuncia-la-lista-de-jugadores-que-arrancan-suspendidos-la-liga-betplay-2027-l/202649/",
+          "medios": 6
+        },
+        {
+          "text": "Otro club histórico del FPC se interesa en Santiago Arias y compite con Medellín.",
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/club-del-fpc-competiria-con-medellin-para-fichar-a-santiago-arias-488836",
+          "medios": 5
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
