@@ -1,0 +1,452 @@
+{
+  "date": "2027-01-01",
+  "title": "Avalancha en Cachemira deja al menos 60 muertos",
+  "rates": {
+    "dolar": "$3.466,66",
+    "libra": "$4.410,80",
+    "real": "R$ 7,24"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Nuevo ataque con drones mata militares en Antioquia"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Gleisi Hoffmann revela que superó un tumor"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Reino Unido prohíbe el tabaco a nacidos desde 2009"
+    },
+    {
+      "emoji": "💻",
+      "text": "Anthropic frena ciberataque tras robo a Google"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Epic regala Payday 3 por pocas horas"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Kiefer Sutherland, acusado de agredir a conductor"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Real Madrid ficha a JJ Gabriel, de 16 años"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "Al menos 60 muertos tras una avalancha que sepultó una aldea en la Cachemira india, en medio de las nevadas más fuertes en décadas.",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en",
+          "seccion": "politica"
+        },
+        {
+          "text": "EE.UU. subirá al 35 % los aranceles adicionales a los autos y autopartes de Canadá.",
+          "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-rdf",
+          "verified": true,
+          "medios": 8,
+          "seccion": "politica"
+        },
+        {
+          "text": "Díaz-Canel insiste en que Cuba no se rendirá, pero abre la puerta a negociar con EE.UU.; Trump habla de conversaciones \"muy buenas\" con La Habana.",
+          "url": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 7,
+          "seccion": "latam"
+        },
+        {
+          "text": "Trump reunió a su equipo de seguridad en Mar-a-Lago para estudiar nuevos ataques contra Irán; según fuentes, también se habló de Cuba.",
+          "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say",
+          "verified": true,
+          "medios": 3,
+          "lang": "en",
+          "seccion": "politica"
+        },
+        {
+          "text": "Desde hoy el galón de gasolina sube $1.770 y el ACPM $329 en Colombia; Villavicencio tendrá la gasolina más cara ($18.201).",
+          "url": "https://www.elcolombiano.com/negocios/aumento-gasolina-acpm-enero-2027-impuestos-ley-rescate-NL45390951",
+          "verified": true,
+          "medios": 5,
+          "seccion": "colombia"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Nuevo ataque con drones contra el Ejército en Remedios (Antioquia); según El Colombiano deja dos militares muertos y dos heridos.",
+          "url": "https://www.elcolombiano.com/colombia/ataque-drones-explosivos-ejercito-dos-militares-muertos-y-dos-heridos-remedios-antioquia-AF45377667",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Atacan con drones la base militar de Rioblanco (Tolima) y la estación de Policía de La Argentina (Huila).",
+          "url": "https://www.semana.com/nacion/regionales/articulo/atacan-con-drones-la-base-militar-de-rioblanco-en-tolima-y-estacion-de-policia-de-la-argentina-huila/202655/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Atentado con explosivos contra la Fiscalía en Villagarzón (Putumayo) obliga a trasladar el despacho a Mocoa.",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/atentado-contra-la-fiscalia-en-villagarzon-putumayo-obliga-al-traslado-de-su-despacho-a-mocoa-3612967",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "La ANDI respalda el aumento del 12,1 % de la UPC para 2027, pero advierte que siguen las brechas financieras en salud.",
+          "url": "https://www.portafolio.co/economia/finanzas/andi-respalda-aumento-del-12-1-en-la-upc-para-2027-pero-advierte-que-persisten-brechas-financieras-en-salud-509386",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Ozuna y Hamilton, confirmados para la Coronación del Carnaval de Barranquilla 2027.",
+          "url": "https://www.semana.com/cultura/musica/articulo/confirmado-ozuna-y-hamilton-estaran-en-la-coronacion-del-carnaval-de-barranquilla-2027-estos-son-los-otros-artistas/202656/",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "La Universidad Nacional explicó por qué pidió a la Policía entrar al campus por el caso del comedor KOKOA.",
+          "url": "https://www.elcolombiano.com/colombia/que-paso-universidad-nacional-ingreso-undmo-manifestaciones-comedor-kokoa-policia-EF45379148",
+          "medios": 4
+        },
+        {
+          "text": "Abelardo de la Espriella envió su mensaje de fin de año y promete un mejor 2027.",
+          "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-mensaje-fin-de-ano-promete-mejor-2027-AL45390541",
+          "medios": 3
+        },
+        {
+          "text": "El excanciller Julio Londoño defiende la postura de Colombia en la ONU frente a la acción de EE.UU. en Cuba.",
+          "url": "https://www.eltiempo.com/politica/gobierno/la-posicion-en-naciones-unidas-ha-sido-coherente-excanciller-julio-londono-destaca-estrategia-de-colombia-frente-a-accion-de-ee-uu-en-cuba-3612748",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Gleisi Hoffmann, que vuelve al gabinete de Lula, contó que le extirparon un tumor en el intestino y que ya terminó la quimioterapia.",
+          "url": "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/",
+          "verified": true,
+          "medios": 8,
+          "lang": "pt"
+        },
+        {
+          "text": "Multitudes en Copacabana para recibir 2027 con 12 minutos de fuegos artificiales y un show de 2.027 drones.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/praia-de-copacabana-na-zona-sul-do-rio-atrai-multidao-para-o-reveillon.shtml",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "A horas del Réveillon, edificios de Copacabana llevaban más de cinco días sin electricidad.",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias/",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "Edson Fachin, presidente del Supremo de Brasil, dice que la ética será central en el STF en 2027 y pide un \"choque republicano\".",
+          "url": "https://www.cnnbrasil.com.br/politica/em-mensagem-de-final-de-ano-fachin-diz-que-pais-precisa-de-choque-republicano-e-que-etica-deve-ocupar-lugar-central/",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Así fue la llegada de 2027 alrededor del mundo.",
+          "url": "https://www.cnnbrasil.com.br/internacional/veja-como-foi-a-chegada-do-ano-de-2027-ao-redor-do-mundo/",
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Virginia Fonseca usó suero en la vena tras las fiestas y generó una alerta sobre el alcohol.",
+          "url": "https://www.cnnbrasil.com.br/saude/virginia-fonseca-usa-soro-na-veia-apos-festas-e-gera-alerta-alcool-reduz-a-capacidade-dos-rins-de-reter-agua/",
+          "medios": 5,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Desde hoy en Reino Unido es ilegal vender cigarrillos y tabaco a cualquier persona nacida después de 2008.",
+          "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+          "verified": true,
+          "medios": 3,
+          "lang": "en"
+        },
+        {
+          "text": "La tregua de Año Nuevo entre Rusia y Ucrania se mantiene pese a denuncias mutuas de violaciones, con un nuevo canje de prisioneros.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Una fuerte tormenta invernal azota California con lluvias torrenciales, inundaciones y nieve, y amenaza las celebraciones de Año Nuevo.",
+          "url": "https://www.elnuevodia.com/noticias/el-tiempo/notas/potente-tormenta-invernal-amenaza-las-celebraciones-de-ano-nuevo-en-california/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Murió Mary Bell, quien en 1968 mató a dos niños en Newcastle cuando tenía 11 años, uno de los casos más conocidos del Reino Unido.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "El mundo recibe 2027 entre fuegos artificiales y reflexión, tras un año de guerras, crisis de energía y desastres climáticos.",
+          "url": "https://www.philstar.com/world/2027/01/01/2580340/world-sees-2027-hopes-and-reflection",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Anthropic frenó un intento de ciberataque días después del robo de código de la IA de Google.",
+          "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Mustafa Suleyman, jefe de IA de Microsoft, lanza 15 predicciones para 2027, de robots humanoides a avances médicos.",
+          "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Una sonda de la NASA fotografió en Marte una formación con forma de oso.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/sonda-da-nasa-registra-formacao-em-marte-com-formato-de-urso-veja-imagem.shtml",
+          "verified": true,
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El bitcoin se recupera hasta US$50.000 por señales de consenso sobre un plan contra la amenaza cuántica.",
+          "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-a-us-50-000-por-senales-de-consenso-sobre-plan-cuantico-4557222",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Desde 2027 los fabricantes deberán cumplir una norma para que una batería dañada no obligue a comprar otro celular.",
+          "url": "https://www.semana.com/tecnologia/articulo/si-la-bateria-de-su-celular-se-dana-ya-no-tendria-que-comprar-otro-la-norma-que-deberan-cumplir-los-fabricantes-desde-2027/202611/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Un ciberataque contra Ecuador despierta temores de un futuro de hackeos turbulentos.",
+          "url": "https://www.elespectador.com/mundo/america/un-ciberataque-a-ecuador-genera-temores-de-un-futuro-turbulento-de-hackeos/",
+          "medios": 1
+        },
+        {
+          "text": "Las startups de Antioquia recaudaron más de US$340 millones en 2026.",
+          "url": "https://www.elcolombiano.com/inicio/startups-paisas-inversion-340-millones-dolares-2026-OE45369250",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Epic Games Store regala Payday 3 por pocas horas, como último juego gratis de 2026.",
+          "url": "https://www.3djuegos.com/juegos/payday-3/noticias/juegas-pc-puedes-descargar-gratis-quedarte-para-siempre-nuevo-regalo-epic-games-solo-tienes-unas-horas-para-hacerte-payday-3",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Rusia declara \"indeseables\" a los creadores de Metro 2039, como ya hizo con los de Stalker 2.",
+          "url": "https://www.vidaextra.com/fps/creadores-metro-2039-se-unen-a-s-t-a-l-k-e-r-declarados-como-indeseables-rusia",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Nintendo Switch 2 fue la consola más vendida de 2026.",
+          "url": "https://www.larepublica.co/ocio/nintendo-switch-2-lidero-las-ventas-de-consolas-de-videojuegos-en-2026-4557267",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Xbox Game Pass arranca 2027 con seis juegos confirmados, cuatro de ellos desde el día de lanzamiento.",
+          "url": "https://generacionxbox.com/xbox-game-pass-comienza-2027-con-6-juegos-confirmados-4-llegaran-de-dia-1/",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Un GTA perdido revela que Rockstar quería llevar la saga a Miami mucho antes de Vice City.",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-2/noticias/hay-gta-perdido-que-no-sabiamos-nada-prueba-que-rockstar-queria-llevar-saga-a-miami-mucho-antes-vice-city",
+          "verified": true,
+          "medios": 2
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Antes de Resident Evil, Shinji Mikami diseñó un juego de Disney con puzles e inventario limitado.",
+          "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-crear-resident-evil-shinji-mikami-diseno-videojuego-disney-que-jugaba-puzles-inventario-limitado",
+          "medios": 1
+        },
+        {
+          "text": "El creador de Cyberpunk recurrió a una bomba nuclear para salvar su RPG en una Nochevieja.",
+          "url": "https://www.3djuegos.com/juegos/cyberpunk-2077/noticias/al-creador-cyberpunk-no-le-vino-bien-celebrar-ano-nuevo-acabo-lanzando-bomba-nuclear-para-salvar-su-rpg",
+          "medios": 1
+        },
+        {
+          "text": "Shawn Layden, exjefe de PlayStation, dice que en los videojuegos todos los caminos llevan a Miyamoto.",
+          "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "El actor Kiefer Sutherland enfrenta cargos por presuntamente agredir a un conductor de Uber.",
+          "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Revelados los concursantes de la nueva temporada de The Traitors, entre ellos un jugador profesional de póker y un luchador.",
+          "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "A24 compra el histórico cine Los Feliz 3 de Los Ángeles.",
+          "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        },
+        {
+          "text": "Alicia Keys volverá a presentar los Grammy por primera vez desde 2020.",
+          "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Llega \"Ink\", de Danny Boyle, sobre el nacimiento del sensacionalismo en la prensa británica.",
+          "url": "https://www.sensacine.com/noticias/cine/noticia-1000237032/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Taylor Swift envió un mensaje sorpresa a sus fans en el especial de Año Nuevo de Dick Clark.",
+          "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "El anime de invierno 2027 arranca con The One Piece, One Punch Man y Sekiro.",
+          "url": "https://www.vidaextra.com/series/anime-temporada-invierno-2027-the-one-piece-one-punch-man-sekiro-primeros-grandes-estrenos-ano",
+          "medios": 2
+        },
+        {
+          "text": "James Cameron gana el caso contra una actriz que lo acusaba de usar su rostro en Avatar.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/james-cameron-vence-caso-contra-atriz-que-o-acusa-de-usar-seu-rosto-em-avatar.shtml",
+          "medios": 1,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Real Madrid hace oficial el fichaje de JJ Gabriel, joya de 16 años del Manchester United.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/real-madrid-hace-oficial-el-fichaje-de-una-joya-del-manchester-united-de-16-anos-de-quien-se-trata-3613054",
+          "verified": true,
+          "medios": 9
+        },
+        {
+          "text": "Endrick sufre una fractura en el pie, será operado y podría perderse hasta seis meses con el Real Madrid.",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/endrick-fratura-metatarso-e-pode-desfalcar-o-real-madrid-por-ate-seis-meses/",
+          "verified": true,
+          "medios": 7,
+          "lang": "pt"
+        },
+        {
+          "text": "Millonarios tendría encaminado el fichaje del argentino Matías Palavecino para reemplazar a David Mackalister Silva.",
+          "url": "https://www.futbolred.com/futbol-colombiano/liga-betplay/millonarios-tendria-encaminado-el-fichaje-de-matias-palavecino-para-la-temporada-2027-276881",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "El representante de Julián Quiñones cuenta que el delantero está devastado tras la muerte de su esposa.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/representante-del-futbolista-colombiano-julian-quinones-hablo-tras-muerte-de-esposa-del-jugador-ana-gabriela-y-revelo-como-se-encuentra-devastado-3613026",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Mainoo asegura que el Manchester United \"hizo clic\" con Pochettino.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Courtois estará de baja al menos tres semanas con el Real Madrid.",
+          "url": "https://elpais.com/deportes/futbol/2026-12-31/thibaut-courtois-al-menos-tres-semanas-de-baja.html",
+          "medios": 4
+        },
+        {
+          "text": "Leandro Paredes fue elegido Rey de América y Messi reina en Estados Unidos.",
+          "url": "https://www.mundodeportivo.com/futbol/internacional/20261231/1004268672/messi-reina-estados-unidos-paredes-corona-nuevo-rey-america.html",
+          "medios": 4
+        },
+        {
+          "text": "Así será el velorio del arquero Diógenes y sus familiares en Santos.",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2027/01/01/entenda-como-sera-o-velorio-do-goleiro-diogenes-e-familiares-em-santos.ghtml",
+          "medios": 2,
+          "lang": "pt"
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
