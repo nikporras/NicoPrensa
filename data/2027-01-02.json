@@ -1,0 +1,469 @@
+{
+  "date": "2027-01-02",
+  "title": "EE.UU. e Israel vuelven a bombardear Irán",
+  "rates": {
+    "dolar": "$3.466,66",
+    "libra": "$4.410,80",
+    "real": "R$ 7,26"
+  },
+  "resumen": [
+    {
+      "emoji": "🇨🇴",
+      "text": "Atentado contra batallón en Pamplona deja dos muertos"
+    },
+    {
+      "emoji": "🌎",
+      "text": "Fux propone acabar con las Turmas del STF"
+    },
+    {
+      "emoji": "🏛️",
+      "text": "Israel cierra su espacio aéreo en alerta máxima"
+    },
+    {
+      "emoji": "💻",
+      "text": "Muere el neurocientífico António Damásio"
+    },
+    {
+      "emoji": "🎮",
+      "text": "Los juegos y tendencias para seguir en 2027"
+    },
+    {
+      "emoji": "🎬",
+      "text": "Muere Louie Pérez, cofundador de Los Lobos"
+    },
+    {
+      "emoji": "⚽",
+      "text": "Nacional lanza Gesta, su propia marca de ropa"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top",
+      "emoji": "🔥",
+      "title": "Lo más importante",
+      "stories": [
+        {
+          "text": "EE.UU. e Israel lanzaron una nueva ola de bombardeos sobre Irán, con explosiones en Isfahán, Mashhad y Bandar Abbas. Teherán respondió con misiles y drones contra Israel y bases de EE.UU. en la región.",
+          "url": "https://www.larepublica.co/globoeconomia/donald-trump-confirma-nuevos-ataques-de-estados-unidos-e-israel-contra-objetivos-en-iran-4557705",
+          "verified": true,
+          "medios": 7,
+          "seccion": "politica"
+        },
+        {
+          "text": "Trump dijo que los ataques apuntaron a una reunión del líder supremo Mojtaba Khamenei con altos mandos, y calcula que hay hasta un 70 % de probabilidad de que hayan muerto. Todavía no hay confirmación.",
+          "url": "https://www.infobae.com/america/mundo/2027/01/02/trump-afirmo-que-los-ataques-de-eeuu-tuvieron-como-objetivo-una-reunion-del-lider-supremo-irani-mojtaba-khamenei-y-altos-mandos-militares/",
+          "verified": true,
+          "medios": 5,
+          "seccion": "politica"
+        },
+        {
+          "text": "El presidente De La Espriella confirmó un bombardeo contra los Conquistadores de la Sierra Nevada en La Guajira, con un balance preliminar de 29 muertos. Es el más letal de su gobierno.",
+          "url": "https://www.semana.com/nacion/barranquilla/articulo/abelardo-de-la-espriella-confirma-que-bombardeo-en-la-guajira-deja-preliminarmente-29-muertos/202743/",
+          "verified": true,
+          "medios": 7,
+          "seccion": "colombia"
+        },
+        {
+          "text": "Cuba reconoció que fabricaba drones en la planta de La Habana que atacó EE.UU., pero dice que son de observación, con menos de 10 km de alcance, y no una amenaza.",
+          "url": "https://www.elcolombiano.com/inicio/cuba-reconoce-proegrama-drones-defensivos-CF45403230",
+          "verified": true,
+          "medios": 8,
+          "seccion": "latam"
+        },
+        {
+          "text": "Murió a los 24 años el brasileño Arthur Sales, del Mamelodi Sundowns, tras casi dos semanas en cuidados intensivos por un golpe en la cabeza en un entrenamiento. Había jugado la Intercontinental ante el PSG.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/murio-arthur-sales-futbolista-brasileno-del-mamelodi-que-jugo-final-ante-psg-en-la-intercontinental-3613130",
+          "verified": true,
+          "medios": 6,
+          "seccion": "futbol"
+        }
+      ],
+      "tambien": []
+    },
+    {
+      "id": "colombia",
+      "emoji": "🇨🇴",
+      "title": "Colombia",
+      "stories": [
+        {
+          "text": "Un carro bomba atacó el Batallón n.º 13 en Pamplona (Norte de Santander): murieron una niña y una adulta mayor y hay cuatro heridos. El Ejército culpa al ELN.",
+          "url": "https://www.elcolombiano.com/colombia/atentado-explosivos-batallon-militar-pamplona-norte-de-santander-dos-muertos-cuatro-heridos-NL45392096",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Murió en Cartagena la periodista María del Rosario \"la Nena\" Arrázola, una de las grandes cronistas e investigadoras del país.",
+          "url": "https://www.semana.com/nacion/articulo/luto-en-el-periodismo-colombiano-murio-maria-del-rosario-la-nena-arrazola/202753/",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Estalló un carro bomba en la vía Puerto Gaitán a Rubiales (Meta): las autoridades confirman al menos un muerto y varios heridos.",
+          "url": "https://www.elcolombiano.com/colombia/carro-bomba-explosion-puerto-gaitan-rubiales-meta-2027-HL45396331",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Un bebé de tres meses murió en Soacha por una bala perdida en Año Nuevo. La Alcaldía ofrece hasta $30 millones por información.",
+          "url": "https://www.elcolombiano.com/colombia/bebe-murio-bala-perdida-soacha-recompensa-30-millones-KL45398406",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un incendio forestal en Soacha, causado al parecer por un volador, mandó una densa columna de humo sobre el sur de Bogotá.",
+          "url": "https://www.semana.com/nacion/articulo/incendio-en-mondonedo-genera-alerta-en-bogota-una-localidad-ya-esta-recibiendo-una-densa-columna-de-humo/202753/",
+          "verified": true,
+          "medios": 3
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Hallaron muertos en la represa de La Fe, en El Retiro, a una madre y su hijo que estaban desaparecidos.",
+          "url": "https://www.elcolombiano.com/colombia/hallaron-muertos-represa-fe-el-retiro-madre-e-hijo-desaparecidos-IL45398819",
+          "medios": 3
+        },
+        {
+          "text": "Dos accidentes complicaron la movilidad en la vía Bogotá a Girardot el 1 de enero.",
+          "url": "https://www.portafolio.co/economia/regiones/atencion-viajeros-dos-accidentes-complican-la-movilidad-en-la-via-bogota-girardot-este-1-de-enero-de-509397",
+          "medios": 3
+        },
+        {
+          "text": "En Pasto y Cúcuta la gasolina subió menos de $300 por galón en enero, frente a $1.770 en el resto del país.",
+          "url": "https://www.portafolio.co/economia/regiones/aumento-de-gasolina-fue-mucho-menor-en-estas-dos-ciudades-subio-menos-de-300-por-galon-en-enero-509406",
+          "medios": 1
+        },
+        {
+          "text": "Un ataque de abejas en el cerro de las Tres Cruces de Medellín dejó cuatro heridos.",
+          "url": "https://www.elcolombiano.com/inicio/ataque-abejas-cerro-tres-cruces-enero-2027-BL45397143",
+          "medios": 3
+        }
+      ]
+    },
+    {
+      "id": "latam",
+      "emoji": "🌎",
+      "title": "Latinoamérica",
+      "stories": [
+        {
+          "text": "Brasil: el presidente del STF, Luiz Fux, propuso acabar con las Turmas del tribunal y limitar las decisiones individuales de los ministros.",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Más de 40.000 inmuebles empezaron 2027 sin luz en Río de Janeiro.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro.shtml",
+          "verified": true,
+          "medios": 3,
+          "lang": "pt"
+        },
+        {
+          "text": "Mega da Virada 2026: siete apuestas acertaron los seis números y se reparten el premio.",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+          "verified": true,
+          "medios": 5,
+          "lang": "pt"
+        },
+        {
+          "text": "Un trabajador cayó mientras montaba la estructura para la posesión de Lula, prevista para el 5 de enero en Brasilia, y fue hospitalizado.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-e-e-hospitalizado.shtml",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Estados Unidos aconseja a sus ciudadanos salir de Cuba.",
+          "url": "https://es.euronews.com/2026/12/31/estados-unidos-aconseja-a-sus-ciudadanos-salir-de-cuba",
+          "medios": 3
+        },
+        {
+          "text": "Un primo de Diógenes relata sus últimas palabras: saltó al mar a buscar a su bebé antes de desaparecer.",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/02/cade-meu-filho-primo-relata-as-ultimas-palavras-de-diogenes-apos-pular-no-mar-a-procura-do-bebe-e-sumir-ao-ser-atingido-por-onda.ghtml",
+          "medios": 1,
+          "lang": "pt"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "emoji": "🏛️",
+      "title": "Política",
+      "stories": [
+        {
+          "text": "Israel, en alerta máxima: cerró su espacio aéreo, suspendió vuelos y clases, y limitó la actividad a lo esencial hasta el 3 de enero por temor a la respuesta iraní.",
+          "url": "https://www.lanacion.com.ar/el-mundo/israel-cerro-su-espacio-aereo-y-suspendio-todos-los-vuelos-ante-la-posible-contraofensiva-de-iran-nid01012027/",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Según fuentes militares, EE.UU. lanzó por primera vez la \"madre de todas las bombas\" (MOAB) contra Irán, desde bombarderos B-1.",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-lancam-mae-de-todas-as-bombas-contra-o-ira-dizem-fontes/",
+          "verified": true,
+          "medios": 6,
+          "lang": "pt"
+        },
+        {
+          "text": "Reino Unido: las facturas de energía suben para millones de hogares con el nuevo tope de precios de enero.",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "verified": true,
+          "medios": 5,
+          "lang": "en"
+        },
+        {
+          "text": "Nigel Farage, líder de Reform UK, se casó con Laure Ferrari; su aliado George Cottrell fue el padrino.",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+          "verified": true,
+          "medios": 6,
+          "lang": "en"
+        },
+        {
+          "text": "Dos detenidos tras un triple apuñalamiento en Slough que dejó un muerto y otro herido grave.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+          "verified": true,
+          "medios": 4,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "El aeropuerto de Dubái, uno de los más transitados del mundo, cancela vuelos tras los ataques a Irán.",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/02/aeroporto-de-dubai-um-dos-mais-movimentados-do-mundo-cancela-voos-apos-ataques-dos-eua-e-israel-ao-ira.ghtml",
+          "medios": 4,
+          "lang": "pt"
+        },
+        {
+          "text": "El desfile de Año Nuevo llenó de color las calles de Londres.",
+          "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
+          "medios": 4,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "tec",
+      "emoji": "💻",
+      "title": "Tecnología",
+      "stories": [
+        {
+          "text": "Murió a los 82 años António Damásio, el neurocientífico portugués que mostró el papel de las emociones en las decisiones. Fue premio Príncipe de Asturias.",
+          "url": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Dos usuarios demandaron a Anthropic por un programa oculto en Claude Desktop que enviaba datos de sus equipos a un proveedor antifraude.",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/01/dos-usuarios-demandaron-a-anthropic-por-un-programa-oculto-en-claude-desktop-que-revisaba-sus-computadoras/",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "La caída de Nvidia devuelve a Apple al primer puesto entre las 100 empresas más valiosas del mundo.",
+          "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Artemis III, otro eclipse total y la búsqueda de planetas como la Tierra: los hitos espaciales que marcarán 2027.",
+          "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "EE.UU. destapa una red que desvió chips de Nvidia a China por USD 2.500 millones con sobornos y etiquetas despegadas con secador.",
+          "url": "https://www.infobae.com/estados-unidos/2027/01/01/sobornos-en-efectivo-y-etiquetas-despegadas-con-secador-de-pelo-asi-desviaban-chips-de-nvidia-a-china-por-usd-2500-millones/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Elon Musk lidera la construcción del edificio más grande del mundo.",
+          "url": "https://www.infobae.com/tecno/2026/12/31/elon-musk-lidera-la-construccion-del-edificio-mas-grande-del-mundo-donde-estara-y-para-que-se-usara/",
+          "medios": 3
+        },
+        {
+          "text": "La primera foto de la NASA en 2027 no muestra un cohete ni un planeta.",
+          "url": "https://www.infobae.com/america/ciencia-america/2027/01/01/ni-un-cohete-ni-un-planeta-ni-una-mision-espacial-que-muestra-la-primera-foto-de-la-nasa-en-2027/",
+          "medios": 1
+        },
+        {
+          "text": "La lluvia de meteoros Cuadrántidas tendrá su pico la noche del domingo.",
+          "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+          "medios": 1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "juegos",
+      "emoji": "🎮",
+      "title": "Videojuegos",
+      "stories": [
+        {
+          "text": "Tomb Raider, Final Fantasy y más: los juegos y tendencias de la industria para seguir en 2027.",
+          "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2027/01/tomb-raider-final-fantasy-os-games-e-trends-da-industria-de-jogos-para-ficar-de-olho-em-2027.shtml",
+          "verified": true,
+          "medios": 2,
+          "lang": "pt"
+        },
+        {
+          "text": "Estos son los lanzamientos de videojuegos de enero de 2027.",
+          "url": "https://www.eurogamer.es/lanzamientos-de-videojuegos-en-enero-de-2027",
+          "verified": true,
+          "medios": 2
+        },
+        {
+          "text": "Los jugadores critican cambios silenciosos en GTA 6 y piden a Rockstar que los revierta.",
+          "url": "https://generacionxbox.com/los-cambios-secretos-de-gta-6-no-han-sentado-bien-y-los-jugadores-piden-a-rockstar-que-rectifique/",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "Larian, el estudio de Baldur's Gate 3, prefiere su propio motor antes que depender de Unreal Engine 5.",
+          "url": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
+          "verified": false,
+          "medios": 1
+        },
+        {
+          "text": "S.T.A.L.K.E.R. 2 prepara grandes novedades para 2027 y volverá a Xbox Game Pass.",
+          "url": "https://generacionxbox.com/s-t-a-l-k-e-r-2-prepara-grandes-novedades-para-2027-volvera-a-xbox-game-pass/",
+          "verified": false,
+          "medios": 1
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Warren Spector reconoce lo que hizo mal con System Shock 3, hoy en pausa.",
+          "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+          "medios": 1
+        },
+        {
+          "text": "Skövde, la pequeña ciudad sueca que impulsa un ecosistema único de videojuegos.",
+          "url": "https://es.euronews.com/2027/01/01/skovde-la-pequena-ciudad-sueca-que-impulsa-un-ecosistema-unico-de-videojuegos",
+          "medios": 1
+        },
+        {
+          "text": "Dos desarrolladores explican por qué en España no se pueden hacer juegos como en Polonia.",
+          "url": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+          "medios": 1
+        }
+      ]
+    },
+    {
+      "id": "cine",
+      "emoji": "🎬",
+      "title": "Cine y series",
+      "stories": [
+        {
+          "text": "Murió a los 73 años Louie Pérez, cofundador de Los Lobos, la banda que popularizó \"La Bamba\" en la película de 1987.",
+          "url": "https://www.elcolombiano.com/inicio/murio-louie-perez-cofundador-los-lobos-la-bamba-EF45401566",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "El universo Marvel recaudó US$4.400 millones en 2026, el 12 % de la taquilla mundial, más que algunos estudios completos.",
+          "url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Conmutan la cadena perpetua de Brendan Dassey, protagonista de la serie documental \"Making a Murderer\".",
+          "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Los hermanos Russo preparan una versión exclusiva de \"Vengadores: Doomsday\" como regalo para los fans.",
+          "url": "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
+          "verified": true,
+          "medios": 3
+        },
+        {
+          "text": "Un fan de Demon Slayer usó IA para animar el final del manga y Sony ya intervino.",
+          "url": "https://www.levelup.com/en/news/demon-slayer-fan-uses-ai-to-animate-mangas-ending-for-2000-ahead-of-infinity-castle-sequels-but-sony-has-already-stepped-in/",
+          "verified": true,
+          "medios": 2,
+          "lang": "en"
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Bravo y Peacock retiran de forma misteriosa el programa Small Town Trouble: Texas.",
+          "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+          "medios": 2,
+          "lang": "en"
+        },
+        {
+          "text": "Netflix estrena la versión definitiva de una de sus mejores películas de terror y ciencia ficción.",
+          "url": "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
+          "medios": 2
+        }
+      ]
+    },
+    {
+      "id": "futbol",
+      "emoji": "⚽",
+      "title": "Fútbol",
+      "stories": [
+        {
+          "text": "Atlético Nacional presentó \"Gesta\", su propia marca de ropa deportiva, tras 14 años con Nike.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/atletico-nacional-abre-una-nueva-era-presento-gesta-su-marca-propia-de-indumentaria-tras-14-anos-con-nike-3613168",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Murió Jorge Jiménez Ortiz, bicampeón con Atlético Nacional en los años 70.",
+          "url": "https://www.winsports.co/mas-contenido/noticias/fallecio-jorge-jimenez-ortiz-historico-exjugador-de-atletico-nacional-488932",
+          "verified": true,
+          "medios": 4
+        },
+        {
+          "text": "Brasil despidió a Diógenes Vinícius, arquero del Santos muerto en el accidente de lancha; Neymar acompañó a la familia en el velorio.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/brasil-le-dio-el-ultimo-adios-a-diogenes-vinicius-arquero-del-santos-que-murio-en-un-accidente-de-lancha-neymar-acompano-a-la-familia-en-el-velorio-3613136",
+          "verified": true,
+          "medios": 6
+        },
+        {
+          "text": "Premier League: el Leeds goleó 3-1 al Everton y duerme en puestos de Champions.",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20270101/1004268997/leeds-duerme-puestos-champions-pasar-encima-everton.html",
+          "verified": true,
+          "medios": 5
+        },
+        {
+          "text": "Misterio en la Premier: el Hull City no sabe dónde está su jugador Robinio Vaz.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/donde-esta-robinio-vaz-misteriosa-desaparicion-del-futbolista-del-hull-city-genera-desconcierto-en-la-premier-league-3613161",
+          "verified": true,
+          "medios": 4
+        }
+      ],
+      "tambien": [
+        {
+          "text": "Cristiano Ronaldo no marcó y el Al Nassr perdió ante el Al Hilal.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/mal-arranque-de-ano-para-cristiano-ronaldo-no-anoto-y-el-al-nassr-cae-ante-al-hilal-3613156",
+          "medios": 5
+        },
+        {
+          "text": "Alexis Sánchez dejó la MLS y va camino a la Universidad de Chile.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/alexis-sanchez-dejo-la-mls-y-encamino-su-llegada-a-la-universidad-de-chile-3613146",
+          "medios": 5
+        },
+        {
+          "text": "El técnico del Al Qadsiah habla de la situación de Julián Quiñones y de su regreso al equipo.",
+          "url": "https://www.eltiempo.com/deportes/futbol-internacional/dt-del-al-qadsiah-rompe-silencio-sobre-la-situacion-de-julian-quinones-tras-muerte-de-su-esposa-y-habla-de-su-regreso-al-equipo-3613188",
+          "medios": 6
+        },
+        {
+          "text": "Flick confirma que Lamine Yamal podrá jugar el derbi ante el Espanyol.",
+          "url": "https://www.semana.com/deportes/articulo/decision-oficial-de-hansi-flick-sobre-lamine-yamal-tiene-efecto-para-el-espanyol-vs-barcelona/202756/",
+          "medios": 3
+        }
+      ]
+    }
+  ],
+  "omitidas": []
+}
